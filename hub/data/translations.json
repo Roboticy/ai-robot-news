@@ -1,31 +1,169 @@
 {
 "summaries": {
+"03636b487e600818": {
+"en": "In late December 2026, U. S. stock markets faced downward pressure from multiple factors, including U. S. military strikes in Havana, Cuba, rising Treasury yields, and escalating uncertainties regarding AI trade sustainability. On December 28, the Dow fell 57 points to 50,481 following news of the Cuba strike, while President Trump stated he would allow the passage of the 2026 Export Control Modernization Act restricting advanced semiconductor exports to China. Markets declined further on December 29, with the Dow dropping 25 points to 50,455 amid Google disclosing compromised code for its Gemini AI models and Federal Reserve interest rate hike concerns. On December 30, the Dow plummeted 493 points to 49,962 following reports that SpaceX engineers secretly utilized Anthropic's AI model to train xAI's Grok, alongside Fed meeting minutes indicating a strong consensus toward further rate hikes. The decline extended on December 31, with the Dow falling 441 points to 49,520 as 10-year Treasury yields surged to 5.2% and oil prices spiked on potential new conflicts involving Iran, capping a volatile year marked by central bank monetary tightening."
+},
+"052654198141626d": {
+"en": "The development of sushi robots, which boast an 80% domestic market share, began when the first machine was completed after about five years of research into the molding actions of sushi chefs and repeated improvements such as attaching elastic rubber. Although there was initially a strong perception that sushi should be shaped by chefs, their introduction to supermarkets and conveyor-belt sushi restaurants played a role in lowering the barrier to entry for the industry. 45 years have passed since then, and in the interim financial results for the period ending March 2027, net sales increased by 21.1% year-on-year, and operating profit rose about 7.8-fold to 624 million yen. Contributing factors included the increase in store openings by major conveyor-belt sushi chains, the replacement of older models with new rice-ball robots, and growing sales of rice-portioning machines for food factories. Against the backdrop of a chronic labor shortage in the restaurant and retail industries, capital investment appetite for labor-saving remains steady, with overseas sales increasing by 45.3% year-on-year to reach a record high for an interim period, accounting for about 40% of total net sales."
+},
+"0678326d3acee9fb": {
+"ja": "テスラは、パロアルトのエンジニアリングオフィスで、ヒューマノイドロボット「Optimus Gen 3」がサッカーをしたり、3人掛けの青いソファを動かしたり、オフィスや屋外の環境を移動したり、箱に品物を仕分けたりする様子を収めた一般向けの映像を公開した。テスラによると、ロボットは外部のオペレーターなしで、オンボードのカメラとコンピューターのみで動作したという。フレモント工場で大量生産が進行中であり、テスラ以外の顧客への納入は2027年末までに予定されている。"
+},
 "0c3dc5f6e84cbd51": {
 "ja": "韓国の手術支援ヒューマノイド「SARAM-H」が、政府プロジェクトの第1段階評価で最高評価を得たと、釜山大学梁山病院が2026年12月22日に発表した。数週間前には、生きた動物の甲状腺手術で約30分間助手を務め、音声の指示に従って医師が必要とする器具を準備した。外科医の代わりを務めたわけではない。Neuromeka がヒューマノイド「EIR」を提供しており、計画は2027年から2029年までの第2段階の臨床検証に入る。耳鼻咽喉科の Sung Eui-suk 医師が率い、2025年の選定時に示された2029年12月までの研究予算は154億ウォン。複数の大学、病院、研究機関と、Neuromeka や Puzzle AI などの企業が参加する。音声、身ぶり、手術映像を自ら認識し、組織のけん引や吸引を行えるようにして、2029年末までに臨床検証を終えることを目指す。"
+},
+"0d6b0410fd100345": {
+"en": "As the standard maintenance deadline for SAP's legacy ERP 'ECC 6.0' approaches at the end of 2027, confusion and financial impacts are emerging among companies transitioning to the new 'S/4HANA' version. In early 2026, TOYO TIRE, Kansai Paint, and Yaskawa Electric successively announced transition-related troubles and earnings impacts during their financial results announcements. Overseas, cases of delayed go-lives, budget overruns, and prolonged timelines are also prominent, highlighting structural difficulties during implementation, immediately after going live, and post-transition."
 },
 "0fa70362d3b5fa6a": {
 "ja": "テスラはヒューマノイド Optimus の正式な購入価格もレンタル料金も公表していない。イーロン・マスク氏は2024年10月の「We, Robot」で、大規模生産時のコストを2万～3万ドルと見積もったが、これは量産後の目標であり、現在の注文価格ではない。2026年11月6日の Baron の投資会議では、販売ではなくレンタルを選ぶ可能性に触れ、現在の推定製造コストは約3万ドルで、生産拡大により2万ドルまで下がり得ると述べた。いずれも口頭の発言であり、公式の届出、価格表、契約条件ではない。販売、レンタル、または両方になるのか、保守費用がどうなるのかは決まっていない。"
 },
+"1697539824992ae3": {
+"ja": "2026年、AIデータセンターからの記録的な需要に牽引され、Micron Technologyの株価は139%急騰し、12月31日を680.03ドルで終えた。12月17日、Micronは2027年度第1四半期の売上高が過去最高の636億1,000万ドル、調整後EPSが39.93ドルとなったことを発表するとともに、2027年分の高帯域幅メモリ（HBM）の供給が完全に完売したと発表した。サンジェイ・メフロトラCEOは、HBMの価格が2027年1月1日付で大幅に高い水準にリセットされると述べた。また、MicronはAppleとの間で、バージニア州マナッサス施設でのメモリ購入に関する約85億ドルの直接的財務コミットメントを含む戦略的合意を締結し、NVIDIAとカスタムHBM4E製品を共同開発している。さらに、Micronは第1四半期末時点で29件の複数年にわたる戦略的顧客合意を結んでおり、2027年度の物量の80%が確約されている。こうした記録にもかかわらず、メモリサイクルやNANDフラッシュの価格弾力性に対する懸念から、株価は12月に小幅に下落した。"
+},
+"1ece9ed0e142f198": {
+"ja": "AGIBOTは2026年12月29日、小売やエンターテインメント環境向けに設計されたAI駆動のコンセプト人型ロボット「NORA」を発表した。身長174cm、体重49kgのNORAは、最大103の自由度を備え、そのうち29が頭部にある。ロボットの動作は3つのAIシステムによって管理されている。マルチモーダル通信用のWITA-Omni、全身動作制御用のAGILE、そして繊細な手の動き用のGO-3 Previewである。AGIBOTは2027年の商用化を予測しているが、このロボットは現在、独立した性能検証や価格の確定が行われていないコンセプトモデルである。"
+},
+"1f5fa9067a163a01": {
+"ja": "テスラは12月31日木曜日、第3世代ヒューマノイドロボット「Optimus」の一般向けデモンストレーションを公開し、2台のロボットがサッカーをしたり、3人掛けのソファを運んだり、人間の遠隔操作なしで食料品の仕分けを行ったりする様子を示した。この動画はカリフォルニア州パロアルトにあるテスラのエンジニアリング本部で撮影され、Xに投稿された。テスラはGen 3を量産向けに設計された最初のバージョンと説明しており、2026年第1四半期の当初の計画から約9カ月遅れての登場となった。ロボットはシャンパンゴールドとシルバーの胸部および背部のパネル、マットブラックの手足、光沢のある黒いバイザー、そして各手に5本の関節を持つ指を備えている。テスラは、表示されているすべての動作は遠隔操作なしで自律的であると述べたが、画面上の免責事項では仕様が変更される可能性があり、現在ロボットは販売されていないことが記されている。イーロン・マスク最高経営責任者（CEO）は12月3.3日の年次総会で、Optimusがテスラの長期的な売上の約80%を占めると述べた。2026年の最初の9カ月間において、自動車事業は573億ドルを生み出した一方で、Optimusはまだ売上を生み出していない。テスラはモデルSおよびモデルXの車両にかつて使用されていたスペースであるカリフォルニア州フレモント工場で初期生産を開始しており、年間100万台のロボットの生産能力を備えているほか、年間1000万台を計画しているテキサス工場も進行中である。マスク氏は、週2万台に達するには少なくとも1年かかり、外部企業への納入は2027年末頃になると予想されていると述べた。"
+},
+"20c6275726d7850f": {
+"ja": "リポジット・キャピタル・マネジメントのブリン・トキントン氏は、ブロードコム、マイクロン、エヌビディアが市場の利益成長をけん引するため、2027年に非常に良好な業績を示すだろうと述べている。CNBCの「ハルタイム・レポート」で、彼女はこれら3銘柄が来年の利益成長の約8パーセントポイントを占め、FactSetが予測するS&P 500の成長の約半分に相当すると指摘した。アナリストは、マイクロンの正規化EPSが2026年度の75.52ドルから2027年度には180.22ドルへと2倍以上に増加し、エヌビディアの予想は9.65ドルから16.64ドルに上昇し、ブロードコムは11.72ドルから19.75ドルに上昇した後、2028年度にはさらに56%増加すると予想している。一方、マイクロンの成長はDRAM価格に依存しており、DRAM価格は2026年度に約180%上昇したが、トレンドフォースは従来のDRAMの第1四半期契約価格が3%から8%しか上昇せず、NANDは3%から8%下落すると予想している。アマゾンは2026年の最初の9カ月間に1,151億ドルの長期債を調達し、TSMCの11月の売上高は、1月14日のガイダンス発表を前に、前年同月比63.5%増となった。"
+},
+"251cab72ab349d90": {
+"en": "Majisemi Co., Ltd. is hosting a webinar featuring Norio Minato of Rockwell Automation Japan, themed 'Factory Transformation Demanded: How to Leverage Japan's Manufacturing Strengths to Expand AI and Robot Utilization.' As labor shortages and the retirement of skilled workers continue, 'standardization' will be addressed as a foundation for maintaining and improving production capacity and quality. Rather than making all factories follow the exact same processes, the session will introduce concepts that align data handling and equipment communication by utilizing on-site ingenuity, leading to improved production efficiency, quality enhancement, and inventory reduction. The goal is standardization that does not eliminate the Japanese manufacturing strength of departmental 'suriawase' (close coordination), but rather puts on-site wisdom to work for other people, factories, and AI. Speaker Minato will draw on management experience in Japan and the United States, as well as studies in engineering and management, to untangle five areas of standardization: production operations, data infrastructure, equipment behavior and control design, preliminary studies via virtual factories, and AI utilization and optimal control. Explaining methods to make the most of existing equipment and systems using the company's solutions as examples, the organizers invite production engineering, manufacturing DX, and smart factory promotion managers and executives in the manufacturing industry to participate."
+},
 "26ba08c2d88f1f4d": {
 "ja": "一体型関節モジュールを手がける钛虎机器人（TI5）は、最近の複数回の資金調達で累計約10億元を集めた。臨港科創投、国泰君安創投、東土科技、天銘資本、燕創集団、泰中合資本のほか、杭州資本や余杭国投などの政府系資本が出資し、既存株主の中国移動系ファンド、経緯創投、商湯も追加出資した。資金は中核技術の開発、生産体制の整備、納入能力の向上に充てる。関節モジュールの自動化ラインは上海工場で全面稼働しており、1ラインで90秒ごとに1台を生産する。上海拠点の生産面積は8万平方メートルで、台州、紹興、杭州の拠点も拡張中。取引先は100社を超える。"
+},
+"27d0cdf4bdcab82e": {
+"en": "Reflecting on 2026, lump-sum investments—investing the full amount at the beginning of the year—outperformed dollar-cost averaging (periodic installment investments) for the Nikkei 225, S&P 500, and all-country equity (ACWI) indexes. In contrast, Indian equities behaved differently; after sinking into negative territory from the beginning of the year and rising toward the latter half, installment investments outperformed lump-sum investments by efficiently accumulating shares during lower price periods."
+},
+"27f4ed7f7e3237ce": {
+"ja": "テスラは2026年12月31日、人型ロボット「Optimus Gen 3」がサッカーのプレイ、ソファーの運搬、食料品を箱に移動させるなどのタスクを実行する動画を公開した。テスラは、ロボットが遠隔操作なしで車載カメラとAI演算を使用して完全に自律的に動作したと述べた。この映像では仕様、価格、発売日、顧客への納入スケジュールは提供されなかった。アナリストらは、このデモが管理された環境における潜在的な能力を強調する一方で、自律性の主張に対する独立した検証は未確認のままであると指摘している。"
+},
+"302123f3a772b185": {
+"en": "Nojima opened MIRAI ROBO SQUARE, a facility gathering cutting-edge robots, on 19 February at Shinagawa Intercity in Minato-ku, Tokyo. Open to the general public, it brings together a diverse range of robots, from communicative healing types to humanoids."
+},
+"33670b6e0177220d": {
+"en": "In the ADR Japanese stock rankings, buying predominated broadly, and in the Chicago market, the Osaka day session equivalent rose 400 yen to close at 61,150 yen. Regarding the price movements of major issues, Mitsubishi Electric recorded 61.54, SoftBank Group (FRCOY) 21.72, SoftBank Group (SFTBY) 15.41, Shin-Etsu Chemical 18.89, Mitsui & Co. 597.03, Orix 35.25, Sumitomo Corporation 10.35, Recruit Holdings 22.20, Daiichi Sankyo 18.15, Secom 12.05, and Marubeni 30.02."
+},
+"345bfbc513eae5b3": {
+"ja": "ピボタル・リサーチは、スペースXのレーティングを「買い」、目標株価を220ドルでカバレッジを開始し、同社の約2兆ドル規模の評価額はスターシップの再利用化に大きく依存していると述べた。同証券会社は、各機体が打ち上げごとに安価かつ迅速な改修を経て20〜50回飛行する必要があり、これが大規模なエンジニアリング上のボトルネックであると指摘した。これが成功すれば、スターリンク、軌道上AIデータセンター、防衛契約、宇宙製造に機会が広がる。一方、スペースXはルイジアナ州の打ち上げ施設に約100億ドルを投資する計画で、2027年に着工し、2029年の初打ち上げを目標としている。"
+},
+"35c4cbabccf3e27f": {
+"ja": "テスラは2026年末、ソーシャルメディアの動画を通じて人型ロボット「Optimus」の第3世代となる「Optimus Gen 3」を発表した。映像では、パロアルトにあるテスラのエンジニアリング本部の屋外で、傾斜、凹凸、泥の中、2体のロボットが互いにサッカーをしている様子が映されている。テスラは、ロボットが車載カメラとAI演算を使用して完全に自律的に動作したと述べた。これに先立ち、CEOのイーロン・マスクはロボット研究に250億ドルを超える設備投資を行うこと、最終的なロボットのコストが2万ドル未満になると予想されること、そして数百万台の生産を目指す目標を表明していたが、最終的な発売日や価格は発表されていない。"
+},
+"3af15c0b50c19948": {
+"ja": "テスラのAIソフトウェア担当副社長であるアショク・エルスワミーによると、テスラは人型ロボット「Optimus」を家庭に導入する前に、製造業、建設業、鉱業などの重工業に配備する計画である。「Optimus Gen 3」が自律的なタスクを実行する動画の公開後に発言し、エルスワミーは、危険で労働集約的な作業に対処することが目標であると述べた。CEOのイーロン・マスクは以前、2027年末までの一般販売への期待を表明し、企業が最初の顧客になり、レンタルオプションも検討中であることを示唆していた。"
 },
 "4b5aa596892bc0be": {
 "ja": "テスラは X に3分弱の動画を公開し、金と黒の2台のヒューマノイド Optimus Gen 3 がパロアルトの屋外の芝生でサッカーをする様子を見せた。説明によると試合は完全自律で、人による遠隔操作はなく、機体のカメラと AI 計算だけで動いている。当初は2026年3月末までに Gen 3 を披露する計画だった。社外の顧客が受け取れるのは2027年末ごろの見込み。エンジニアの Philip 氏と AI 責任者の Ashok Elluswamy 氏は、機載の視覚センサーのみを使っていると述べた。Gen 3 はシャンパンゴールドと銀の外装、つや消し黒の手足、光沢のある黒いバイザーを備え、胴体と手の自由度が増えた。動画には旧型機が不整地や家事をこなす場面や、「Optimus Academy」と呼ばれる訓練場で Gen 3 が協力して青い3人掛けソファを運ぶ場面も含まれる。"
 },
+"4dfbd127548707b3": {
+"ja": "テスラの株価は2026年に13.3%下落し、アナリストが今後の報告で年間売上高が約10%増加することを示すと予想しているにもかかわらず、2022年以来最悪の年となった。自動車は2026年の最初の9カ月間のテスラの売上高の73%を生み出した企業であるが、その時価総額はロボタクシーや人型ロボットを含む人工知能の計画をますます反映するようになっている。価格を巡るスペースXとの合併協議が破談になったことを受けて、12月のとある1日だけで10%以上の下落につながった。アナリストはまた、2027年から2029年の利益予測を平均で25%以上引き下げ、株価は年末を389.99ドルで締めくくった。これは予想年間1株当たり利益の約157倍にあたる。米国市場では、コックス・オートモーティブが、2025年9月に購入者が7,500ドルの連邦税額控除を失った後、2026年のテスラの販売台数が10.2%減少して529,077台になったと予測している。逆に、欧州の登録台数は11月までに53.3%増の311,753台となった。"
+},
+"53ff7607811b5634": {
+"ja": "チップ関連株は12月に急反発し、フィラデルフィア半導体株指数（PHLX）は木曜日に8.7%上昇して11月25日の直近安値からの上昇率が25%を超え、ブルマーケット（強気相場）入りした。PHLX半導体株指数は、Nvidia、Broadcom、AMD、TSMC、Qualcomm、Micron、Intelを含む主要半導体30社を追跡している。この上昇は、ナスダックが4.1%急騰し、S&P 500が3.2%上昇した幅広い市場のラリーに伴うものであった。Nvidiaの株価は、ハワード・ラトニック商務長官の上院公聴会を受けて12%急騰した。Credo Technology、SiTime、Astera Labsはいずれも26%以上上昇し、Lattice SemiconductorとCoherentは11月の安値からそれぞれ85%と54%上昇した。MicronとMarvell Technologyはこの期間を通じて40%以上上昇し、10月にPHLX半導体株指数が15.4%、11月に11.7%下落した際の下落分を相殺するのに貢献した。"
+},
+"68de4494ae1e3058": {
+"en": "Domestic manufacturing of 'kubi 2.0,' a desktop AI telepresence robot planned and developed by iPresense with Asahi Electronics participating from the prototyping stage, has been announced. 'kubi 2.0' is a robot that allows people who cannot visit locations in person due to illness or distance to participate remotely in communication; it carries a tablet and can turn 300 degrees horizontally and 55 degrees vertically via a dedicated app. Through integration with AI agents, movements such as turning the tablet in sync with conversation or nodding can be added. The conventional model was manufactured in the United States, but production ended in 2024, prompting the development of a successor model in response to demand. Asahi Electronics is responsible for hardware design and domestic manufacturing, having revised the board design to reduce standby power consumption and adjusted the center of gravity to make the device lighter and more compact. Meanwhile, iPresence is in charge of product planning, software development, and on-site verification, with intended uses in education, healthcare, homes, and offices."
+},
+"6d0a22df2e3dc31e": {
+"ja": "テスラは2026年1月1日に動画を公開し、第3世代の人型ロボット「Optimus Gen 3」がサッカーのプレイ、ソファーの運搬、落とした果物の回収などの自律的なタスクを実演する様子を披露した。テスラは、示されたすべての動作が完全自律型であり、遠隔操作なしで車載カメラとAI演算により実行されていると述べている。この動画の公開はテスラのフリーモント工場での生産に続くものだが、価格や発売日は提示されなかった。CEOのイーロン・マスクは、外部顧客への納入は2027年後半まで期待していない。"
+},
+"6f7292ec5c502241": {
+"ja": "Advanced Micro Devices, Inc.の株価は、2026年12月31日の終値で6.68（1.41%）安の466.37米ドルとなり、時間外取引では1.36（0.29%）安の465.01米ドルとなった。始値は468.5で、日中の値幅は459.0701から473.74、前日終値は473.05であった。時価総額は7,696億米ドルで、次回決算発表は2027年2月2日の予定。52週間の価格レンジは188.22から658.52、ベータ値は2.573、予想配当および利回りは0.01および0である。直近12か月の株価収益率（PER）は102.8、直近12か月の1株当たり利益（EPS）は4.6、取引高は1,576万5,300株で、平均取引高の2,979万6,253株と比較されている。"
+},
 "75d7804cef95b26c": {
 "ja": "テスラの AI 責任者 Ashok Elluswamy 氏は X で、Optimus はまず製造、建設、鉱業などの重作業に就き、家庭に入るのはその後だと述べた。Optimus Gen 3 がサッカーをする映像とあわせ、第3世代は胴体と手の自由度が増え、大量生産向けに設計されていると説明した。消費者向けの段階になれば、ロボットのチームがごく低いコストで裏庭の小屋を建てられるとの見方も示した。テスラは10月、カリフォルニア州フリーモントの旧 Model S / Model X ラインで量産型 Optimus の製造を始め、12月に全面稼働した。イーロン・マスク氏は以前、このラインの設計目標は年間100万台で、2027年第4四半期ごろに非常に役立つロボットを大量に生産できる見込みだと株主に語っている。価格、受注、顧客名は公表されていない。"
 },
+"7863a7f8a3a8d5a3": {
+"ja": "BlackBerryは自動車産業以外の分野に成長の活路を見出しており、ジョン・ジアマッテオCEOはNvidiaやQualcommなどの半導体企業が関与する産業用自動化の機会を強調している。ジアマッテオは、ソフトウェア定義型の倉庫やサプライチェーンに特化した産業用自動化企業からデザインウィンを獲得したと報告した。世界最大級の産業用自動化企業が当四半期にQNXへの取り組みを強化し、同社史上最大規模となる汎用組み込み市場向けの発注を行った。4月には、BlackBerryのQNX部門がIGX Thorプラットフォームに向けてNvidiaとのパートナーシップを拡大し、QNXのジョン・ウォール社長は倉庫や工場における実用的なロボット用途をターゲットに据えていると述べた。BlackBerryが発表した第3四半期売上高は前年同期比15%増の1億6,370万ドルとなり、予想の1,458万ドルを上回り、1株当たり利益（EPS）は0.09ドルで予想の0.05ドルを超えた。QNX部門の売上高は35%急増し、過去最高の9,270万ドルを記録した。BlackBerryは、2027通期売上高見通しを6億3,600万〜6億4,400万ドルに、EPSガイダンスを1株当たり0.25〜0.26ドルに引き上げた。"
+},
+"7ee4da759735a7e5": {
+"en": "On April 28, 2026, the Nikkei average fell 619.90 yen to close at 59,917.46, yet over 80% of stocks on the Tokyo Stock Exchange Prime Market advanced, highlighting the Nikkei's disproportionate sensitivity to a handful of AI and semiconductor heavyweights. Calculated simply by dividing the Nikkei average by TOPIX, the NT ratio surged as high as 18.02 in June 2026 before settling at 15.71 by December 21. Because the Nikkei is a price-weighted index where high-priced stocks exert massive influence—such as Advantest, Fast Retailing, Tokyo Electron, and SoftBank Group—a few companies heavily skew the index's movements. In contrast, TOPIX is market-cap weighted across roughly 1,670 issues, offering a broader measure of the Japanese stock market. Consequently, sharp declines in semiconductor stocks during October 2026 dragged down the Nikkei significantly while affecting TOPIX to a much lesser extent, demonstrating that the two indices reflect vastly different underlying market dynamics."
+},
+"8091e4ad66e27c48": {
+"ja": "USD/JPYは2026年末を162.92で終え、年間で3.9%上昇し、米国と日本の金利差2.625パーセントポイントを背景に、約40年ぶりの高値圏で取引を終えた。日本は2026年に為替介入に27兆円を費やした。米10年国債利回りは5.21%に達し、日本国債は2.78%となり、政策の乖離が強まった。日本銀行は2026年に3回の利上げを行って1.5%とした。トレーダーらは163.00を上回る日足終値に注目しており、これは163.99の上値目標を開くことになる一方で、日本当局による介入の可能性にも警戒を続けている。"
+},
+"87395bf059b739c7": {
+"ja": "金スポット価格は、木曜日の序盤につけた11月25日以来の安値である3,509ドルから反発し、1オンス＝3,578ドルで2027年をスタートした。連邦準備制度理事会（FRB）による利上げ、5.21%の10年債利回り、ドル高を背景に、先限先物は2026年に17.13%下落して3,584.70ドルとなり、2013年以来の急激な年間下落率を記録した。米国によるイラン攻撃の可能性が報じられたことで地政学的緊張が高まり、安全資産としての買いが強まった結果、ブレント原油は7.13%上昇して90.33ドルとなった。レジスタンスは10日移動平均線の3,601ドルおよび3,663ドルにあり、3,509ドルを下抜けると3,426ドルが視野に入る。"
+},
 "87cf9bfd9f1b899d": {
+"en": "South Korean humanoid robots are entering the global market by leveraging manufacturing competitiveness. Samsung Electronics, LG, and Hyundai Motor Group announced they will unveil new humanoid robots at CES 2027 held in Las Vegas in early January. Goldman Sachs forecasts global humanoid robot shipments will grow from 75,000 units in 2026 to 6.5 million units in 2035. Currently, China dominates the market, with global intelligence analytics firms reporting that Chinese companies accounted for 97% of global shipments in the third quarter of 2026. Due to U.S. semiconductor export controls, China implemented robot technology export controls effective December 29. However, according to a December 1 report by Mirae Asset Securities in South Korea, China's localization rate for core components is only about 50%, and components with a localization rate below 50% account for 73% of total costs. South Korean companies plan to exploit this vulnerability using their manufacturing strength. Samsung applied foldable phone hinge technology to hand joints, LG applied washing machine direct-drive motors to drive systems, and Hyundai developed actuators using steering and braking technologies. Goldman Sachs predicts the number of humanoid robots produced using South Korean supply chains will grow from about 13,000 units in 2027 to about 412,000 units in 2035. Ewha Womans University Professor Chae Sang-mi predicts that the success or failure of humanoid robots will ultimately depend on precision control capability, durability, and reliability.",
 "ja": "韓国のヒューマノイドが製造業の競争力を武器に世界市場へ乗り出す。サムスン電子、LG、現代自動車グループは、1月初めにラスベガスで開かれる CES 2027 で新型機を公開すると発表した。ゴールドマン・サックスは、世界の出荷台数が2026年の7.5万台から2035年には650万台に増えると予測する。現在は中国が市場を主導し、2026年第3四半期の世界出荷の97％を中国企業が占めた。中国は12月29日からロボット技術の輸出規制を始めた。一方、韓国の未来アセット証券の12月1日付の報告によると、中国の中核部品の国産化率は約50％にとどまる。サムスンは折りたたみスマホのヒンジ技術を手の関節に、LG は洗濯機のダイレクトドライブモーターを駆動系に、現代はステアリングとブレーキの技術をアクチュエーター開発に生かす。韓国の供給網を使ったヒューマノイドの生産は、2027年の約1.3万台から2035年には約41.2万台に増えると予測されている。"
+},
+"9d38c0cbb0de0b68": {
+"ja": "アジア市場は金曜日の元旦のため休場となり、日本、中国、韓国の市場は1月4日月曜日に再開される予定である。この休場は、2026年最後の取引セッションにおける米国株の売りを受けたつもので、S&P 500は0.9%下落して7,265.61、ダウ工業株30種平均は0.9%下落して49,520.78、ナスダックは1%下落して24,493.17となった。一方、米10年国債利回りは5.21%に上昇し、米WTI原油先物はトランプ政権によるイランに対する軍事オプションの協議を受けて5.91%上昇し1バレル80.87ドルとなった。"
+},
+"a4462d4e86a57c58": {
+"ja": "米国がイランに対する新たな軍事攻撃を準備しているとの報道を受け、1月1日にビットコインは4万7,500ドルを下回った。1時間で1億5,000万ドル相当以上のロングポジションが清算され、ビットコインは12月31日のピークである5万1,600ドルから4,000ドル以上下落した。仮想通貨全般の売りは、原油価格の上昇、地政学的緊張の再燃、およびインフレやFRBの利上げに対する懸念によって引き起こされた。その他の動きとして、イギリスがイランから外交スタッフを撤収させたこと、米国の給油機がアル・ウデイド空軍基地を離れたこと、トランプ大統領が国家安全保障会議を招集したことなどが挙げられる。"
+},
+"a5fa1fa9d9cd6dda": {
+"en": "Hiroshi Ogasawara, Chairman of the Japan Robot Association, reflected on the turnout of over 45,000 visitors at the inaugural 'RoboNext2026' held in 2026 and the government's compilation of the 'AI Robotics Strategy,' which brings the scale of related budgets to over 1.3 trillion yen combined with fiscal 2027. In 2026, Japan's robotics industry saw order values increase by 30.1% year-on-year to 1.36 trillion yen and production values reach 1.14 trillion yen, driven by automation and labor-saving needs amid labor shortages and expanding capital investment due to AI-related demand. For 2027, despite uncertainties such as geopolitical and trade risks, the association forecasts order values to increase by 4.4% year-on-year to 1.42 trillion yen and production values to rise by 9.6% year-on-year to 1.25 trillion yen, supported by policy backing from the AI Robotics Strategy. Key priorities include cooperation with government agencies and hosting exhibitions to expand the market, accelerating innovation through industry-academia collaboration, and promoting international standardization for robot terminology and service robots."
+},
+"adaf4c0515853ad9": {
+"en": "Diamond Zai's February 2027 issue features a survey of 105 analysts predicting top-performing sectors and themes for 2027. Information technology and machinery emerged as top sectors, driven by expectations that corporate focus will shift toward AI implementation support and manufacturing automation to counter labor shortages. Semiconductors and electronics remain favored due to long-term demand for electronic components in AI systems. Non-AI domestic sectors such as retail, construction, materials, food, and pharmaceuticals are also projected to gain attention as rising real wages boost consumer purchasing power. Prominent investment themes include defense, infrastructure, and Japan's globally competitive entertainment and IP content, supported by government funding and initiatives."
 },
 "b465ca6c82e95d99": {
 "ja": "22世紀ロボティクス株式会社が2027年1月1日に発足した。本社は千葉県浦安市、代表取締役は清水正大氏で、株式会社 ZEALS のロボット事業を引き継いだ。フィジカル AI の研究開発と社会実装に取り組み、準国産ヒューマノイド「D1」の普及を進める。D1 の価格は500万円からで、2026年10月に出荷を始めた。量産と供給網の強化に向け、研究、製造、品質管理、データ収集を一体化した「舞浜製作所」を浦安市に開設した。2026年度内に100台の生産と1万時間の稼働を計画し、まず製造業に導入したうえで、物流、医療、介護、小売、一般家庭へ広げる。"
 },
+"b8dc8cb7b7ecca08": {
+"en": "SoftBank enters 2027 aiming for its first-ever four-consecutive league championships, bolstered by a strong lineup and new additions. The batting order features core players such as Kurihara and Kondo, alongside Masaki, who recorded 28 home runs and could move into the cleanup spot, supported by depth players like Yanagimachi and Yamakawa. In the pitching staff, despite Otsu recovering from an October right elbow surgery, the rotation is anchored by Moinero and Uesawa, and reinforced by Matsumoto Haru, Maeda Yu, Kamichatani, Hiroshima free-agent acquisition Morishita, and former Giant Whitley, alongside rookie prospects and established relievers like Matsumoto Yu and Osuna, with Sugiyama slated as closer."
+},
 "bc66c45f4e316be9": {
+"en": "A report from market research firm Counterpoint Research shows that global shipments of humanoid robots exceeded 16,000 units in the third quarter of 2026, with cumulative shipments in the first three quarters surpassing 38,000 units. Humanoid robots providing services in amusement parks, stores, and public spaces contributed the majority of the growth. The top five manufacturers together account for 85% of the global market share, all of which are held by local Chinese companies. Specifically, Agibot maintained its position as the global leader with a 28.8% share, and its deployment at Chimelong theme parks is expected to expand to about 1,000 units by the end of the year; Unitree Robotics ranked second with 26.1%, maintaining an advantage in research and education; UBTECH jumped to third with 19.8%, raising its 2026 shipment guidance to 5,000 units; LimX Dynamics accounted for 5.3%; and Galbot accounted for 5.0%. Ethan Qi, Associate Director at Counterpoint Research, pointed out that service and guided tour scenarios contributed most of the incremental growth, while smart manufacturing and warehousing logistics are expanding deployments through proof-of-concept projects. ABI Research Principal Analyst George Chowdhury and IFR spokesperson Carsten Heer noted that compared to traditional industrial robots, humanoid robots are still in an early stage of penetration.",
 "ja": "調査会社 Counterpoint Research によると、2026年第3四半期の世界のヒューマノイド出荷は1.6万台を超え、1～9月の累計は3.8万台を超えた。増加分の大半は、テーマパーク、店舗、公共施設で接客や案内を行う機体だった。上位5社の合計シェアは85％で、すべて中国企業が占めた。首位は AgiBot の28.8％で、長隆のテーマパークへの配備は年末までに約1,000台に増える見込み。2位は Unitree の26.1％で、研究・教育分野に強い。UBTECH は19.8％で3位に上がり、2026年の出荷見通しを5,000台に引き上げた。続いて Noetix が5.3％、Galbot が5.0％。Counterpoint の Ethan Qi 副ディレクターは、製造や倉庫物流では実証試験を通じて導入が広がっていると説明した。ABI Research と IFR の担当者は、従来の産業用ロボットに比べヒューマノイドの普及はまだ初期段階だと指摘している。"
+},
+"c165033fec526657": {
+"en": "In a simultaneous interview with Japanese industry executives, ITOCHU Corporation ranked first with 8 votes as the most popular stock for 2027. This was followed by FANUC with 6 votes, while Hitachi, MUFG, Shin-Etsu Chemical, Tokyo Electron, and Fujifilm tied for the next spot with 5 votes each. Backtesting results showed that a equally-weighted portfolio of the Shin-Etsu Chemical president yielded a cumulative return of +203.6% over the past two years. Additionally, Kioxia was cited as the Shin-Etsu Chemical president's recommended stock for this year."
+},
+"c85c96a0397a825a": {
+"en": "GMO Internet Group and GMO AI & Robotics Shosha closed applications for the 1st GMO Robot Hand Contest on 18 December 2026, receiving 123 teams and 288 participants. The final will take place on 26 March 2027 at GMO Samurai Studio Yoga and will be streamed live on YouTube. Teams will use a multi-fingered robot hand to move roasted soybeans one by one into another plate using tweezers or chopsticks within a 5-minute time limit, competing via autonomous operation or remote control. The total prize pool is 10 million yen, with a top prize of 3 million yen. GMO AI & Robotics Shosha stated it aims to achieve a robot hand capable of picking up silk-tofu with chopsticks within 5 years."
+},
+"ed28fdb86d90c118": {
+"ja": "日本、中国、韓国を含むアジアの市場は元旦の祝日のため金曜日に休場となり、東京証券取引所などのアジア市場は月曜日に再開される予定である。一方、ウォール街は2026年を幅広い売りで終え、S&P 500は0.9%下落して7,265.61となり、4カ月連続の下落を記録し2011年以来最長の月間下落トレンドとなった。ダウ工業株30種平均は0.9%下落して49,520.78、ナスダック総合指数は1%下落して24,493.17となった。年間では、ナスダックは5.4%上昇し、ダウは3%上昇した。アジアでは、日本の日経平均株価が水曜日に上昇して取引を終え、2026年には9,000ポイント以上上昇した一方、インフレ、原油価格、ドナルド・トランプ米大統領の政策、および為替変動に関する懸念が残った。米ドルは162.75日本円で取引され、ユーロは1.0540ドルであった。債券市場では、10年債利回りが5.06%から5.21%に急上昇し、2年債利回りは4.83%から4.99%に上昇した。ニューヨーク・タイムズ紙が、トランプ政権高官が水曜日にトランプ氏のフロリダの邸宅で会合を開きイランに対する軍事オプションを協議したと報じたことを受け、原油価格が上昇した。米国の指標原油は5.91%上昇して1バレル80.87ドルとなり、ブレント原油は7.13%上昇して1バレル90.33ドルとなった。これは2月の米国とイスラエルによるイラン攻撃前の1バレル約60ドルと比較しての高値である。さらに、トランプ氏は中国製車両の米国への輸入を少なくとも15年間禁止する法案に署名した。"
+},
+"ee75128c97c1e5e1": {
+"ja": "世界市場において、米ドル指数（DXY）は0.42%上昇し107.45となった。FRBのタカ派的な金融政策とAI株の急落に伴う安全資産需要を背景に、米ドルは強さを維持し、2016年を8%超のプラスで終え、11月の安値から3%以上上昇した。インフレ率は5年以上にわたりFRBの目標値である2%を超えて推移しており、市場は2026年12月9日の利下げ（※原文ママ）に続き、2027年中頃までにさらに2回の利上げを予想している。CFTCのデータによると、投機筋はネットロングのポジションを維持している。米ドルの強含みにより、日本円は1米ドル＝162.67円と5カ月ぶりの安値圏で推移し、ユーロは1.09ドル前後で取引されている。国内では、ベトナム国家銀行が中心為替レートを25,706VNDに設定し、買いレートを25,500VND、売りレートを26,941VNDとした。"
+},
+"f892160d2c0e0f6f": {
+"en": "Amid changing circumstances surrounding umpires in the baseball world, NPB held the 'NPB Umpire School' to train next-generation umpires on 19 and 20 December in Hyogo Prefecture, with 48 participants aged 17 to 55 from across the country. Following an incident in April 2026 where a home plate umpire was directly hit by a bat and rushed to the hospital, NPB instructed home plate umpires to wear helmets at all times. Internationally, 'robot umpires' are being introduced, with MLB adopting the 'ABS Challenge System' in 2026 to mechanically review home plate calls, and South Korea adopting a system since 2024 where AI calls for all pitches are relayed via earphones. At the summer Koshien high school baseball tournament, video review was adopted for the first time, used 17 times across all 48 games with calls overturned 6 times, approximately 35%. In professional baseball, video reviews are conducted over 800 times a year, with the rate of overturned calls hovering around 28 to 30%. NPB Head of Umpires Kenjiro Mori stated that umpires must also change in order to embrace this period of transformation positively and steer the baseball world in a better direction."
 }
 },
 "titles": {
+"001fc8bb3c0a944b": {
+"ja": "元Z47MDおよび元テスラAI責任者がAIロボットのスタートアップを設立：「クマールがCEOとして会社を率いる」との報道 | Inshorts",
+"zh": "前Z47董事总经理与前特斯拉AI负责人创立AI机器人初创公司：报道称“库马尔将担任公司首席执行官”| Inshorts"
+},
+"00a171060d00734e": {
+"ja": "斗山ロボティクス、Nvidia製AIを搭載した自律型サンディングをCESで初披露へ",
+"zh": "斗山机器人将在CES上首发搭载Nvidia技术的Agentic打磨系统"
+},
+"00ef37be8f1b02d3": {
+"en": "Japan's AI robot market for solving labor shortages expands, with autonomous robots and humanoids transforming manufacturing, logistics, and retail sites",
+"zh": "日本面向解决人手短缺的AI机器人市场将扩大，自主机器人与人形机器人变革制造、物流与零售现场"
+},
+"015f7471345ac178": {
+"ja": "物理AIサイクルが爆発、ロボット、器用な手、スマートカー、低高度機材が同時に量産の転換点を迎える"
+},
+"02e6bfd1cb285ed9": {
+"en": "Dai Nippon Printing and ATOM Reach Basic Agreement on Development and Commercialization of Domestic Humanoid Robots",
+"zh": "大日本印刷与ATOM就国产人形机器人的开发与实用化达成基本协议"
+},
+"02f3dcc5342c05dd": {
+"en": "Humanoid Robots: Tesla \"Open Sources\" Dexterous Hands? Don't Be Misled by the Headline",
+"ja": "ヒューマノイドロボット：テスラが器用な手を「オープンソース化」？見出しにミスリードされないで"
+},
+"03636b487e600818": {
+"en": "Market Outlook Jan 1 issue - US stocks: 2027 starts with 1) additional rate hikes and 2) geopolitical risks. Japanese stocks: This year's challenges - 1) rising interest rates, 2) changing leadership, shifting from AI/semiconductors to strong performers",
+"zh": "市场展望1月1日号 美股：2027年以①加息②地政学风险开局 日股：今年课题，①利率上升②领头羊交替，AI/半导体转向业绩优良股"
+},
+"0379725924260e59": {
+"en": "SoloXR: Single operator completes humanoid robot teleoperation, recording, and resetting",
+"ja": "SoloXR：1人のオペレーターによる人型ロボットの遠隔操作、記録、リセットを実現"
+},
 "03a4f329ab6cf36a": {
 "ja": "アマゾン、階段を上れる Rivr 配送ロボットを試験中",
 "zh": "亚马逊称正在测试会爬楼梯的 Rivr 配送机器人"
@@ -38,9 +176,40 @@
 "ja": "テスラの Optimus Gen 3、自律デモでサッカーと家具運びを披露",
 "zh": "特斯拉人形机器人 Optimus Gen 3 在自主演示中踢足球、搬家具"
 },
+"07b2924df2d6e1d5": {
+"en": "Nearby neighbors Renesas and Atom team up to develop semiconductors for humanoids: Developers 'interact like club activities' (1/2 page)",
+"zh": "“近邻”瑞萨与阿姆（Atom）合作开发人形机器人半导体：开发者“像社团活动一样交流”（1/2页）"
+},
+"07f8a954e0034ced": {
+"en": "Horizon Robotics (09660) surges over 7% as its market share in China's ADAS domain controller chip market rises to 26.3%",
+"ja": "地平線機器人（09660）が7%超急騰、中国ADASドメインコントローラチップ市場におけるシェアが26.3%に上昇"
+},
 "0874f5f4f4377fb1": {
 "en": "Broker note: dexterous hands advance as Tesla steps up upstream equipment",
 "ja": "証券レポート：ロボットハンドが進化、テスラが上流設備を強化 実用化の加速に期待"
+},
+"0939c055ba19bcaf": {
+"ja": "成都製フルサイズ人型ロボットが初公開、可搬重量50kg超",
+"zh": "成都制造的全尺寸人形机器人发布，负载超过 50 公斤"
+},
+"09755a9ffedb1aaf": {
+"en": "MinebeaMitsumi to unveil world's first next-generation multi-fingered robot hand, accelerating practical application of physical AI",
+"zh": "美蓓亚三美将全球首发新一代“多指机器人灵巧手”，加速具身智能的实际应用"
+},
+"09fb7fe8f16558c7": {
+"ja": "サムスンとLG、韓国の人型ロボットサプライチェーンの主導権を巡り現代自動車に挑戦",
+"zh": "三星、LG 挑战现代汽车，争夺韩国人形机器人供应链主导权"
+},
+"0b0f66494f21cc86": {
+"en": "Robot boom arrives, UBTECH (09880.HK) surges 6.64%",
+"ja": "ロボットブーム到来、UBTECH（09880.HK）が6.64%急騰"
+},
+"0b7d1be6988d2d72": {
+"ja": "機械業界の研究：海洋エンジニアリングの受注増に期待、器用な手とロボットの機会を重視"
+},
+"0beac626ee5b4e9a": {
+"ja": "Anduril、アメリカ造船業の未来に向けてPath Roboticsの物理AIを採用",
+"zh": "Anduril 采用 Path Robotics 的物理 AI 赋能美国造船业未来"
 },
 "0c3dc5f6e84cbd51": {
 "ja": "韓国のヒューマノイド「SARAM-H」が臨床検証段階へ",
@@ -50,21 +219,142 @@
 "ja": "AgiBot、超リアルなヒューマノイド「NORA」を公開",
 "zh": "智元发布超写实人形机器人 NORA"
 },
+"0d6b0410fd100345": {
+"en": "The pitfalls of SAP S/4HANA migration in 2026",
+"zh": "SAP S/4HANA迁移的“陷阱”2026"
+},
+"0e3bf7dbf6e44675": {
+"ja": "Figure、400台のロボットを収容し5分ごとに再学習を行う施設「The Loop」を発表",
+"zh": "Figure公布The Loop设施：容纳400台机器人，每五分钟进行一次重新训练"
+},
 "0fa70362d3b5fa6a": {
 "ja": "テスラ Optimus の価格は2万～3万ドルとの推測、レンタルの可能性も",
 "zh": "特斯拉 Optimus 价格：推测为 2 万至 3 万美元，可能采用租赁"
+},
+"11e7f0bb5f2f5fc2": {
+"ja": "アジリティ・ロボティクス、3億ドルの確約注文を受け2027年の「Digit 5」納入を目標に",
+"zh": "Agility Robotics凭借3亿美元承诺订单，目标2027年交付Digit 5"
+},
+"1243ea44871816a3": {
+"ja": "ロボット専門家が語るテスラの「Optimus」ロボットの評価",
+"zh": "机器人专家如何看待特斯拉的Optimus机器人"
+},
+"1254098dbfee55cf": {
+"en": "Inspire-Robots launches 22-DOF fully direct-drive dexterous hand globally",
+"ja": "因時科技が22自由度のフルダイレクトドライブ器用なハンドのグローバル発売を開始"
+},
+"12f93da80bbcd0e0": {
+"en": "Will HomeView equipped with robot arm launch in 2027? — Predicting release articles and prices in Japan — iPhone Mania",
+"zh": "搭载机械臂的HomeView或于2027年上市？——预测日本发售相关报道及价格 - iPhone Mania"
+},
+"130a2eb70395807b": {
+"en": "'Nanjing-made' dexterous hand sets Guinness World Record",
+"ja": "「南京製」器用ハンドがギネス世界記録を樹立"
+},
+"150b195bd463a217": {
+"ja": "Figure AI、The Loopで400台のヒューマノイドに皿洗いをさせるも成功率は非公開",
+"zh": "Figure AI在The Loop部署400台人形机器人洗碗，但未公布成功率"
+},
+"15afd85ec7c73bfd": {
+"ja": "アジリティ・ロボティクスの株価でショートスクイーズ（踏み上げ）は起きるか？",
+"zh": "Agility Robotics股票会否出现逼空行情？"
+},
+"15dd5bd47d7f8fbf": {
+"ja": "Unitree、自動車部品ラインに双腕ヒューマノイド「G1-D」を配備して資材の搬入・搬出を担当",
+"zh": "宇树在汽车零部件产线上部署G1-D双臂人形机器人进行上下料"
+},
+"1697539824992ae3": {
+"ja": "AI需要による過去最高の売上高と2027年分HBMの完売を受け、マイクロン株が2026年に139%急騰",
+"zh": "在AI需求推动创纪录营收并售罄2027年高带宽内存的背景下，美光2026年飙升139%"
+},
+"16a09622ce3b52ef": {
+"en": "Strategic 17 Fields: AI and Advanced Robotics Corporate Database officially launched, organizing domestic companies by process for medical AI development and surgical support robot manufacturing and maintenance",
+"zh": "战略17领域“AI与尖端机器人医疗”相关企业数据库正式上线，按工艺分类整理从事医疗AI开发及手术辅助机器人制造维护的日本本土企业"
+},
+"16da0cf5da5e0752": {
+"ja": "完全ダイレクトドライブ型器用ハンドが続々登場：新世代の製品展開を牽引するのは誰か？"
+},
+"170e97684bd55df6": {
+"en": "Mainland China's Annual Humanoid Robot Shipments Expected to Exceed 50,000 Units, Where Is the True Market?",
+"ja": "中国本土のヒューマノイドロボット年間出荷台数は5万台超の見込み、真の市場はどこにあるのか？"
 },
 "17153a3cb9442a43": {
 "ja": "韓国 Unichem、ロボット触覚センサー企業を約6,460万ドルで買収間近 4年ぶりの営業黒字へ",
 "zh": "韩国 Unichem 接近以约 6460 万美元收购机器人触觉传感器公司，预计四年来首次实现营业盈利"
 },
+"18593930bb00c5b3": {
+"ja": "ユービーテックの新型人型ロボットが模擬救助に挑戦：片膝をついて人間の梯子を作ったり担架を持ち上げたりすることが可能"
+},
+"18eae8337fa304c1": {
+"en": "AEON Global SCM collaborates with Telexistence to automate existing facilities using relocatable robots",
+"zh": "永旺全球SCM与Telexistence开展合作，利用可搬迁机器人实现既有网点自动化"
+},
+"1a4b95f607143276": {
+"ja": "SynapX、CES 2027で器用なロボットハンドおよびロボット学習技術を披露へ",
+"zh": "SynapX将在CES 2027上展示灵巧机器人手和机器人学习技术"
+},
 "1b541ee49c9594c2": {
 "ja": "エヌビディア、2023年以降の大型スタートアップ投資 AI 研究所からロボットまで",
 "zh": "英伟达 2023 年以来最大的创业公司投资：从 AI 实验室到机器人"
 },
+"1b76c475c8ad54e2": {
+"en": "From manufacturing to innovation sites, AGIBOT explores possibilities of collaboration with Japanese companies",
+"zh": "从制造业到创新一线：AGIBOT探索与日本企业合作的可能"
+},
+"1b97d348c95c3403": {
+"ja": "智元機器人（AGIBOT）、今後3年が人型ロボット商業化の鍵となると表明",
+"zh": "智元机器人表示未来 3 年是人形机器人商业化的关键期"
+},
+"1bb5d8ad964b3592": {
+"ja": "報道：BMWの「Figure 03」人型ロボットのテストが10月で終了",
+"zh": "报道称宝马Figure 03人形机器人测试已于10月结束"
+},
+"1c1a2b88e0530b9b": {
+"ja": "ヒューマノイドロボットハンド：未来を掴むための課題を把握し解決策を手にするための製品とガイドライン",
+"zh": "人形机器人手部：把握挑战、抓住通往未来解决方案的产品与指南"
+},
+"1c932370a0c09c6f": {
+"en": "Kawasaki Heavy Industries, Misumi, and 3 other companies develop robot software distribution platform for cross-manufacturer popularization",
+"zh": "川崎重工、米思米等三家企业开发机器人软件流通基础设施，旨在跨越厂商界限实现普及"
+},
+"1cbea3809010a38c": {
+"ja": "人型ロボット関連銘柄が引き続き活況、複数の銘柄がストップ高"
+},
+"1cc6677f2243989d": {
+"en": "GRT Raises Hundreds of Millions Again: Are Dexterous Hands the \"Final Centimeter\" of Embodied AI?",
+"ja": "因時科技（GRT）が再び数億元を資金調達、器用な手は具身知能の「最後の1センチ」か？"
+},
+"1cdd253bf7b056a7": {
+"ja": "アーコン・ロボティクスが全身遠隔操作およびウェアラブルロボット訓練システムを開発",
+"zh": "Archon Robotics开发全身远程操作与可穿戴机器人训练系统"
+},
+"1d78680ddd26ede4": {
+"en": "OpenAI New Tool Enters Robotics Field with 77 Experiments; Unitree and Galbot Included; Robots Complete Box Assembly and Block Grabbing Without Special Training",
+"ja": "OpenAIの新ツールがロボット分野に進出し77の実験で活用、ユニツリーやGalbotが参加！専用の訓練なしでギフトボックスの組み立てやブロックの把持などを実行"
+},
+"1da02a59931b2727": {
+"ja": "FF EAI Robotics（FFR）、CES 2027での製品発表や大型教育パートナーシップ、米国工場でのパイロット生産により具身AIエコシステムを加速",
+"zh": "FF EAI Robotics（FFR）携CES 2027新品亮相、重大教育合作及美国工厂试生产，加速推进具身智能生态"
+},
+"1dce5b53be7f3dc0": {
+"ja": "UBTECH、ヒューマノイドロボット制御のための自己改善フレームワーク「Thinker-RSI」を発表",
+"zh": "优必选发布用于人形机器人控制的Thinker-RSI自我完善框架"
+},
+"1e3322f0b7d103c0": {
+"ja": "NVIDIAのシミュレーションライブラリに可動部を持つ49の機械モデルが追加、ロボット訓練向け",
+"zh": "NVIDIA模拟库新增49个带活动部件的机器模型以用于机器人训练"
+},
+"1ec8c38ad111bffb": {
+"en": "China Post Huaibei Branch Plans to Lease 1 Additional Embodied AI Robot",
+"ja": "中国郵政淮北市分公司、身体性AIロボット1台の新規レンタルを計画"
+},
 "1ece9ed0e142f198": {
 "ja": "AgiBot、小売・娯楽向けのコンセプト・ヒューマノイド「NORA」を公開",
 "zh": "智元发布概念人形机器人 NORA，面向零售与娱乐"
+},
+"1ee28d8b8eb7d07c": {
+"ja": "欧州、産業界の専門知識を活かしてAIロボットレースで米中に挑戦",
+"zh": "欧洲利用工业专长在AI机器人竞赛中挑战美中"
 },
 "1ef9c88b6257da6c": {
 "en": "Unitree robots join students on stage at a Jiangxia high school singing final",
@@ -74,17 +364,72 @@
 "ja": "テスラ、Optimus Gen 3 の自律デモ動画を公開",
 "zh": "特斯拉发布人形机器人 Optimus Gen 3 自主演示视频"
 },
+"1fc5164cab408324": {
+"ja": "Xsens、モーションキャプチャ技術をエヌビディアのヒューマノイドロボット学習プラットフォームに統合",
+"zh": "Xsens将动作捕捉技术与英伟达的人形机器人训练平台集成"
+},
+"20c6275726d7850f": {
+"ja": "意見：ブリン・タルキントン氏によれば、ブロードコム、マイクロン、エヌビディアは「来年非常に好調なはず」、市場の利益成長の源泉に",
+"zh": "观点：Bryn Talkington称博通、美光和英伟达“明年表现将非常出色”，市场盈利增长寄托于此"
+},
+"22ca4028d03fc946": {
+"en": "Shibetsu Town, Hokkaido holds reporting session for primary industry robot demonstrations, featuring 6 teams",
+"zh": "北海道标津町举办面向第一产业的机器人实证报告会，6支团队登台亮相"
+},
+"232f221a9bb43071": {
+"en": "Chinese robots flock to GITEX in Dubai: Why is the Middle East becoming the new frontier for AI going global?",
+"ja": "中国のロボットがドバイのGITEXに集結：なぜ中東はAIのグローバル展開の新大陸となっているのか？"
+},
 "23691d18a6f0f4ea": {
 "en": "Lingtong Robotics raises nearly RMB 100M more: is emotional-companion robotics a good business?",
 "ja": "霊童ロボット、さらに1億元近くを調達 「感情ビジネス」は成り立つか"
+},
+"23aa7ddedfdbaf3a": {
+"en": "Headwaters partners as a technology partner for Physical AI control of MinebeaMitsumi's next-generation 'multi-fingered robot hand'",
+"zh": "Headwaters作为技术合作伙伴，就美蓓亚三美下一代“多指机器人灵巧手”的具身智能控制开展合作"
+},
+"23c2058a498168d4": {
+"ja": "アマゾン、オースティンで配送ロボットのテストを実施",
+"zh": "亚马逊在奥斯汀测试配送机器人"
+},
+"23f3bd287db030f5": {
+"en": "NTT West introduces ugo's AI robot ugo Nova, to be unveiled at exhibition",
+"zh": "西日本电信电话（NTT西日本）引入ugo的AI机器人ugo Nova，将在展会上公开"
+},
+"23fe9f4a0b3b8d88": {
+"en": "Physical AI Takes Main Stage! CES 2027 Robot Exhibition Area Expands, Samsung, LG, Unitree, Agibot to Exhibit",
+"ja": "物理AIがメインステージに！CES 2027ロボット展示エリアが拡張、サムスン、LG、ユニツリー、智元が出展へ"
+},
+"241e9b4b4c746de3": {
+"en": "Rain and Oil Stand in the Way of Domestic Humanoid Robots: ATOM and Dai Nippon Printing Tackle Practical Application",
+"zh": "阻碍国产人形机器人的“雨水与油污”：ATOM与大日本印刷挑战实用化"
+},
+"245a9ac81c35e5e8": {
+"ja": "ヒューマノイドロボットの量産を阻む「1万元の部品」、中国の自動車部品工場が標準部品化"
+},
+"249e2bc23070073a": {
+"ja": "2026年第3四半期、ヒューマノイドロボットの出荷台数が1万6,000台を突破",
+"zh": "2026年第三季度人形机器人出货量突破16,000台"
 },
 "251cab72ab349d90": {
 "en": "Webinar: how Japanese manufacturers can expand their use of AI and robots",
 "zh": "网络研讨会：发挥日本制造优势，如何扩大 AI 与机器人应用"
 },
+"253dd803081b7d9a": {
+"ja": "ルネサスとAtomがヒューマノイドロボットチップで提携、2024年製プロセッサから開始",
+"zh": "瑞萨与Atom签署人形机器人芯片协议，首款处理器将于2024年推出"
+},
 "26ba08c2d88f1f4d": {
 "en": "Ti5 Robot (钛虎) raises nearly RMB 1B; China Mobile fund, Matrix Partners and SenseTime add to their stakes",
 "ja": "钛虎机器人、約10億元を調達 中国移動系ファンド、経緯、商湯が追加出資"
+},
+"274e841efabc9d25": {
+"en": "The 7th China Robot Industry Annual Conference held in Hangzhou, with multiple major achievements unveiled",
+"ja": "第7回中国ロボット産業年次総会が杭州で開催、複数の重要成果が一斉に発表される"
+},
+"27d0cdf4bdcab82e": {
+"en": "4th year of New NISA: Lump-sum at the start of the year or dollar-cost averaging? Verification using Nikkei, S&P 500, and All Country track records, and necessary preparations for a turbulent 2027",
+"zh": "【新NISA第4年】年初一次性投入还是定投？通过日经、标普500、全球股票基金的业绩进行验证，为波澜起伏的2027年做好准备"
 },
 "27f4ed7f7e3237ce": {
 "ja": "テスラ Optimus Gen 3、3つの作業を披露 遠隔操作ゼロと主張",
@@ -94,6 +439,14 @@
 "ja": "Agility Robotics（AGLT）、2027年を前に大幅安 その理由",
 "zh": "Agility Robotics（AGLT）在 2027 年前大跌，原因是什么"
 },
+"287137866ee8b820": {
+"en": "Supporting Elderly Care with Robots: Conversational Robots That Notify Families of Health Changes; Kawasaki Heavy Industries Conducts Demonstration Experiment in Kobe Nursing Care Facility | Kobe City (Kansai TV)",
+"zh": "用机器人支持老年人生活：具备对话功能并在身体状况变化时通知家属，川崎重工在神户护理现场开展实证实验 | 神户市（关西电视台）"
+},
+"29671bc976a1f2a6": {
+"en": "Global humanoid robot TOP5 released: Agibot first, Unitree close behind",
+"ja": "グローバル人型ロボットTOP5が発表：智元機器人が1位、宇樹科技が猛追"
+},
 "29bff254667ade78": {
 "en": "Maker China holds its AI agent and embodied AI contest in Chang'an",
 "ja": "第11回「創客中国」AI エージェント・身体性 AI 部門の大会を長安で開催"
@@ -102,9 +455,21 @@
 "en": "Dexterous hands advance again as a leading player open-sources a new skill",
 "ja": "ロボットハンドがさらに進化、業界大手が新スキルをオープンソース化"
 },
+"2d42d9add3d1e69c": {
+"ja": "米国スタートアップのAIロボットモデル、性能が10倍に向上",
+"zh": "美国初创公司的AI机器人模型性能提升十倍"
+},
 "2d64eea52a5b352d": {
 "ja": "Agility Robotics の Digit 受注は3億ドル超、テスラは Optimus をまだ販売せず",
 "zh": "Agility Robotics 的 Digit 订单超 3 亿美元，特斯拉尚未卖出 Optimus"
+},
+"2dbd71536993c602": {
+"ja": "智元機器人：「人型ロボット商業化元年…次の3年で経済的実行可能性が証明される」",
+"zh": "智元机器人：“人形商业化元年...未来 3 年决定谁能证明经济可行性”"
+},
+"2f344dfd0de88b89": {
+"en": "NSK expands lineup of thin-type bearings for humanoids",
+"zh": "精工株式会社（NSK）扩充面向人形机器人的薄型轴承产品线"
 },
 "2f89d299eb5d3adb": {
 "en": "China speeds up its humanoid industry, with output expected to reach 100,000 units",
@@ -114,21 +479,84 @@
 "en": "A robot in the office: a look at the future workplace at Kawasaki's KAWARUBA",
 "zh": "办公室里有机器人：在川崎重工“KAWARUBA”看到的未来职场"
 },
+"3029153aee879a87": {
+"ja": "ロボット工学の専門家が語るテスラの「Optimus」ロボットの評価",
+"zh": "机器人专家如何看待特斯拉的Optimus机器人"
+},
+"3217a25018216b05": {
+"en": "15 robot ETFs post seven-day winning streak! With large model upgrades, why are dexterous hand and ballscrew stocks surging first?",
+"ja": "15本のロボットETFが7連騰！大規模モデルのアップグレードに伴い、なぜ器用なハンドとボールねじ関連株が真っ先に急騰したのか？"
+},
+"3248a751fa8410e3": {
+"en": "UBTECH releases Thinker-RSI humanoid robot self-evolution framework, increasing pick-and-place success rate from 6% to 44%",
+"ja": "UBTECH、人型ロボットの自己進化フレームワーク「Thinker-RSI」を発表、ピッキング成功率が6%から44%に向上"
+},
+"32cc611012823588": {
+"en": "Japan's market for solving labor shortages with AI robots expands as practical physical AI accelerates labor-saving in manufacturing, logistics, retail, and construction",
+"zh": "日本利用AI机器人解决人手短缺的市场将扩大，具身智能的实用化加速制造、物流、零售及建筑现场的减员增效"
+},
+"335073e3e4878503": {
+"ja": "ファイン・ロボティクスとリリオ、ヒューマノイドによる物流自動化を実演",
+"zh": "Fine Robotics与Lilio展示人形物流自动化"
+},
+"33670b6e0177220d": {
+"en": "Stocks: ADR Japanese stock rankings - general buying dominance, Chicago up 400 yen at 61,150 yen compared to Osaka day session",
+"zh": "“股票”ADR日股排名：整体买盘占优，芝加哥较大阪日间盘高出400日元，报61150日元"
+},
+"33c8bee4bc26ed6a": {
+"en": "Bitcoin Japan Discusses Aims of Exclusive UBTECH Humanoid Sales: Why an Investment Firm Stepped into Robotics",
+"zh": "Bitcoin Japan谈独家销售优必选人形机器人的目标：投资公司进军机器人领域的背景"
+},
+"345bfbc513eae5b3": {
+"ja": "ピボタル・リサーチによると、スペースXの2兆ドルの評価額は「大規模なエンジニアリングのボトルネック」の解決にかかっている",
+"zh": "Pivotal Research称，SpaceX高达2万亿美元的估值取决于能否解决一个“巨大的工程瓶颈”"
+},
 "35c4cbabccf3e27f": {
 "ja": "テスラ Optimus Gen 3、ロボット同士のサッカー対戦が可能に",
 "zh": "特斯拉 Optimus Gen 3 机器人可以互相对战踢足球"
+},
+"36cec985fc74d800": {
+"en": "Algomatic Dynamics Selected for GENIAC-PRIZE 2026 to Address Multi-Fingered Hand Manipulation Challenges",
+"zh": "Algomatic Dynamics凭借多指灵巧手操作难题入选GENIAC-PRIZE 2026"
+},
+"36ddb0052fa41dd6": {
+"ja": "Unitree、産業分野へのシフトに伴い自動車部品ラインにヒューマノイドロボットを導入",
+"zh": "宇树向工业领域转型，将人形机器人引入汽车零部件生产线"
 },
 "371e6d9f71c5cf77": {
 "en": "Baseball umpiring is changing: robot umpires abroad, and where Japan stands",
 "zh": "棒球裁判环境在变：海外引入“机器人裁判”，日本进展如何？"
 },
+"378d8aba1f5c227e": {
+"ja": "AIと触覚センサーがロボットの把持精度を向上",
+"zh": "AI 和触觉传感器提升机器人抓取精度"
+},
+"381f191ce1c9db94": {
+"ja": "器用なハンドのエコシステムの「共通の基盤」を構築：業界初の5指器用なハンドのフルリンクフレームワーク"
+},
+"38b3f9b86881eed1": {
+"en": "Unitree builds robot app store, as data and skills spawn new business",
+"ja": "宇樹科技がロボットの「アプリストア」を構築、データとスキルが新たなビジネスを生み出す"
+},
 "38c9b176bc9ee4db": {
 "ja": "マスク氏、ヒューマノイドは FSD と同じ道をたどると発言 Optimus の評価はその賭け次第",
 "zh": "马斯克称人形机器人将走 FSD 的路，特斯拉 Optimus 的估值取决于这一押注"
 },
+"39556fe1ceb8b31b": {
+"en": "Core supplier of Unitree Robotics initiates IPO process, marking new progress in industrial chain listing layout",
+"ja": "Unitree Roboticsの中核サプライヤーがIPO手続きを開始、産業チェーンの上場展開に新たな進展"
+},
+"39d8bcab477b4e96": {
+"en": "Dexterous Hand T1 to Debut at CES 2027",
+"ja": "デクストラスハンド「T1」、CES 2027で初公開へ"
+},
 "39ec878f2d464918": {
 "en": "The Diplomat: China's AI and robots are moving into Latin America",
 "ja": "ディプロマット誌：中国の AI とロボットが中南米に進出"
+},
+"3a8d9e27f4590374": {
+"ja": "マスク氏、「数十億体のロボット」を予見。テスラのOptimus生産ラインは年産1100万台規模に",
+"zh": "马斯克预言“数十亿台机器人”，特斯拉 Optimus 产线年产能设计为 1100 万台"
 },
 "3a97b588f820400f": {
 "en": "Japan's powered-suit market forecast to reach $341.83M by 2035",
@@ -138,33 +566,264 @@
 "ja": "テスラ Optimus、家庭より先に建設・鉱業・工場へ",
 "zh": "特斯拉 Optimus 将先进入建筑、采矿和工厂，再进入家庭"
 },
+"3b9c8a03f743ae86": {
+"en": "ADI Gao Wei: From Dexterous Hands to Major Joints, Motion Control Full-Stack Solutions Empower Robot Upgrades",
+"ja": "ADIの高偉氏：器用なハンドから主要関節まで、モーションコントロールのフルスタックソリューションがロボットのアップグレードを支援"
+},
 "3c31acd7ba231fb1": {
 "en": "U.S. bans imports of Chinese humanoid robots on security grounds",
 "ja": "米国、安全保障を理由に中国製ヒューマノイドの輸入を禁止"
+},
+"3c5ffd1e4fde020b": {
+"en": "Dexterous hands take center stage",
+"ja": "器用なハンドが注目を集める"
+},
+"3c80efd41ea53a9f": {
+"ja": "米中ロボット市場規模の比較：2025年産業用ロボット導入数",
+"zh": "中美机器人规模对比：2025年工业机器人装机量"
+},
+"3ce412d0fc6a36b7": {
+"en": "Japan's market for solving labor shortages with AI robots expands as practical physical AI accelerates labor-saving in manufacturing, logistics, retail, and construction",
+"zh": "日本利用AI机器人解决人手短缺的市场将扩大，具身智能的实用化加速制造、物流、零售及建筑现场的减员增效"
+},
+"3d87f8ccda71ca6d": {
+"ja": "SOOP、ライブ配信撮影用の大型ヒューマノイドロボット「Supers」を発表",
+"zh": "SOOP推出Supers人形机器人用于拍摄直播"
+},
+"3e61240042ddb5ed": {
+"en": "Developing a Robotic Hand That Moves in 0.2 Seconds: Thinker CEO Fujimoto on Japan's Winning Strategy in the Physical AI Era | TECH+",
+"zh": "开发0.2秒即可响应的机器人灵巧手，Thinker CEO藤本谈具身智能时代日本的致胜策略 | TECH+"
+},
+"3e7d137a0c23ab58": {
+"en": "Japan's physical AI market for manufacturing takes off as autonomous robots and AI infrastructure integration drive next-generation smart factories",
+"zh": "日本面向制造业的具身智能市场全面启动，自主机器人与AI基础设施的融合推动智能工厂迈向下一代"
+},
+"3e8954cc8d85c523": {
+"ja": "ロボットをワークステーションへ：中国科学院工業視覚知能装備技術工程実験室の主任、張正涛氏に聞く"
+},
+"3f2134a058370876": {
+"ja": "米空軍、航空機の点検作業に人型ロボットを導入へ",
+"zh": "美国空军将使用人形机器人进行飞机检查"
+},
+"4028aa9bc52008df": {
+"ja": "湾岸初の人型ロボットETFがアブダビ証券取引所に上場、テスラとNvidiaのサプライチェーンに連動",
+"zh": "海湾地区首只人形机器人 ETF 在阿布扎比交易所上市，追踪特斯拉和 Nvidia 供应链"
+},
+"403019fe9018b34d": {
+"en": "Working-Age Population Drops by About 13 Million in 20 Years: JR East Demonstrates Business Transformation in the 'Labor Shortage Era' from AI and Robots to Daytime Construction and Cross-Industry Talent Development",
+"zh": "20年间劳动年龄人口减少约1300万，JR东日本展示“用工荒时代”的业务变革：涵盖AI与机器人、日间施工乃至跨行业人才培养"
+},
+"40811aa31ddd688e": {
+"ja": "動画：より信頼性の高いヒューマノイドロボットシステムの設計",
+"zh": "视频：设计更可靠的人形机器人系统"
+},
+"417e878655911509": {
+"en": "SurveyReports.jp Publishes Analysis of Japan's Domestic Construction Robot Market",
+"zh": "SurveyReports.jp发布日本国内建筑机器人市场分析报告"
+},
+"41ff4409fad046fd": {
+"en": "Taiwanese Semiconductor Manufacturer's Japan Subsidiary, Descended from Matsushita Electric Industrial, Partners with Kyoto University for a Society Where Humans and Robots Coexist",
+"zh": "源自松下电器产业的台湾半导体制造商日本分公司与京都大学合作：共创“人机共存社会”"
 },
 "42e570d427532071": {
 "ja": "UBTECH、産業用ヒューマノイドの累計生産が5,000台を突破",
 "zh": "优必选工业人形机器人累计产量突破 5,000 台"
 },
+"4300af99a171ee6b": {
+"ja": "あなたの隣人のテスラはロボット。物理AIチップの市場規模が250億ドルに到達",
+"zh": "你邻居的特斯拉是个机器人：物理AI芯片刚刚突破250亿美元"
+},
+"43fe8fe6e255246d": {
+"ja": "中国製ロボットハンドの価格、7,500ドルから約1,000ドルに下落",
+"zh": "中国机器人灵巧手价格从 7500 美元跌至约 1000 美元"
+},
+"442cdfb9ef5d8653": {
+"en": "AGRIST plans full-scale introduction of a total of 10 harvesting robots at the Ministry of Agriculture, Forestry and Fisheries SBIR Phase 3 demonstration farm in spring 2027",
+"zh": "AGRIST计划于2027年春季在农林水产省SBIR Phase 3实证农场正式投入共计10台采摘机器人"
+},
+"4430e7a0b3c1940a": {
+"ja": "ボストン・ダイナミクス、2027年にVehoの配送ルートへ「Spot」ロボットを導入へ",
+"zh": "波士顿动力将在2027年Veho配送路线中部署Spot机器人"
+},
+"4461b6b6ad116970": {
+"en": "DNP and ATOM Sign MoU for Japanese Humanoid Robot Development",
+"zh": "DNP与ATOM就日本人形机器人开发签署备忘录"
+},
+"44ba64a1a987fb94": {
+"ja": "歩行と物体操作を個別に学習し、自律的に連携させるヒューマノイドAIを研究者が開発",
+"zh": "研究人员开发出人形AI，可分别学习行走与物体操作并自主串联"
+},
+"4540a1cb1e83c482": {
+"ja": "「器用なハンド」に焦点を当てて身体性AIの実用化の課題を解決、2027上海知能ロボット産業チェーン展"
+},
+"45a11e083b560976": {
+"en": "Headwaters builds AI learning environment for MinebeaMitsumi's 22-joint multi-fingered robot hand",
+"zh": "Headwaters为美蓓亚三美（MinebeaMitsumi）的22关节“多指机器人灵巧手”构建AI学习环境"
+},
+"45e53da7c6f029e0": {
+"ja": "JS Link、北米で100億ウォン規模のヒューマノイドロボット用磁石契約を獲得",
+"zh": "JS Link在北美获得100亿韩元人形机器人磁铁订单"
+},
+"46342bd1044e1730": {
+"en": "Chinese surgical robot starts work in Italy, doctors say higher precision and better results",
+"ja": "中国製手術支援ロボットがイタリアで稼働、医師「精度が高く結果も良好」"
+},
+"46a16951f8790aad": {
+"en": "From investor to dexterous hand operator: Zhang Qi's embodied AI landing ledger",
+"ja": "投資家から器用なハンドの操縦者へ：張琦の身体性AI実用化の記録"
+},
+"4891a49927f08fda": {
+"en": "Primax and Foxconn Technology plan to launch restaurant robots in Japan",
+"zh": "致伸科技与富士康科技计划在日本推出餐厅机器人"
+},
+"496337d3f5dea3cd": {
+"en": "Behind the doubled shipments of dexterous hands: Electronic skin and sensors usher in 'qualitative change' first",
+"ja": "器用なハンドの出荷量が倍増した背景：電子皮膚とセンサーが真っ先に「質的変化」を迎える"
+},
+"4b0b65913a7b9b31": {
+"en": "China to formulate at least 100 humanoid robot standards by 2028",
+"ja": "中国、2028年までに人型ロボットの基準を少なくとも100件策定へ"
+},
 "4b5aa596892bc0be": {
 "ja": "テスラの Optimus Gen 3、操作なしでサッカーを披露 ただし購入はまだ不可",
 "zh": "特斯拉 Optimus Gen 3 自主踢足球，但目前还买不到"
+},
+"4b65ebfc9188ed8c": {
+"ja": "UBTECH、中東初の人型ロボットETFの主要保有銘柄トップ10入り、中国構成銘柄でウェイト首位",
+"zh": "优必选入选首只中东人形机器人 ETF 十大重仓股，权重居中资成分股之首"
 },
 "4c1a237b0ec5508c": {
 "en": "Setting standards for the humanoid robot industry",
 "ja": "ヒューマノイド産業の発展に向けた「標準づくり」"
 },
+"4c3c56b9ef0285a1": {
+"en": "Humanoid robots get 'China Solution', what will 100 key standards change? - StockStar",
+"ja": "人型ロボットに「中国ソリューション」、100の主要基準は何を変えるのか？ - 証券之星"
+},
+"4c7f42e6ee76488b": {
+"ja": "人型ロボット産業標準システムの「中国案」がまとまる"
+},
+"4dba5320fd910a6d": {
+"ja": "YIMU、ロボット向け器用マニピュレーションエコシステム構築に向けた新戦略で10周年を迎える",
+"zh": "一目机器人（YIMU）迎来十周年，推出构建机器人灵巧操作生态系统的新战略"
+},
+"4df6a9f06f38daa4": {
+"en": "Japan's Autonomous Mobile Robot (AMR) Market Enters Next Growth Phase: AI Navigation, Fleet Management, and Smart Logistics Accelerate Manufacturing Automation",
+"zh": "日本自动移动机器人（AMR）市场迎来下一增长阶段：AI导航、多机协同管理与智能物流加速制造业搬运自动化"
+},
+"4dfbd127548707b3": {
+"ja": "販売台数増にもかかわらずテスラ株が2022年以来最悪の年を記録、その理由は？",
+"zh": "尽管销量增长，特斯拉股价仍创下2022年以来最差表现，原因何在？"
+},
 "4e88c368505f205b": {
 "ja": "OpenAI の中国系研究者、コーディングエージェントでハンドのペン回しを1行のコードで解決",
 "zh": "OpenAI 华人研究员借助编程智能体，只用一行代码解决灵巧手转笔难题"
+},
+"4ec5f092e4a186bb": {
+"en": "Embodied Toward Reality, Ecosystem Co-Creation: RH5MK1 Dexterous Hand Released, Inspire-Robots Returns with Honors",
+"ja": "身体性を現実へ、エコシステムの共創：RH5MK1器用なハンドが発売、因時科技が栄誉を携えて帰還"
+},
+"4f63a1101a9e3f78": {
+"en": "UBTECH CFO Zhang Ju: Humanoid robot pricing anchor shifts to delivery and cash flow",
+"ja": "UBTECHのCFO張鉅氏：人型ロボットの価格設定の基準は納品とキャッシュフローへシフト"
+},
+"4fe4ff9322264d05": {
+"en": "2026 China Economic Review: Robot Mass Production, Agent Explosion, Computing Power Expansion, AI Accelerates Transformation of Production and Life in 2026",
+"ja": "2026年中国経済総括：ロボットの量産、エージェントの爆発的普及、計算能力の拡充、2026年はAIが生産と生活の変革を加速"
+},
+"50d906f38c709519": {
+"en": "Kawasaki Heavy Industries / Misumi / ugo to build robot software distribution platform under NEDO project: Manufacturing IT News",
+"zh": "川崎重工/米思米/ugo将在NEDO项目中构建机器人软件流通基础设施：制造IT新闻"
+},
+"50f36a0258480e5e": {
+"ja": "中東初の人型ロボットETFがアブダビ証券取引所に上場、アジア・米国・欧州から41銘柄が構成",
+"zh": "中东首只人形机器人 ETF 在阿布扎比证券交易所挂牌上市，41只成分股横跨亚洲、美国和欧洲"
+},
+"50ff19ad2406b84d": {
+"en": "Unitree's Wang Xingxing: Embodied AI's 'GPT moment' approaches critical point; Broadcom CEO: XPUs rapidly capturing commercial GPU market share | Digital Intelligence Morning Brief",
+"ja": "宇樹科技の王興興：身体性AIの「GPTモーメント」が臨界点に近づく；ブロードコムCEO：XPUが商用GPUの市場シェアを急速に奪う | デジタル知能モーニングブリーフ"
+},
+"51222b42272cfc0a": {
+"ja": "NVIDIA、ロボット向けAI「GR00T 2」を発表――わずか5回の人間によるデモで新タスクを95%マスター",
+"zh": "英伟达发布机器人AI“GR00T 2”，仅凭5次人类示范便以95%的准确率掌握新任务"
+},
+"517a153d41ca6f77": {
+"en": "Japan's physical AI market for manufacturing takes off as AI robots, autonomous control, and digital twins transform next-generation smart factories",
+"zh": "日本面向制造业的具身智能市场全面启动，AI机器人、自主控制与数字孪生变革下一代智能工厂"
+},
+"52e9543397b564b0": {
+"en": "University of Tokyo Spin-off commissure Joins Japan Robot System Integration Association as a Regular Member",
+"zh": "东京大学初创企业commissure加入日本机器人系统集成商协会成为正式会员"
+},
+"52eda6acca1208b1": {
+"en": "Video: Chinese surgical robot starts work in Italy",
+"ja": "動画：中国製手術支援ロボットがイタリアで稼働"
+},
+"53ff7607811b5634": {
+"ja": "半導体株が強気相場入り：CRDO、LSCC、COHR、MRVLが年末の反発を主導",
+"zh": "芯片股进入牛市：CRDO、LSCC、COHR、MRVL领跑年末反弹"
+},
+"5629388281d6efdc": {
+"ja": "中国の新たな語り口：始動の年に具身知能の導入が加速、イノベーションで千差万別の産業を賦活"
+},
+"566aee5482aef86b": {
+"en": "commissure to host \"Physical AI Study Group #2\" on January 12 featuring UTEC's Noriaki Sakamoto and Mizuho FG's Kazuhiko Chuma — A joint initiative with the University of Tokyo startup community uTIE connect —",
+"zh": "commissure将于1月12日举办“Physical AI研究会 #2”，邀请UTEC坂本教晃与瑞穗FG中马和彦出席 ——东京大学初创企业社区uTIE connect联办企划——"
 },
 "575b555ddc3bf85d": {
 "en": "Chinese robot maker to launch a physical AI idol as humanoids move onto the stage",
 "ja": "中国のロボット企業、実体型 AI アイドルを発表へ ヒューマノイドが舞台に進出"
 },
+"57ba3696cd26999e": {
+"en": "UBTECH releases Thinker-RSI humanoid robot self-evolution framework, pick-and-place success rate jumps from 6% to 44% - Industry Chain",
+"ja": "UBTECHが人型ロボット自己進化フレームワーク「Thinker-RSI」を発表、ピッキング成功率が6%から44%に上昇 - 産業チェーン"
+},
+"57d9b1e6216760db": {
+"ja": "シナプティクス、ロボットの触覚をCESに持ち込み、過熱する触覚センサーの競争に参入",
+"zh": "Synaptics将机器人触觉带入CES，加入日益激烈的触觉传感器竞争"
+},
+"57e05aa8e3067f36": {
+"ja": "宇樹科技のデュアルアームヒューマノイドロボット「G1-D」が自動車部品工場に導入、G1単一モデルの累計出荷数は約1万〜2万台"
+},
+"5880e41472a8fc08": {
+"ja": "アマゾン、オースティンでの目撃情報を受け、階段を上る車輪型配送ロボットのテストを確認",
+"zh": "亚马逊确认正在奥斯汀测试可爬楼梯的轮式配送机器人"
+},
+"58814fd526a6062c": {
+"ja": "NVIDIA、エージェント・ロボット・気候変動向けのオープンAIモデルを発表",
+"zh": "英伟达推出面向智能体、机器人和气候的开源AI模型"
+},
+"5a907025408a6d95": {
+"en": "Why does the construction guide for China's humanoid robot industry standard system anchor on near-term targets?",
+"ja": "中国の人型ロボット産業標準システム建設ガイドラインが直近1〜2年の目標を掲げる理由とは？"
+},
 "5c03c1cab87f740e": {
 "ja": "現代自動車グループ、ボストン・ダイナミクスへの7.5億ドル出資を検討",
 "zh": "现代汽车集团考虑向波士顿动力注资 7.5 亿美元，推动物理 AI"
+},
+"5c065d4ed535d89d": {
+"en": "123 teams apply for the 1st GMO Robot Hand Contest with a total prize pool of 10 million yen",
+"zh": "总奖金达1000万日元的“第一届GMO机器人灵巧手大赛”吸引123支队伍报名"
+},
+"5c35a5d13c153bee": {
+"en": "[Shanghai Robot Report] China's Shanghai Zhihe Enters Foxconn Supply Chain, Knocks on Korea's Door with '0.01mm Assembly AI'",
+"ja": "[上海ロボットレポート] 富士康のサプライチェーンに参入した中国・上海の植禾、｢0.01ミリ組立AI｣を武器に韓国市場へ進出"
+},
+"5df8fc060281d143": {
+"ja": "中国のサプライヤー、ロボットハンドのコストを7,400ドルから約1,000ドルに引き下げ",
+"zh": "中国供应商已将机器人灵巧手成本从 7400 美元降至约 1000 美元"
+},
+"5e1e0501769f51b0": {
+"ja": "60GHzワイヤレスリンクにより、ヒューマノイドロボットがAIワークロードをオフロード可能に",
+"zh": "60 GHz无线链路使人形机器人能够卸载AI工作负载"
+},
+"5e556f1dfb66b77d": {
+"ja": "エヌビディアのロボットへの賭けは本物だが、ウォール街が見る市場規模は50兆ドルではなく390億ドル",
+"zh": "英伟达的机器人押注是真实的，但华尔街看到的是390亿美元的市场，而非50万亿美元"
+},
+"5ec20d8f5729403f": {
+"en": "Japan lagging behind in humanoids: Hint for a comeback lies in office multi-function printers",
+"zh": "日本在人形机器人领域落后，实现逆袭的线索竟在办公室复合机中"
 },
 "6180c9b31b59724b": {
 "en": "Broker visit: a key-actuator maker takes its own dexterous hand through first engineering validation",
@@ -174,37 +833,247 @@
 "ja": "テスラ Optimus と Agility の Digit、有料顧客がいるのは1機種だけ",
 "zh": "特斯拉 Optimus 对比 Agility 的 Digit：目前只有一款人形机器人有付费客户"
 },
+"625b7fd438697a16": {
+"en": "Topband (002139.SZ): Focusing on key actuator components in humanoid robotics, with core investments in coreless motors, drive modules, and dexterous hands",
+"ja": "拓邦股份（002139.SZ）：人型ロボット分野の主要なアクチュエーター部品に注力、コアレスモーター、駆動モジュール、器用なハンド製品を重点展開"
+},
+"62b26a551ee99419": {
+"en": "Unitree Robotics' Hangzhou Robot Company Increases Capital 264-Fold in 3 Months",
+"ja": "宇樹科技（Unitree）傘下の杭州ロボット企業、3ヶ月で増資が264倍に"
+},
 "63da6e17fe25db08": {
 "en": "20,000th OmniHand rolls off the line in Shaoxing as a hands-building-hands line enters mass production",
 "ja": "2万個目の OmniHand が紹興で完成、「ハンドがハンドを作る」ラインが量産入り"
+},
+"64fb71147d725f57": {
+"en": "Toyota to introduce 400,000 robots to factories!? Towards a future where humans and AI work together! Will global manufacturing undergo a drastic change? (Best Car Web)",
+"zh": "丰田将在工厂导入40万台机器人！？迈向人与AI共同工作的未来！全球制造业会发生巨变吗（Best Car Web）"
+},
+"66938eeeddec3986": {
+"en": "GMO AIR to exclusively distribute tactile-enabled robot hands in Japan",
+"zh": "GMO AIR将在日本国内独家销售具备触觉的机器人灵巧手"
+},
+"66e3cb27da697f20": {
+"ja": "器用なハンドが完成品コストの2割を占める、関節モジュールのコスト削減は歩留まりに阻まれる"
+},
+"6765d47bcb31f729": {
+"ja": "AGIBOTと長隆が日常パレードを開始、101台のロボットがフィナーレを飾る",
+"zh": "智元机器人与长隆推出日常巡游，以101台机器人方阵压轴"
+},
+"6838f551a8bb3ecd": {
+"ja": "Figure AI、400台のロボットが5分ごとに互いから学習するトレーニング施設「The Loop」を発表",
+"zh": "Figure AI推出训练设施The Loop，400台机器人每5分钟相互学习一次"
 },
 "68de4494ae1e3058": {
 "en": "Asahi Electronics moves kubi 2.0 telepresence robot to Japan production, adds AI-agent support",
 "zh": "朝日电子远程操作机器人“kubi 2.0”转为日本国内生产，支持 AI 智能体，面向教育和医疗"
 },
+"69d75c873848fa6b": {
+"en": "UBTECH Industrial Humanoid Robots Exceed 5,000 Units Rolled Off Cumulatively",
+"ja": "UBTECHの産業用ヒューマノイドロボット、累計オフライン数が5000台を突破"
+},
 "6a70849a56f8cdb6": {
 "en": "HL Robotics commercialises South Korea's first parking robot, wins 2026 AI award",
 "zh": "HL Robotics 率先在韩国商用停车机器人，获 2026 AI 先导国家奖"
+},
+"6c630190da2a54e0": {
+"ja": "ボストン・ダイナミクスの四足歩行ロボットが2027年にも荷物配送を実施へ（人間による配送を選択しない場合）",
+"zh": "波士顿动力机器人狗或将于2027年实现包裹配送——前提是你不选择人类配送"
+},
+"6c8b1df70f3258b8": {
+"en": "Dubai debut success: Hyperhands launches F1 pinless bionic hand, partners with multiple leading global clients",
+"ja": "ドバイ初披露で大成功：HyperhandsがF1ピンレス生体模倣ハンドを発表、世界の複数の大手顧客と提携を達成"
 },
 "6d0a22df2e3dc31e": {
 "en": "Tesla shows production humanoid Optimus Gen 3, stressing autonomy but giving no sales date",
 "zh": "特斯拉公开量产型人形机器人 Optimus Gen 3，强调自主运行，未说明发售时间"
 },
+"6d79eaad04254c38": {
+"ja": "ボストン・ダイナミクスの「Spot」ロボット、来年より米国で荷物配送を開始へ",
+"zh": "波士顿动力Spot机器人将于明年在美国开始派送包裹"
+},
+"6e14c58743d350b6": {
+"en": "Prices Cut to 60%, Overseas Giants Rush to Buy Chinese Robots, But Truth is Less Glossy",
+"ja": "価格が6割に下がり、海外の大手企業が中国製ロボットの買い付けに奔走するも、実態はそれほど華やかではない"
+},
+"6f7292ec5c502241": {
+"ja": "アドバンスト・マイクロ・デバイセズ (AMD) | AMD株価とリアルタイム気配値",
+"zh": "超威半导体 (AMD) | AMD 股价与实时行情"
+},
+"6fb2878b589525ad": {
+"ja": "テスラ「Optimus」の次を行く、ウォール街が注目する新たな純粋培養型ヒューマノイドロボット銘柄",
+"zh": "超越特斯拉Optimus：华尔街迎来新的纯正人形机器人概念股"
+},
+"70725c56483bbd4c": {
+"ja": "ロボットがロボットを製造：中国、UBTECH製人型ロボット5,000台で工業分野の新記録を樹立",
+"zh": "机器人制造机器人：中国优必选5,000台人形机器人创下工业新纪录"
+},
 "717b2858ab5e1db9": {
 "ja": "テスラ Optimus の競合 1X、初の NEO を友人・家族に納入",
 "zh": "特斯拉 Optimus 的对手 1X 向亲友交付首批 NEO 机器人"
+},
+"718af10ad06b7799": {
+"en": "In 2026, China's Humanoid Robot Shipments Will Account for Over 90% Globally",
+"ja": "2026年、中国のヒューマノイドロボット出荷台数が世界全体の9割超を占める"
+},
+"71d9185b988dc64f": {
+"en": "AGRIST to sequentially introduce a total of 10 harvesting robots starting from spring 2027",
+"zh": "AGRIST将于2027年春季起陆续引入总计10台采摘机器人"
+},
+"72be57e060dc670e": {
+"en": "Yaskawa Electric to launch AI humanoid robot in market by 2028, establishing Humanoid Development Division next March",
+"zh": "安川电机计划于2028年向市场推出AI人形机器人，将于明年3月新设“人形机器人开发本部”"
+},
+"74115847f81ba412": {
+"en": "Chinese robot shows 1080-degree backflip stunt in 3 weeks, breaking global record",
+"ja": "中国のロボットが3週間で1080度バク転スタントを披露、世界記録を更新"
+},
+"742cf8d61ce0ff16": {
+"ja": "傲意科技が力フィードバック付き2指グリッパーを発表、器用なハンド技術が産業用グリッパーへ波及"
+},
+"7533c3c683857520": {
+"ja": "Black Forest Labs、ロボットスタートアップのMimicを9桁の巨額で買収",
+"zh": "Black Forest Labs 斥资九位数收购机器人初创公司 Mimic"
+},
+"7554ecc91097af2d": {
+"ja": "長春新区の光電企業が「器用ハンドの四小龍」と契約締結！"
+},
+"7589a8386a3365f1": {
+"ja": "スター・ダイナミクス、同社初の人型受付ロボットを発表",
+"zh": "星动力发布首款前台人形机器人"
+},
+"75aafb7d1070ce23": {
+"en": "Beijing's Humanoid Robot Shipments Rank First in China Year-to-Date",
+"ja": "今年に入ってからの北京の人型ロボット出荷量が中国国内で1位に"
 },
 "75d7804cef95b26c": {
 "ja": "テスラ Optimus Gen 3、家庭より先に担う仕事とは",
 "zh": "特斯拉 Optimus Gen 3：进入家庭之前会先做哪些工作"
 },
+"765b694bcd24c984": {
+"en": "Japan-originated robots and art toys merge! \"LOVOT × BE@RBRICK JAPANESE POP CULTURE\" POP-UP store announced!",
+"zh": "源自日本的机器人与潮流玩具融合！“LOVOT × BE@RBRICK JAPANESE POP CULTURE”快闪店举办决定！"
+},
+"76b35fbf89f0583a": {
+"ja": "Figure AIの400台のロボットが皿洗いを始動するも、まだうまくこなせてはいない……今のところは",
+"zh": "Figure AI有400台机器人在装洗碗机，但目前还没有一台做得很好……暂时还没有"
+},
+"7743a92ac8e89cd2": {
+"en": "Robots entering oilfields? CNPC and Unitree Robotics plan joint venture for industrial embodied AI",
+"ja": "ロボットが油田へ？中国石油と宇樹科技が産業用身体性AIで合弁会社設立へ"
+},
+"783c0787187968b2": {
+"en": "Beyond Smartphones to Robots: Qualcomm and Japanese Companies Tackle the Practical Application of Physical AI",
+"zh": "从智能手机迈向机器人：高通携手日本企业挑战具身智能的实用化"
+},
+"7863a7f8a3a8d5a3": {
+"ja": "ブラックベリーが車載以外の新たな成長を模索、エヌビディアやクアルコム主導の機会に「乞うご期待」とCEO",
+"zh": "黑莓寻求汽车以外的新增长点，CEO称英伟达与高通主导的机会“敬请期待”"
+},
+"787bfc3b3433bbd4": {
+"ja": "設立から半年でドバイに進出、中国の器用なハンド企業である中科慧思がフラグシップ製品F1を発表"
+},
+"7890bc749c722449": {
+"en": "Reporter's Notebook: Silicon Valley robots rely on Chinese hardware, general models show limited disruption",
+"ja": "記者手記：シリコンバレーのロボットは中国製ハードウェアに依存、汎用モデルの破壊力はまだ限定的"
+},
+"78ef14c169584d89": {
+"en": "Mujin, promoting industrial automation through physical AI and intelligent robots, raises a total of 26.8 billion yen in Series D extension round",
+"zh": "以具身智能和智能机器人推进产业自动化的Mujin株式会社在D轮延伸融资中完成总计268亿日元的资金筹措"
+},
+"78ef295313d84108": {
+"en": "AI in fingertips, GaN in joints: TI's humanoid technology strategy and outlook for the Japanese market",
+"zh": "指尖融入AI，关节采用氮化镓：TI勾勒的人形机器人技术战略及对日本市场的展望"
+},
+"7932fbcb9c5e1a0c": {
+"en": "Lei Jun: China's smartphone market is the 'most outrageous'; Unitree robot officially starts work on auto parts production line; domestically produced global limited 'Batmobile' unveiled, launching on Jan 8 | Geek Morning News",
+"ja": "雷軍：中国スマホ市場は「最も常軌を逸している」；宇樹ロボットが自動車部品の生産ラインに正式配属；国産の世界限定「バットモービル」が公開、1月8日発売｜ギークモーニングニュース"
+},
+"79394c60aa393035": {
+"en": "Renesas and startup Atomic partner to develop semiconductors for humanoid robots",
+"zh": "瑞萨电子与初创公司Atomic合作开发人形机器人半导体"
+},
+"7a09c330f6698097": {
+"en": "Morgan Stanley major outlook: Humanoid robots enter large-scale deployment by 2027! Unitree and Agility Robotics included in top 100 list | Rolling News",
+"ja": "モルガン・スタンレーの重要見通し：人型ロボットが2027年に大規模展開へ突入！宇樹科技、Agility Roboticsがトップ100リストに選出 | ローリングニュース"
+},
+"7a1a5325d4e960ac": {
+"ja": "年末特集：ソフトとハードの連携で突破口、中国が2026年に具身知能（エンボディドAI）商業化の新時代へ"
+},
+"7a4d0b033a168273": {
+"ja": "エヌビディア、ヒューマノイドロボットモデル「SuperSONIC」をオープンソース化；中国A株の関連銘柄が寄り付きで急騰、明眭達が20%のストップ高を記録",
+"zh": "英伟达开源人形机器人模型SuperSONIC；A股概念股早盘大涨，明眭达盘中触及20%涨停"
+},
+"7a680385c8b2d175": {
+"en": "China's Industrial Robot Production Up 17.2% YoY in November",
+"ja": "11月の中国工業用ロボット生産量、前年同月比17.2％増"
+},
+"7c7bd1d8e9fa08f5": {
+"ja": "ロボットハンドに続く新たなフロンティアは「触覚」：現代とサムスンが触覚データに注目",
+"zh": "继机器人灵巧手之后，触觉成下一前沿：现代、三星聚焦触觉数据"
+},
+"7c7e7b7981d1127c": {
+"en": "'Primary school students are already studying robots': Foreign professor marvels at China's basic education system | News Reception Room",
+"ja": "「小学生ですらロボットを研究している」：中国の基礎教育システムの強さに驚嘆する外国籍教授｜ニュース応接室"
+},
+"7df422f6b90221ec": {
+"ja": "アマゾン、ラストマイル配送に向けた四足歩行ロボットのテストを実施",
+"zh": "亚马逊测试四足机器人用于最后一公里配送"
+},
+"7ee4da759735a7e5": {
+"en": "Nikkei average down while TOPIX rises? Reading the AI stock-skewed Nikkei average through the NT multiplier",
+"zh": "日经平均指数下跌而东证指数上涨？通过NT倍率解读偏向AI股票日经平均指数"
+},
+"7ee8186274e2c48c": {
+"en": "ATOM and Dai Nippon Printing Sign Basic Agreement on Domestic Humanoid Development and Social Implementation, Focusing on Physical AI, Components, and Security",
+"zh": "ATOM与大日本印刷就国产人形机器人开发与社会应用签署基本协议，聚焦具身智能、零部件与安全三大主题"
+},
+"7ef3feeb6159381a": {
+"en": "Chinese Personal Robots Accelerate Expansion Worldwide",
+"ja": "中国のパーソナルロボット、世界展開を加速"
+},
+"7f5c28f951b977eb": {
+"ja": "アジリティ・ロボティクス、SPAC上場を控え「Digit」の商用展開を推進",
+"zh": "Agility Robotics (AGLT) 在SPAC上市前将Digit投入商业部署"
+},
+"7faee453bec87ecb": {
+"ja": "アジリティ・ロボティクスは米国で初めて上場したヒューマノイドロボット企業である。同社のロボットはすでにアマゾン、トヨタ、GXOの施設で稼働している。しかし、これを利益を生むビジネスに変えるには何が必要なのか？CES 2027にて、チーフ・ビジネス・エディ",
+"zh": "Agility Robotics是美国第一家上市的人形机器人公司。该公司机器人在亚马逊、丰田和GXO工厂已投入高强度工作。但要将其转化为盈利业务需要什么？在CES 2027上，首席商务编辑"
+},
+"7fe9e4cbdeff22be": {
+"ja": "宇樹科技（Unitree）の王興興氏、ロボットの量産スピードは非常に高速だと発言"
+},
+"8091e4ad66e27c48": {
+"ja": "ドル円価格予想：米5.21%利回りと介入リスクを受け、USD/JPY（162.92）の上値目標は163.99",
+"zh": "美元/日元价格预测：受5.21%国债收益率及干预风险推动，USD/JPY（162.92）上方目标看至163.99"
+},
 "81355139d85e0894": {
 "en": "WSJ podcast asks whether the U.S. can still keep up with China in robots",
 "ja": "WSJ ポッドキャスト：ロボット競争で米国はまだ中国に追いつけるか"
 },
+"813acf1275658b16": {
+"en": "Humanoid robot stocks rally collectively, Unitree Robotics rises over 8%, market turnover hits 18-month low",
+"ja": "人型ロボット関連銘柄が全面高、宇樹科技は8%超の上昇、両市場の売買代金は18カ月ぶりの低水準を更新"
+},
+"819945dde7ed9f65": {
+"ja": "米中ヒューマノイドロボット：工場を制するのはどちらか",
+"zh": "中美人形机器人：谁将主导工厂？"
+},
 "82247aa5a9d69b08": {
 "en": "China's economy in 2026: robots reach mass production, AI agents take off",
 "ja": "2026年の中国経済：ロボット量産、AI エージェントの急拡大が生活を変える"
+},
+"82f618877bb8b386": {
+"en": "Dexterous Hand T1 to Debut at CES 2027",
+"ja": "デクストラスハンド「T1」、CES 2027で初公開へ"
+},
+"8399b3140793e3f7": {
+"ja": "UBTECHのロボットが中国テレコムで「勤務」へ",
+"zh": "优必选机器人将前往中国电信“上班”"
+},
+"84a277fc0fcdccc0": {
+"ja": "ハイパーハンズ、GITEX Global 2026で世界初のピンレス腱駆動F1器用ハンドを発表、ドバイへ商業受注と世界進出の野望をもたらす",
+"zh": "Hyperhands在GITEX Global 2026上首发全球首款无销钉肌腱驱动F1灵巧手，为迪拜带来商业订单与全球雄心"
 },
 "84f4ed17f7eacefa": {
 "en": "Dexterous hands become a high-growth robotics segment; 15 stocks rated by three or more brokers",
@@ -214,37 +1083,260 @@
 "ja": "シャオペン、ヒューマノイド IRON が4年以内に自動車より稼ぐ可能性",
 "zh": "小鹏称 IRON 人形机器人四年内盈利可能超过汽车"
 },
+"86028d547a3f4d84": {
+"en": "Robots now have Chinese ID cards! 2 digits more than yours, but might still not be enough~",
+"ja": "ロボットが中国の身分証を取得！あなたのより2桁多いが、それでも足りないかも～"
+},
+"863aed58436c556e": {
+"ja": "ボストン・ダイナミクス、アトラスの「ロボットハンド」量産に向けたプログラムリードを採用へ：「韓国サプライヤーとの週例ミーティング」",
+"zh": "波士顿动力将为Atlas“机器人手”量产招聘项目负责人：“与韩国供应商进行每周会晤”"
+},
+"86b3fdbeb2d530d1": {
+"en": "Agibot leads the global humanoid robot market! 28.8% share, with Unitree following closely",
+"ja": "智元機器人（Agibot）がグローバル人型ロボット市場をリード！シェア28.8%、宇樹科技がそれに続く"
+},
+"87395bf059b739c7": {
+"ja": "金価格予想：XAU/USDが3,578ドルへ反発、3,663ドル超えで3,779ドルのターゲットが視野に",
+"zh": "黄金价格预测：现货黄金反弹至3,578美元，突破3,663美元后上方目标指向3,779美元"
+},
+"8758608cdf082ec1": {
+"ja": "中国製パーソナルロボットが世界の家庭への進出を加速 | 新経済観察"
+},
 "87cf9bfd9f1b899d": {
 "en": "South Korean humanoids join the U.S.-China robot race on manufacturing strength",
 "ja": "「製造業の実力」を武器に、韓国のヒューマノイドが米中の競争に参入"
+},
+"8840282f0bddbd3a": {
+"en": "One-Click Robot Skill Invocation! Unitree Open-Sources Unitree RobotSkills Library",
+"ja": "ワンクリックでロボットのスキルを呼び出し！ユニツリーが「Unitree RobotSkills」ライブラリをオープンソース化"
+},
+"8ad00b2b58264837": {
+"ja": "第一印象：中国のロボット狼と人型ロボット兵士",
+"zh": "抢先看：中国的机器狼与人形机器人士兵"
+},
+"8aea90eed4529e57": {
+"en": "US Think Tank: Chinese Military Continues to Seek NVIDIA Chips for Drones, Robots and Other Projects",
+"ja": "米シンクタンク：中国軍、ドローンやロボットなどのプロジェクト向けにエヌビディア製チップの調達を継続"
+},
+"8b167ede90b159b8": {
+"en": "Kawasaki Heavy Industries and Foxconn's Foxlink reach basic agreement on AI robot joint venture for semi-humanoids and subscription pricing",
+"zh": "川崎重工与鸿海系广宇科技就AI机器人合资公司达成基本协议，涉及半人形机器人与按月付费模式"
+},
+"8bd997dd4c629796": {
+"en": "Do Japanese people really love robots? Japanese people explore a new relationship between AI and humans (Newsweek Japan)",
+"zh": "日本人真的喜欢机器人吗……日本人探索AI与人类的新关系（《新闻周刊》日本版）"
+},
+"8cf33a2ee5b3642d": {
+"ja": "中国のパーソナルロボット、世界の家庭への導入が加速｜新経済観察"
+},
+"8d4cb08fdda8c439": {
+"ja": "中国のヒューマノイドロボットメーカー、エンタメから製造業へ軸足を移行",
+"zh": "中国人形机器人制造商从娱乐转向制造领域"
 },
 "8f0170ffe29217aa": {
 "ja": "AgiBot、踊って観客を楽しませるヒューマノイド「NORA」を公開",
 "zh": "智元发布会跳舞、能表演的人形机器人 NORA"
 },
+"910a987041b9b970": {
+"ja": "ルネサス、日本のスタートアップAtomとヒューマノイドロボット向けチップを共同開発へ",
+"zh": "瑞萨将与日本初创公司Atom合作开发人形机器人芯片"
+},
+"91252b76038406cb": {
+"en": "Why Are Chinese Robots So Popular? Accelerated Localization and Mass Production",
+"ja": "中国ロボットがこれほど熱い理由：国産化と量産化が加速"
+},
+"917a3fc31b879ebc": {
+"en": "[2nd Batch Sold Out] 20-DOF robotic hand \"Wuji Hand 2\" opens 3rd batch pre-orders — Dual-arm data collection system live demos begin at Mita, Tokyo office | Infoseek News",
+"zh": "[第二期预订售罄] 20自由度机械手“Wuji Hand 2”开启第三期预订 —— 东京三田办公室启动双臂数据采集系统实机演示｜Infoseek News"
+},
 "92391c0313e2264d": {
 "ja": "LG イノテック、CES 2027 でフィジカル AI 製品40点とロボットハンド技術を展示",
 "zh": "LG Innotek 将在 CES 2027 展出 40 款物理 AI 产品与机械手技术"
+},
+"931ea916eaf8606f": {
+"en": "Dai Nippon Printing and Startup ATOM Partner in Development, Manufacturing, and Social Implementation of Domestic Humanoid Robots",
+"zh": "大日本印刷与初创企业ATOM合作推进国产人形机器人的开发、制造与社会应用"
 },
 "934ce7802272156d": {
 "ja": "LG イノテック、CES でロボットハンドと視覚センシング技術を公開へ",
 "zh": "LG Innotek 将在 CES 发布机械手与视觉传感技术"
 },
+"93af928e8d4eb718": {
+"en": "Roomba Mini sells at twice the projected plan, developing demand among younger generations. iRobot Japan strengthens product development tailored to Japan's unique living environment in 2027",
+"zh": "“Roomba Mini”销量达到销售计划的两倍，开拓年轻一代需求。iRobot日本公司2027年将加强针对日本独特居住环境的产品开发"
+},
+"93f3436c8a930717": {
+"en": "What does it mean for Chinese robots to be licensed next year? Social support system begins to take shape",
+"ja": "中国のロボットが来年「ライセンス取得」へ、その意味とは：社会的支援システムの輪郭が見え始める"
+},
+"941800d15a801434": {
+"en": "Shibetsu Town, Hokkaido, Holds Results Presentation for Six Robot Development Teams",
+"zh": "北海道标津町举办6支机器人开发团队成果发布会"
+},
+"9597b34964defc5b": {
+"ja": "斗山ロボティクスがNVIDIA Jetson Thorによるサンディング自動化を実現、CES 2027で初披露へ",
+"zh": "斗山机器人将利用Nvidia Jetson Thor实现打磨自动化，并在CES 2027上首次亮相"
+},
+"99c3a64e203225d1": {
+"en": "Headwaters partners as a technology partner for Physical AI control of MinebeaMitsumi's next-generation 'multi-fingered robot hand'",
+"zh": "Headwaters作为技术合作伙伴，就美蓓亚三美下一代“多指机器人灵巧手”的具身智能控制开展合作"
+},
 "9a4a5f1cfe9fa05d": {
 "ja": "ヒューマノイド相場が失速、Agility Robotics 株が10%安 CES での Digit 5 公開の数日前",
 "zh": "人形机器人涨势消退，Agility Robotics 股价在 CES 发布 Digit 5 前几天下跌 10%"
+},
+"9ab817608463be82": {
+"en": "Japan's physical AI market for manufacturing takes off as AI robots, autonomous control, and digital twins transform next-generation smart factories",
+"zh": "日本面向制造业的具身智能市场全面启动，AI机器人、自主控制与数字孪生变革下一代智能工厂"
+},
+"9b1bcc5a68eda979": {
+"en": "STAR Market humanoid robot stocks surge, Unitree Robotics gains over 10%, STAR Composite Index ETF E Fund up 1.37%",
+"ja": "科創板の人型ロボット関連銘柄が急騰、宇樹科技は10%超の上昇、科創総合指数ETF易方達は1.37%高"
+},
+"9b87fb6b9c2636ad": {
+"en": "Unknown Organization: 2026 China Companion Robot and AI Toy Industry Annual Research Report | Investment Analysis",
+"ja": "調査機関不明：2026年中国コンパニオンロボット・AIおもちゃ産業年間調査報告書｜投資分析"
+},
+"9ba746178c6a30fd": {
+"en": "Dexterous hand price war continues? Inspire-Robots CMO Fang Hainan: The bottleneck is products failing to fully meet downstream demands",
+"ja": "器用なハンドの価格競争が継続？因時科技CMOの房海南：ボトルネックは製品が下流の需要を完全に満たせていないこと"
+},
+"9bbc419476a61d93": {
+"ja": "広発証券、ヒューマノイドロボットに「買い」レーティング：2027年の量産立ち上げとモデルの世代交代が収束、3つの投資テーマが浮上",
+"zh": "广发证券发布人形机器人买入评级：2027年量产爬坡与模型迭代交汇，三大投资主线浮现"
+},
+"9bfc75ecec9b5521": {
+"en": "Japan's End-Effector Market for Collaborative Robots Set to Grow: Electric Grippers, Force Sensors, and Automatic Tool Changers Advance Smart Factories",
+"zh": "日本协作机器人末端执行器市场迎来增长：电动夹爪、力觉传感器与自动更换技术助力智能工厂升级"
+},
+"9cc314546f1d9121": {
+"en": "Quasi-domestic compact humanoid \"D1\" undergoes demonstration testing at JR East's \"TAKANAWA GATEWAY Link Scholars' Hub\" promoting social implementation of robots | ZEALS Co., Ltd. Press Release",
+"zh": "准国产小型人形机器人“D1”在JR东日本推进机器人社会应用的“TAKANAWA GATEWAY Link Scholars' Hub”开展实证实验 | ZEALS株式会社新闻稿"
+},
+"9d38c0cbb0de0b68": {
+"ja": "S&P 500が0.9%下落し、アジア市場が取引終了",
+"zh": "标普500指数下跌0.9%，亚洲股市收盘"
+},
+"9dc78ef7579012cc": {
+"ja": "全身慣性式モーションキャプチャが実現するヒューマノイドロボットの遠隔操作とデータ収集",
+"zh": "全身惯性动作捕捉如何实现人形机器人远程操控与数据采集"
+},
+"9ed12ecb6f05f137": {
+"en": "Japan's Construction Robot Market Enters a New Growth Phase: Physical AI, Automated Construction, and Site Robotics Accelerate Labor-Saving and Productivity",
+"zh": "日本建筑机器人市场迈入全新增长阶段：具身智能、自动施工与现场机器人技术加速建筑业减员增效"
+},
+"9f6798980f110c4b": {
+"ja": "Hyperhands、ピンレスの生体模倣関節を採用したF1器用ハンドを発表",
+"zh": "Hyperhands 发布采用无销仿生关节的 F1 灵巧手"
+},
+"9f998eee08dad7da": {
+"ja": "現代自動車グループ、Motionalのロボタクシーとボストン・ダイナミクスのAtlasをフィーチャーしたティーザーを公開",
+"zh": "现代汽车集团发布包含Motional自动驾驶出租车与波士顿动力Atlas的预告片"
+},
+"9fec8d50a22186d1": {
+"ja": "中国軍がドローンやロボットなどのプロジェクト向けにNVIDIA製チップの調達を継続、米シンクタンクが指摘",
+"zh": "美国智库：中国军方继续为无人机、机器人及其他项目寻求英伟达芯片"
+},
+"a1d54500c9bed23b": {
+"ja": "reComputer J6015 – ロボットおよび物理AI向けのコンパクトなNVIDIA Jetson Thor T5000エッジAIボックス",
+"zh": "reComputer J6015 – 适用于机器人与具身AI的紧凑型英伟达Jetson Thor T5000边缘AI盒子"
+},
+"a2a0a30d4afea9de": {
+"ja": "中国、世界の人形ロボット生産を圧倒的リード",
+"zh": "中国主导全球人形机器人生产"
+},
+"a3991b08d4e5f63e": {
+"ja": "北京科技大学が身体性AI研究院を設立"
+},
+"a40e120348c32e50": {
+"ja": "斗山ロボティクス、CESでNVIDIA技術を統合したAIロボットソリューションを公開へ",
+"zh": "斗山机器人将在CES上展示集成NVIDIA技术的AI机器人解决方案"
+},
+"a4462d4e86a57c58": {
+"ja": "米国の対イラン攻撃の可能性が報じられ、ビットコインが4万7500ドル割れ",
+"zh": "有报道称美国可能对伊朗发动袭击，比特币跌破47,500美元"
 },
 "a5fa1fa9d9cd6dda": {
 "en": "2027 New Year messages from Japan's robot, optical-measurement, die and machine-tool trade associations",
 "zh": "2027 年新年致辞：日本机器人工业会、光学测量机、模具与机械工具各协会"
 },
+"a609274b593fb0b3": {
+"en": "Robots Start Building Robots: Stunning Scenes from China's \"Future Factory\"",
+"ja": "ロボットがロボットを造り始める：中国の「未来工場」の驚くべき光景"
+},
+"a638e938c322f23e": {
+"ja": "中国ヒューマノイドロボット産業：2027年市場展望",
+"zh": "中国人形机器人产业：2027年市场展望"
+},
+"a6bf7ae1e6390b07": {
+"ja": "ボストン・ダイナミクス、Vehoとの契約を通じて荷物配達用ロボット犬を提供",
+"zh": "波士顿动力通过与Veho的协议提供用于包裹递送的机器狗"
+},
+"a73c36776835ecf5": {
+"ja": "甘粛建築職業技術学院の宇樹身体性AI産業学院が正式に発足・看板除幕"
+},
+"a794674c132256a4": {
+"ja": "アマゾン、スイスのロボット企業Rivrを静かに買収、「ラストマイル」自動配送に賭ける",
+"zh": "亚马逊悄然收购瑞士机器人公司Rivr，押注“最后一公里”自动化配送"
+},
+"a834a47931dd2d7a": {
+"en": "Humanoid Robots Caught Up in Escalating US-China Tech War",
+"ja": "人型ロボット、激化する米中ハイテク戦争に巻き込まれる"
+},
+"a8e80a1d30f0b21d": {
+"ja": "ヒューマノイドロボットが洞窟での「救助」動画で閉じ込められた作業員を支援する姿が公開、UBTechの「Walker S3」が救命の可能性を示す",
+"zh": "人形机器人被拍到在洞穴“救援”视频中协助被困矿工——优必选Walker S3展示其拯救生命潜力"
+},
+"aa9624e017486d35": {
+"ja": "現代自動車、ボストン・ダイナミクス社の「Atlas」ロボットと「IONIQ 5」ロボタクシーを対面させる",
+"zh": "现代汽车让波士顿动力Atlas机器人与其IONIQ 5自动驾驶出租车面对面"
+},
+"aaa7917cd385c9a5": {
+"en": "CNPC releases embodied AI brain for energy and chemical industry",
+"ja": "中国石油がエネルギー・化学産業向けの身体性AI脳を発表"
+},
+"aabc29eb33ddb5f5": {
+"ja": "エヌビディア、物理AIの地固め：エッジ市場の間接的支配に向けメディアテックに35億ドルを投資",
+"zh": "英伟达为具身AI奠定基础：对联发科投资35亿美元以间接控制边缘市场"
+},
+"abd4599f5753d282": {
+"ja": "器用な手が器用な手を造る：ロボット産業が「作れる」から「うまく作れる」へ移行"
+},
+"ac2ea63d436311d7": {
+"en": "OpenAI breaks into physical world, dexterous hands take center stage - StockStar",
+"ja": "OpenAIが物理世界に進出、器用なハンドが注目を集める - 証券之星"
+},
+"ac330358ccdd81c5": {
+"ja": "Hyperhands、グローバル展開を拡大しドバイに新型ロボットハンドを持ち込む",
+"zh": "Hyperhands 携新型机器人灵巧手亮相迪拜，加速开拓全球市场"
+},
 "ac38cb1b6f91bb23": {
 "ja": "ロボットハンドブーム：商業化を阻む最大の壁は使用コスト",
 "zh": "灵巧手行业热潮：使用成本是商业闭环的关键障碍"
 },
+"acd083833e2e8f66": {
+"ja": "ボルボ・カーズ、ベルギー工場にヒューマノイドロボットを導入し、2027年の生産現場配備を目指す",
+"zh": "沃尔沃汽车将在其比利时工厂引入人形机器人，目标是在2027年部署到生产车间"
+},
+"ad3b8d3ede671f99": {
+"en": "Robot Industry Weekly: Tesla's Acquisition of EMAG Completed, Unitree G1-D Enters Auto Parts Production Line _ Industry Research _ Research Report",
+"ja": "ロボット業界週報：テスラのEMAG買収が完了、Unitree G1-Dが自動車部品の生産ラインに投入_業界研究_調査レポート"
+},
+"adaf4c0515853ad9": {
+"en": "Japanese stocks: Industries and themes expected to rise in 2027 announced! Analysts favor information/communications and machinery, while defense, space, and IP also attract expectations",
+"zh": "日本股市：公布2027年有望上涨的行业与主题！多数分析师看好“信息通信”与“机械”，同时对“国防”、“航天”和“IP”抱有期待"
+},
 "afe765ab06294b99": {
 "ja": "Agility Robotics（AGLT）が2桁の下落 何が起きたか",
 "zh": "Agility Robotics（AGLT）股价两位数下跌，发生了什么"
+},
+"affde27766a7257f": {
+"ja": "人型ロボットの量産が2027年に加速へ、韓国のサプライヤーに恩恵",
+"zh": "2027年人形机器人量产将加速，韩国供应商迎来利好"
+},
+"b13e41286f2a7b3b": {
+"ja": "イーロン・マスク氏、テスラのOptimusロボットが18ヶ月以内に家事をこなす可能性に言及",
+"zh": "埃隆·马斯克称特斯拉 Optimus 机器人有望在 18 个月内做家务"
 },
 "b15190730d1a0116": {
 "en": "UBTECH passes 5,000 industrial humanoids built; No. 5,000 is a Walker S3 from Liuzhou",
@@ -254,33 +1346,205 @@
 "ja": "ノキア株が12月に上昇スタート、エヌビディアとフィジカル AI の実地試験で AI-RAN を推進",
 "zh": "诺基亚股价 12 月开门上涨，与英伟达以物理 AI 实测推进 AI-RAN"
 },
+"b252fa557b8ee104": {
+"en": "Embodied towards reality, ecosystem co-creation | RH5MK1 dexterous hand released, Inspire-Robots returns with honors",
+"ja": "身体性を現実へ、エコシステムの共創｜RH5MK1器用なハンドが発売、因時科技が栄誉を携えて帰還"
+},
 "b2a4cfca1fa4796b": {
 "en": "Molly Tea and UBTECH open a flagship tea shop run by robots",
 "ja": "茉莉奶白と UBTECH、ロボットが茶を淹れる旗艦店を開業"
+},
+"b3c7a302eb00576d": {
+"en": "Industrial robots at about 70%, services at about 12%: Will shackles on factory robots and unmanned construction machinery be removed? Internal Affairs Ministry's review of local 5G base station relocation regulations and Japan's physical AI",
+"zh": "工业机器人占约70%，服务机器人占约12%：工厂机器人与无人施工机械的束缚能解开吗——总务省地方5G基站移设规定调整与日本具身智能"
+},
+"b4633aa986095a10": {
+"en": "Teach robots to paint and play chess with a single sentence: Unitree opens source UnitreeRobotSkills library without model training",
+"ja": "一言でロボットに絵画やチェスを習得：宇樹科技がモデル訓練不要のUnitreeRobotSkillsライブラリをオープンソース化"
 },
 "b465ca6c82e95d99": {
 "en": "22nd Century Robotics launches, opens Maihama factory and plans to deploy its largely Japan-made humanoid D1",
 "zh": "22世紀ロボティクス株式会社成立，舞滨制作所启用，推动准国产人形机器人“D1”落地"
 },
+"b4e340e1385d8fa5": {
+"ja": "イーロン・マスク氏、ロボットがすべての人に城を建てられるようになる一方、米国の土地コストには12万ドルのギャップがあると主張",
+"zh": "埃隆·马斯克称机器能为所有人建造城堡，但美国土地成本仍存在12万美元的差距"
+},
 "b4fa0d8c14ef8137": {
 "en": "China on the move: giving embodied AI its strongest brain",
 "ja": "進む中国：身体性 AI に「最強の頭脳」を"
+},
+"b71103ab0e6ac020": {
+"ja": "Ego2Dex：人間とロボットハンドの共有潜在表現を通じた器用な操作の学習",
+"zh": "Ego2Dex：通过共享人机手潜在空间学习灵巧操作"
+},
+"b883fc42633214bd": {
+"en": "Dexterous hand industry research: Bridging the last centimeter of physical AI",
+"ja": "器用なハンド産業の研究：物理AIの最後の一センチをつなぐ"
+},
+"b8dc8cb7b7ecca08": {
+"en": "SoftBank's 2027 dream lineup: Tomoya Masaki in the leadoff spot and potential cleanup role, Morishita as starter, Whitley's arrival intensifies competition for a 4th consecutive title",
+"zh": "软银2027年梦幻阵容：正木智也或任恐怖1号位及清垒打者，森下畅仁担任先发，惠特利加入加剧竞争，全力冲刺四连冠"
+},
+"b9b0aefd4e83eb63": {
+"en": "Chinese authorities require the completion of the humanoid robot industry standard system by 2028",
+"ja": "中国当局、2028年までに人型ロボット産業標準システムの構築を要求"
+},
+"ba0c0940a28f7c25": {
+"en": "Collaboration for Physical AI control of next-generation 22-joint multi-fingered robot hand",
+"zh": "面向22关节下一代多指机器人灵巧手的具身智能控制展开合作"
+},
+"ba8e78924037bd81": {
+"en": "Why do robots need to be in human form? Areas where Japan should hold a \"strength,\" as seen from the forefront of physical AI",
+"zh": "为什么机器人必须是“人形”？从物理AI最前沿探寻日本应具备“优势”的领域"
 },
 "ba9f7ed6efe73200": {
 "ja": "深圳の RYSEN Robotics、CES で新型ロボットハンドを展示へ",
 "zh": "深圳 RYSEN Robotics 将在 CES 展示新款灵巧手"
 },
+"baa32927c254cb32": {
+"en": "Robot built by automaker features tactile sensors and 360-degree rotating joints",
+"ja": "自動車メーカーが開発したロボット…触覚センサーと360度回転関節を搭載"
+},
+"bbfea2a074f73ca6": {
+"en": "Panasonic Kurashi Visionary Fund invests in US humanoid robot developer Noble Machines",
+"zh": "松下生活构想基金投资美国人形机器人初创公司Noble Machines"
+},
 "bc66c45f4e316be9": {
 "en": "Global humanoid shipments reach 16,000 in Q3, led by AgiBot and Unitree",
 "ja": "世界のヒューマノイド出荷、第3四半期は1.6万台 AgiBot と Unitree が首位争い"
+},
+"bc67e7ccf4cab63d": {
+"ja": "中国、人型ロボットの感情モードにキルスイッチの設置を提案",
+"zh": "中国提议为人形机器人情感模式设置关闭开关"
+},
+"bd19f4be8960f6c0": {
+"en": "Anthropic developing robots directly? Job posting deleted after publication (JoongAng Ilbo Japanese edition)",
+"zh": "Anthropic将直接开发机器人？招聘公告发布后被删（中央日报日语版）"
+},
+"bd5b4ec9c10d93c5": {
+"en": "Tashan Technology's Fu Yihui: Tactile Sensor Penetration Rate for Dexterous Hands Expected to Reach 90% in Next 2-3 Years",
+"ja": "他山科技の付宜暉氏：器用なハンド用触覚センサーの普及率は今後2〜3年で90%に達する見込み"
+},
+"bdb035d995fb2d22": {
+"en": "Mujin raises 26.8 billion yen to transform global industries with physical AI and robots, bringing total to 86.4 billion yen",
+"zh": "Mujin完成268亿日元融资以用具身智能和机器人变革全球产业，累计融资额达864亿日元"
+},
+"bdb04fb8c009f0b0": {
+"ja": "中国当局が新国家標準を発行、ロボットにデジタル身分を付与"
+},
+"becba35c3fd3aff4": {
+"en": "Teach robots to paint and play chess with a single sentence: Unitree opens source UnitreeRobotSkills library without model training",
+"ja": "一言でロボットに絵画やチェスを習得：宇樹科技がモデル訓練不要のUnitreeRobotSkillsライブラリをオープンソース化"
+},
+"c165033fec526657": {
+"en": "It appears Japanese industry executives from Shin-Etsu Chemical to Tokyo Electron were interviewed all at once!",
+"zh": "据悉，从信越化学到东京电子，日本各行业高管似乎接受了集体采访！"
+},
+"c1658301db85bff6": {
+"ja": "クリスマス商戦がAgility Robotics（AGLT）投資家に大きな利益をもたらす",
+"zh": "圣诞行情为Agility Robotics（AGLT）投资者带来丰厚回报"
+},
+"c2163d5a71a64b9d": {
+"en": "Firaday: Provides Multi-Category Products and Solutions Including Dexterous Hands and Embodied Robots _ Company News",
+"ja": "飛栄達（Firaday）：器用な手や具身ロボットなど多様なカテゴリーの製品とソリューションを提供_会社ニュース"
+},
+"c393713cd35de59a": {
+"ja": "Figure、400台のヒューマノイドロボットで食器洗い機への投入とフリート学習を実施",
+"zh": "Figure拥有400台人形机器人装载洗碗机并以集群形式进行学习"
+},
+"c41c75820d35ffd4": {
+"en": "【CES 2027】From Japan, delivering the future of Physical AI to the world. RoboFounders starts global expansion from JETRO JAPAN PAVILION 'BOOTH 01'",
+"zh": "【CES 2027】源自日本，向世界传递具身智能（Physical AI）的未来。RoboFounders从JETRO JAPAN PAVILION“BOOTH 01”开启全球拓展"
+},
+"c4f62b269d20b784": {
+"en": "Which side of the uncanny valley is FIGUROBOT's AI-enabled humanoid robot \"NIA\" on?",
+"zh": "FIGUROBOT支持AI的人形机器人“NIA”究竟处于恐怖谷的哪一边？"
+},
+"c5e4aaf3406a19df": {
+"en": "Beyond Smartphones to Robots: Qualcomm and Japanese Companies Tackle the Practical Application of Physical AI",
+"zh": "从智能手机迈向机器人：高通携手日本企业挑战具身智能的实用化"
+},
+"c5ee807b3a7a87e9": {
+"ja": "Queens Capital、全米でロボットを稼働させるためシリコンバレーに進出",
+"zh": "Queens Capital扩展至硅谷，让机器人全美上岗"
+},
+"c67153d8d3ab2294": {
+"en": "Unitree founder Wang Xingxing turns more optimistic on robot 'GPT moment'",
+"ja": "宇樹科技の創業者である王興興のロボットの「GPTモーメント」に対する見方がより前向きに"
 },
 "c76f96db4f44dbc6": {
 "en": "\"Mystery black soil\" that could enable farming on the Moon, and robots that pick cherry tomatoes",
 "zh": "可能实现月球农业的“神秘黑土”，以及采摘小番茄的机器人：日本农业新技术"
 },
+"c79c4ba908f0bbee": {
+"en": "Manufacturing Transformed by Robots and AI! Tips for Japanese Companies to Win: What Will Be Demanded of Future Robots? (Page 2/3)",
+"zh": "机器人与AI赋能重塑制造业！日本企业胜出的秘诀是什么？：未来机器人需要具备什么？（第2/3页）"
+},
+"c85c96a0397a825a": {
+"en": "GMO Robot Hand Contest receives applications from 123 teams and 288 participants",
+"zh": "GMO机器人灵巧手大赛吸引123支队伍288人报名"
+},
+"c91da28d9d578cbf": {
+"ja": "「IshowSpeed」が中国製ロボットに挑み失敗：散々飛び蹴りをするも倒せず、自ら疲れ果てて敗北を認める"
+},
+"c9486c6d17fd65a1": {
+"ja": "Unitree Technologyと長虹が身体性AI産業のシナジーについて協議、家庭内シーンの応用を重視"
+},
+"cb4302f2cd793715": {
+"en": "Japan's Robot Digital Twin Market Set to Grow: Integration of Smart Factories, AI Robotics, and Virtual Simulation Accelerates Manufacturing Productivity",
+"zh": "日本机器人数字孪生市场迎来增长：智能工厂、AI机器人技术与虚拟仿真融合加速制造业生产力提升"
+},
+"cbab95af62205bee": {
+"en": "Future Model appointed as exclusive distributor in Japan for AI pet robot Loona",
+"zh": "AI宠物机器人Loona日本独家销售代理商变更为Future Model株式会社"
+},
+"cc0f4cb2e0930164": {
+"ja": "人型ロボット兵士が中国航空ショーで初公開、軍事専門家から懸念の声",
+"zh": "人形机器人士兵亮相中国航展，引发军事专家警惕"
+},
+"cc67e1dda2c96224": {
+"en": "After China's robot soldiers debut, India can't sit still either! Armed humanoid robot appears",
+"ja": "中国のロボット兵士の登場に続き、インドもじっとしていられない！武装した人型ロボットが登場"
+},
+"cc69071d249c14bf": {
+"ja": "投資家が数十億ドルの機会に注目する中、アジリティ・ロボティクス（AGLT）が急騰",
+"zh": "投资者聚焦数十亿美元机遇，Agility Robotics (AGLT) 股价暴涨"
+},
+"ccbe2157f71ae47f": {
+"en": "[CES 2027] Guoe Future announces CES 2027 exhibits, covering dexterous hands, electronic skin, and companion robots",
+"ja": "【CES 2027】国恩未来がCES 2027の展示品を発表、器用なハンド、電子皮膚、見守りロボットを網羅"
+},
+"cd2d6e0f5808419c": {
+"ja": "北京人形機器人創新中心が車輪型人型ロボット「天軼3.0」を発表"
+},
+"cd8e0599f8769fd1": {
+"en": "Middle East's first humanoid robot ETF heavily invests in China: UBTECH and XPeng enter top ten, Chinese listed companies weight 32% second only to US",
+"ja": "中東初の人型ロボットETFが中国に集中投資：優必選、小鵬汽車がともにトップ10入り、中国上場企業のウェートは32%で米国に次ぐ2位"
+},
+"cd928a0bf988ce15": {
+"en": "Dexterous Hand Company GRT Announces Completion of Series C3 Financing",
+"ja": "器用な手を手がける因時科技（GRT）、C3ラウンドの資金調達完了を発表"
+},
 "ce5747fe39eba012": {
 "ja": "医療スタッフ退室後の PIPAC 治療室をヒューマノイドが見守り",
 "zh": "医护离开后，人形机器人负责 PIPAC 治疗室看护"
+},
+"d05009043ca01962": {
+"en": "Gunpla dominates domestic plastic model market, but 'bishops-and-girls x robots' genre heats up recently with domestic market scale reaching 66.4 billion yen",
+"zh": "日本国内塑料模型市场虽由高达模型占据绝对优势，但近年来“美少女×机器人”系列持续火热，国内市场规模达664亿日元"
+},
+"d0a2e5369285dda1": {
+"en": "New Middle East Humanoid Robot ETF Includes UBTECH and Xpeng in Top Ten, Chinese Listed Companies Account for 27%, Second Only to US",
+"ja": "中東の新しい人型ロボットETF、ユービーテックとシャオペンがトップ10入り、中国上場企業のウエイトは27%で米国に次ぐ規模"
+},
+"d13ed56bcc0c6a31": {
+"ja": "週間まとめ：アジリティ・ロボティクス、3億ドル超の受注を報告し2027年の納入を計画",
+"zh": "每周回顾：Agility Robotics报告订单超3亿美元并计划2027年交付"
+},
+"d240f5e5b69455cc": {
+"en": "'China Solution' sets the example for humanoid robot development",
+"ja": "「中国ソリューション」が人型ロボット発展の模範を示す"
 },
 "d30b2ef4e48119f2": {
 "en": "Universities and companies team up to give robots dexterous hands",
@@ -289,6 +1553,25 @@
 "d38d4e9a3d253a48": {
 "ja": "テスラ Optimus と Agility の Digit、有料顧客がいるのは1機種だけ",
 "zh": "特斯拉 Optimus 对比 Agility 的 Digit：目前只有一款人形机器人有付费客户"
+},
+"d565115bd813653f": {
+"ja": "呉蓉：中国が人型ロボットの倫理的レッドライン策定へ、産業の根底にあるロジックを変革"
+},
+"d5a023ad81150ac2": {
+"en": "[Domestic News] Unitree G1-D Dual-Arm Humanoid Robot Deployed in Auto Parts Production Line, Undertaking Multiple Loading and Unloading Operations",
+"ja": "【国内動向】宇樹科技のデュアルアームヒューマノイドロボット「G1-D」が自動車部品の生産ラインに導入され、複数のワークのローディング・アンローディング作業を担当"
+},
+"d65f8855021f2cd7": {
+"en": "China helps build embodied AI 'exam center', global AI large models compete on the same stage",
+"ja": "中国が身体性AIの「試験会場」の構築に参画、世界のAI大規模モデルが同じ舞台で競い合う"
+},
+"d6935b0fb99fedc5": {
+"en": "Japan's market for AI-equipped industrial robots expands as physical AI and autonomous control tech revolutionize manufacturing productivity",
+"zh": "日本搭载AI的工业机器人市场将扩大，具身智能与自主控制技术革新制造现场生产力"
+},
+"d70257aa8405d75d": {
+"ja": "ボストン・ダイナミクスとVeho、荷物配送における「Spot」ロボットのテストで提携",
+"zh": "波士顿动力与Veho合作测试Spot机器人包裹配送"
 },
 "d7f7a172c6da281c": {
 "ja": "AgiBot、身体性 AI アイドルを発表へ ヒューマノイドが娯楽分野に進出",
@@ -302,17 +1585,84 @@
 "en": "Mirai Kikai's layout-marking robot SUMIDAS wins a Robotics Society of Japan award",
 "zh": "未来机械的放线机器人“SUMIDAS”获日本机器人学会“实用化技术奖”"
 },
+"d8b378508949c07b": {
+"ja": "「人間の手に匹敵するには素材のブレークスルーが必要」1万台の器用なハンドの納入はまだ始まりに過ぎず、10万台規模の実用化には依然として溝が存在"
+},
+"d8b9839faff0d1ab": {
+"en": "In-depth report on machinery and equipment industry: Dexterous hands: The 'peak of capability and barrier to mass production' for humanoid robots",
+"ja": "機械設備業界ディープリポート：器用ハンド：「人型ロボットの能力の頂点であり、量産化の関門」"
+},
+"d90d0606fbf4381e": {
+"en": "Another Landmark Added to Shenzhen Robot Valley, UBTECH Robot Building Inaugurated",
+"ja": "深センロボットバレーに新たなランドマーク、UBTECHロボットビルが稼働開始"
+},
 "d9bece06d4bac7aa": {
 "en": "Japan's powered-suit market forecast to reach $341.83M by 2035",
 "zh": "日本动力服市场预计 2035 年扩大至 3.4183 亿美元"
+},
+"db07a2b2df9e9dcd": {
+"en": "Mirai Kagaku wins Robotics Society of Japan's \"Practical Technology Award\" with ink-marking robot \"SUMIDAS\"",
+"zh": "未来机械凭借标线机器人“SUMIDAS”荣获日本机器人学会“实用化技术奖”"
+},
+"dbeb0ccb95342324": {
+"en": "Lights are going out in Chinese factories—robots don't need lights",
+"ja": "中国の工場で消灯が進む――ロボットに照明は不要"
+},
+"dc247d1b29bd6eb8": {
+"en": "Japan's AI robot market for solving labor shortages expands, with autonomous robots and humanoids transforming manufacturing, logistics, and retail sites",
+"zh": "日本面向解决人手短缺的AI机器人市场将扩大，自主机器人与人形机器人变革制造、物流与零售现场"
+},
+"dc4c015eeece5539": {
+"en": "Shipments Account for 90% Globally: Why Are Chinese Robots So Popular?",
+"ja": "出荷台数は世界の9割：中国ロボットがこれほど熱い理由は？"
+},
+"dc8446c866a38e57": {
+"en": "Kanye's wife unveils giant robot modeled after herself, leaving internet stunned as they wonder where to look",
+"zh": "坎爷妻子展示以自己为原型的巨型机器人，造型火辣引网友一片哗然"
+},
+"dcbc8a4e0326ebd3": {
+"en": "Limited-Time Video Now Streaming: [Humanoid Robot Market Insights]",
+"zh": "限时视频热播中【人形机器人市场洞察】"
+},
+"dcdce5162698b86f": {
+"en": "Hong Kong Stocks Movers | Rofei Technology (06871) Rises Over 9%; CyberDream Releases 'Hongjun' Humanoid Robot with Products Undergoing POC Verification in Multiple Customer Scenarios",
+"ja": "香港株動向｜翼菲科技（06871）が9％超上昇、サイバー・ドリームが人型ロボット「鴻鈞」を発表し複数顧客のシナリオでPOC検証を実施中"
+},
+"dd68f833c85bc4fb": {
+"ja": "ロボットハンド1基が4万元超：ロボット本体より高価格な器用ハンドは、身体性AIの次の主戦場となるか？",
+"zh": "单只机器人手售价超4万元：定价高于整机的灵巧手会是具身智能的下一个核心战场吗？"
 },
 "de30c6b843b93d5f": {
 "en": "My 2026: the year China's robots took off",
 "ja": "私の2026年：中国のロボットが「飛んだ」一年"
 },
+"df0ae23567d1dec9": {
+"ja": "AMD、物理AI分野でNVIDIAに対抗するためRobotec.aiを買収",
+"zh": "AMD 收购 Robotec.ai 以在具身智能领域挑战英伟达"
+},
+"dfde7c6431922d65": {
+"ja": "プデュ・ロボティクスがCES 2027に復帰、ヒューマノイドおよびセミヒューマノイドロボットを北米初公開し拡張されたロボットポートフォリオを披露",
+"zh": "普渡机器人将重返CES 2027，在北美首发人形与半人形机器人，展示扩展后的机器人产品组合"
+},
+"e1ed17f7ff1047f4": {
+"ja": "AgiBotのロボットがシーメンスのドイツ工場で「稼働」",
+"zh": "智元机器人“上岗”西门子德国工厂"
+},
+"e3318f4fcc18a1fc": {
+"en": "AGRIST Builds Infrastructure to Integrate Data from Harvesting Robots into Farming Support Apps",
+"zh": "AGRIST构建底层基础设施，将采收机器人获取的数据接入农业支持应用"
+},
+"e448e9078527b7de": {
+"ja": "WEDex：フロンティアモデルは現実世界で2つの器用な手を制御できるか？",
+"zh": "WEDex：前沿模型能否在现实世界中控制两只灵巧手？"
+},
 "e50b1a1185a08b42": {
 "ja": "エヌビディア、ラスベガスの CES 2027 でフィジカル AI とロボットを展示へ",
 "zh": "英伟达计划在拉斯维加斯 CES 2027 展示物理 AI 与机器人"
+},
+"e555065f7d701031": {
+"en": "Companies supporting manufacturing AI implementation emerge one after another; Astellas Pharma and Yaskawa Electric joint venture develops cell manufacturing method using robot AI",
+"zh": "支持制造AI导入的企业层出不穷，安斯泰来制药与安川电机的合资企业利用机器人AI开发细胞制造法"
 },
 "e5e0ac0f79a6f362": {
 "en": "Dexterous hands advance; 15 stocks rated by several brokers",
@@ -326,17 +1676,143 @@
 "en": "Dexterous hands advance; 15 stocks rated by several brokers",
 "ja": "ロボットハンドが進化、15銘柄を複数の証券会社が評価"
 },
+"e7afb4a46c3c7764": {
+"en": "Xiangshan Co. exchanges shares for cash, tactile sensor window only open until 2027",
+"ja": "香山股份が株式を現金に転換、触覚センサーの窓口は2027年まで"
+},
+"e7de1ba7dc8743d4": {
+"en": "TPR Partners with Two Chinese Companies for Humanoid Robots: Development, Manufacturing, and Deployment for the Japanese Market",
+"zh": "TPR与两家中国公司合作推进人形机器人：面向日本市场的开发、制造与部署"
+},
+"ea1d93ca30aca510": {
+"ja": "ボストン・ダイナミクスのアトラスロボット：テストスコア98%が意味するもの",
+"zh": "波士顿动力Atlas机器人：98%的测试得分意味着什么"
+},
+"eb583ed3c9730c76": {
+"en": "UBTECH unveils ultra-bionic humanoid robot sales clerk 'Xiaoyou'",
+"ja": "優必選（UBTECH）が超生体模倣型人型ロボット販売員「小優」を発表"
+},
+"ecbfe8d3ca60288e": {
+"en": "UBTECH Partners with Molini to Explore New Commercial Scenarios for Embodied AI",
+"ja": "UBTECHが茉莉奶白（Molini）と提携し、具身知能の商業化に向けた新たなシナリオを模索"
+},
+"ed2509bd73aadd46": {
+"ja": "モデル学習の需要が完全直駆動型器用ハンドに火をつけ、ロボットR&Dの新たな寵児に",
+"zh": "模型训练需求引爆全直驱灵巧手，成为机器人研发新宠"
+},
+"ed28fdb86d90c118": {
+"ja": "アジア市場は休場、新年に向け来週再開予定",
+"zh": "亚洲市场休市，将于下周新年重新开盘"
+},
+"ed4582c38fb0f6db": {
+"ja": "P Equityによるテスラ「Optimus」の生産レポート",
+"zh": "P Equity发布特斯拉Optimus生产报告"
+},
+"edba0d26a0f2b160": {
+"en": "Robotics as a New Business Pillar: Toyota Envisions the Future of Humans and Robots",
+"zh": "将机器人技术作为全新业务支柱：丰田勾勒人与机器人的未来"
+},
+"ede6d086d1cb306f": {
+"ja": "ボストン・ダイナミクスが箱型ロボット内部の配線を81%削減した理由",
+"zh": "为什么波士顿动力削减了其箱式机器人内部81%的布线"
+},
+"ee75128c97c1e5e1": {
+"ja": "1月2日の米ドル為替レート：米ドルは2027年初頭も強さを維持",
+"zh": "1月2日美元汇率：美元在2027年初继续保持强势"
+},
+"eee3e2f82c3a091f": {
+"en": "Kawasaki Heavy Industries, Misumi, and ugo robot software distribution platform selected by NEDO",
+"zh": "川崎重工、米思米、ugo的机器人软件流通基础设施获NEDO采纳"
+},
+"f0467bfbc72292b5": {
+"en": "[Domestic News] UBTECH Industrial Humanoid Robots Exceed 5,000 Units Rolled Off: Exactly One Year from the 1,000th to the 5,000th Unit",
+"ja": "【国内動向】UBTECHの産業用ヒューマノイドロボット、累計オフライン数が5000台を突破：1000台目から5000台目までちょうど1年"
+},
+"f0dd076b9b6038f6": {
+"en": "Kawasaki Heavy Industries to conduct demonstration tests for AI-powered shipbuilding robot that welds and paints using quadruped walking",
+"zh": "川崎重工将开展AI“造船机器人”实证试验，采用四足步行进行焊接与涂装"
+},
+"f305226edb64d50b": {
+"ja": "首開股份が再び4連続ストップ高、Unitree Technologyのロボット研究開発事業とは直接的なシナジーがないとこれまでも複数回表明"
+},
+"f3fbe285b57d2d48": {
+"en": "Reports: Xiaomi Dexterous Hand Lead Lu Zeyu Returns to Tesla",
+"ja": "シャオミの器用なハンド開発責任者ル・ゼユ氏がテスラに復帰か"
+},
+"f499a2c7f90336a9": {
+"ja": "動画：400台のFigureヒューマノイドロボットが協力して皿洗いを学習",
+"zh": "视频：400台Figure人形机器人协同学习洗碗"
+},
+"f5a2636b07b333be": {
+"ja": "トルコのテック企業、2027年末までに国産ヒューマノイドロボットを公開へ",
+"zh": "土耳其科技企业计划于2027年底前推出国产人形机器人"
+},
+"f5b428c8518f0052": {
+"en": "Robot sales clerks on duty! UBTECH and China Telecom release Xiaoyou: Planned deployment in tens of thousands of business halls",
+"ja": "ロボット販売員が勤務開始！優必選が中国テレコムと共同で「小優」を発表：数万の営業所への導入を計画"
+},
+"f690ef7597db9155": {
+"en": "Zhengzhou, Henan: Robot full industry chain accelerates formation",
+"ja": "河南省鄭州市：ロボットの全産業チェーンの形成が加速"
+},
+"f6c9987e6d513a91": {
+"en": "Robot built by automaker features tactile sensors and 360-degree rotating joints",
+"ja": "自動車メーカーが開発したロボット…触覚センサーと360度回転関節を搭載"
+},
+"f833fe6e38d94d11": {
+"en": "AI Robot Weekly: Unitree Responds to Using 3.5B Idle Funds for Investment; Xiaomi Dexterous Hand Lead Lu Zeyu Reports Return to Tesla; Hikvision Terminates Spin-Off Listing of Hikvision Robotics; Yunji Technology GM Hu Quan Resigns",
+"ja": "AIロボット週刊：ユニツリーが35億元の遊休資金での運用について回答、シャオミのハンド責任者ル・ゼユ氏のテスラ復帰報道、ハイクビジョンがロボット部門のスピンオフ上場を中止、ウンジ・テクノロジーの胡泉GMが辞任ほか"
+},
+"f84b5037a62d0c2f": {
+"ja": "自動車メーカーがクルマづくりのノウハウを活用し、人型ロボットの生産を加速",
+"zh": "汽车制造商利用造车专业知识加大人形机器人生产力度"
+},
+"f850db6a0e49eccf": {
+"ja": "身体性を現実へ、知恵でリーダーシップを形作る——第7回中国ロボット産業年次総会が杭州で開催"
+},
 "f892160d2c0e0f6f": {
 "en": "Baseball umpiring is changing: robot umpires abroad, and where Japan stands",
 "zh": "棒球裁判环境在变：海外引入“机器人裁判”，日本进展如何？"
+},
+"fa7cec19a11e9231": {
+"en": "Farewell gathering honoring achievements of former Yaskawa Electric President Masahiro Ogawa... Chairman Hiroshi Ogasawara: 'The company-wide dream of robots with intelligence'",
+"zh": "追思安川电机前社长小川昌寛成就的告别会……会长小笠原浩：“全公司共同追求拥有智能的机器人梦想”"
+},
+"fa89859d9c505b5a": {
+"en": "Weihong Electronics responds on Dec 23 regarding humanoid robots: Associated company Hamm Electronics supplies dexterous hand motors and modules, offering advantages in torque and temperature rise",
+"ja": "維宏股份が12月23日、人型ロボットについて回答：関連会社の漢姆電子が器用なハンド用モーターおよびモジュールを供給、トルクや温度上昇の面で優位性"
+},
+"fad914ae649eba04": {
+"ja": "Nvidia、中国軍のロボット犬に関する懸念を受け宇树科技（Unitree）を審査へ",
+"zh": "因解放军机器狗相关质询，Nvidia 将审查宇树科技"
 },
 "fb567f9df90393b9": {
 "en": "One firm's valuation equals ten years of industry revenue: what is left of dexterous hands beyond the bubble?",
 "ja": "1社の評価額が業界10年分の売上に匹敵 ロボットハンド業界にバブル以外の何が残るか"
 },
+"fb6a2d36f9733644": {
+"en": "2026 RCAP Asia-Pacific RoboCup held in Changsha; humanoid robots compete in future scenarios",
+"ja": "2026 RCAPアジア太平洋ロボカップが長沙で開催、人型ロボットが未来のシナリオで競い合う"
+},
+"fcbf24f013a36333": {
+"en": "Toyota Motomachi plant to introduce AI and robots through full-scale overhaul of mass production line - production to resume in 2033",
+"zh": "丰田元町工厂通过全面改造量产线引入AI和机器人——预计2033年恢复生产"
+},
+"fe503e021d6ffb01": {
+"ja": "ボストン・ダイナミクスのアトラス、高度な自動物流を実演するヒューマノイドロボット",
+"zh": "波士顿动力Atlas人形机器人展示先进的自动化物流"
+},
 "febabab96e14270d": {
 "en": "Wang Xingxing and Unitree tackle the \"last few millimetres\" of humanoid robots",
 "ja": "王興興氏と Unitree、ヒューマノイドの「最後の数ミリ」に挑む"
+},
+"fed5fa8d31c4a666": {
+"ja": "Figure AIの400台のロボットによる皿洗い実験施設「The Loop」の内部",
+"zh": "走入Figure AI拥有400台机器人的洗碗实验室The Loop"
+},
+"ffb4c09a5fa0b73a": {
+"ja": "ボストン・ダイナミクスの「ロボット犬」Spot、ホリデーシーズンに向けて二足歩行を習得",
+"zh": "波士顿动力的“机器狗”Spot为假期学会了双足行走"
 }
 }
 }
