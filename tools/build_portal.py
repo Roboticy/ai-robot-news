@@ -40,8 +40,8 @@ def canonical_url(url):
 
 
 def topic_of(title, kind):
-    if kind in ("hand", "market"):
-        return {"hand": "hands", "market": "markets"}[kind]
+    if kind in ("hand", "market", "musk"):
+        return {"hand": "hands", "market": "markets", "musk": "musk"}[kind]
     value = title.lower()
     return next((topic for topic, terms in TOPICS if any(term in value for term in terms)), "robots")
 
@@ -75,8 +75,13 @@ def markdown_articles(text, kind):
 
 
 def own_articles(stock_dir=None, offline=False):
-    """Every story from our robot, hand and market editions, oldest source first."""
+    """Every story from our robot, hand, Musk and market editions, oldest source first."""
     result, states = [], {}
+    # First, so that the robot or hand edition wins when both carry the same article.
+    for path in sorted((ROOT / "musk-news").glob("20??-??.json")):
+        result.extend(dict(a, kind="musk") for a in json.loads(path.read_text(encoding="utf-8")))
+    if (ROOT / "musk-news/feed.json").exists():
+        states["musk"] = json.loads((ROOT / "musk-news/feed.json").read_text(encoding="utf-8"))["status"]
     for directory, kind, files in [(ROOT, "robot", "AI_Robot_News_*.md"), (ROOT / "dexterous-hand-news", "hand", "Dexterous_Hand_News_*.md")]:
         for path in sorted(directory.glob(files)):
             result.extend(markdown_articles(path.read_text(encoding="utf-8"), kind))
@@ -125,7 +130,8 @@ def stories_from(articles, companies):
         stories[url] = {"id": hashlib.sha256(url.encode()).hexdigest()[:16], "url": article["url"], "d": day, "title": {"orig": headline},
                         "src": article.get("source", ""), "summary": summary, "summary_zh": summary_zh, "language": article.get("language", "English"),
                         "section": article.get("section", ""), "published_at": article.get("published_at"), "kind": article["kind"],
-                        "topic": topic_of(headline, article["kind"]), "cos": about[:4]}
+                        "topic": topic_of(headline, article["kind"]), "cos": about[:4],
+                        "musk": ledger.musk_areas(headline, article.get("section") if article["kind"] == "musk" else None)}
     return sorted(stories.values(), key=lambda s: (s["d"], s.get("published_at") or ""), reverse=True)
 
 
@@ -140,7 +146,7 @@ def write(catalog, api_key=None):
     localize.save_cache(cache, {item["id"] for item in news})
     localize.group_stories(news)
     for item in news:
-        for key in ("section", "cos", "published_at"):
+        for key in ("section", "cos", "published_at", "musk"):
             if not item.get(key):
                 item.pop(key, None)
     cutoff = (date.fromisoformat(news[0]["d"]) - timedelta(days=RECENT_DAYS)).isoformat() if news else ""
@@ -164,6 +170,7 @@ def main():
     _, events, _ = ledger.check()
     by_id = {story["id"]: story for story in news}
     for event in events:
+        ledger.tag_event(event)
         if event.get("story") in by_id:  # a reviewed event also links its story to the companies
             story = by_id[event["story"]]
             story["cos"] = list(dict.fromkeys(story["cos"] + event["cos"]))[:5]

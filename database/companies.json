@@ -203,5 +203,9 @@
 {"id": "churchill", "name": {"en": "Churchill Capital Corp XI", "zh": "Churchill Capital Corp XI", "ja": "Churchill Capital Corp XI"}, "group": "capital", "cc": "US", "alias": ["丘吉尔资本"]},
 {"id": "sksquare", "name": {"en": "SK Square", "zh": "SK Square", "ja": "SK スクエア"}, "group": "capital", "cc": "KR", "site": "https://www.sksquare.com/kor/index.do"},
 {"id": "softbank", "name": {"en": "SoftBank Group", "zh": "软银集团", "ja": "ソフトバンクグループ"}, "group": "capital", "cc": "JP", "city": {"en": "Tokyo", "zh": "东京", "ja": "東京"}, "founded": 1981, "site": "https://group.softbank/", "ref": "https://www.wikidata.org/wiki/Q201653", "alias": ["SoftBank", "软银", "ソフトバンク"]},
-{"id": "unichem", "name": {"en": "Unichem", "zh": "Unichem", "ja": "Unichem"}, "group": "capital", "cc": "KR"}
+{"id": "unichem", "name": {"en": "Unichem", "zh": "Unichem", "ja": "Unichem"}, "group": "capital", "cc": "KR"},
+{"id": "spacex", "name": {"zh": "SpaceX", "en": "SpaceX", "ja": "SpaceX"}, "group": "venture", "cc": "US", "city": {"en": "Starbase", "zh": "星舰基地", "ja": "スターベース"}, "founded": 2002, "site": "https://www.spacex.com", "alias": ["Starlink", "Starshield", "星链", "スペースX", "スターリンク"], "logo": "spacex.png"},
+{"id": "xai", "name": {"zh": "xAI（SpaceX 旗下）", "en": "xAI (SpaceX)", "ja": "xAI（SpaceX 傘下）"}, "group": "model", "cc": "US", "founded": 2023, "site": "https://x.ai", "alias": ["xAI", "SpaceXAI"]},
+{"id": "neuralink", "name": {"zh": "Neuralink", "en": "Neuralink", "ja": "Neuralink"}, "group": "venture", "cc": "US", "founded": 2016, "site": "https://neuralink.com", "alias": ["ニューラリンク"], "logo": "neuralink.png"},
+{"id": "boringco", "name": {"zh": "The Boring Company", "en": "The Boring Company", "ja": "The Boring Company"}, "group": "venture", "cc": "US", "founded": 2016, "site": "https://www.boringcompany.com", "alias": ["Boring Company"], "logo": "boringco.png"}
 ]

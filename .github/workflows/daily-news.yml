@@ -13,7 +13,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
         with:
@@ -34,6 +34,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -u ai_robot_news_automation.py
+      - name: Generate Musk company news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u musk_news.py
       - name: Refresh integrated portal
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -41,7 +45,7 @@ jobs:
       - name: Push
         run: |
           git add latest.html AI_Robot_News_*.html AI_Robot_News_*.md history.json feed.json status.json
-          git add hub/data database
+          git add hub/data database musk-news
           git diff --cached --quiet || git commit -m "update $(date -u +%Y.%m.%d)"
           bash .github/scripts/push-generated.sh
       - name: Deploy committed edition

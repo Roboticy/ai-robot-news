@@ -2,7 +2,7 @@
 'use strict';
 (() => {
   const {$, t, esc, say, icon} = R;
-  const only = (...kinds) => R.data.events.filter(event => kinds.includes(event.kind));
+  const only = (...kinds) => R.industry.filter(event => kinds.includes(event.kind));
   const bar = (share, group) => `<span class="bar"><i data-group="${esc(group)}" style="width:${Math.max(1, share * 100).toFixed(1)}%"></i></span>`;
   const gather = (rows, key) => rows.reduce((map, row) => { const name = key(row); map.has(name) ? map.get(name).push(row) : map.set(name, [row]); return map; }, new Map());
   const block = (title, html, note = '') => `<section class="block"><h2>${esc(title)}</h2>${note ? `<p class="hint">${esc(note)}</p>` : ''}${html}</section>`;
@@ -11,7 +11,7 @@
     const makers = R.data.companies.filter(firm => firm.group === 'hand').map(firm => ({firm, events: R.eventsOf(firm.id)})).sort((a, b) => b.events.length - a.events.length);
     const size = makers.map(({firm, events}) => events.find(event => event.kind === 'volume' && event.count && /hand/i.test(event.unit)) || null).filter(Boolean).sort((a, b) => b.count - a.count);
     const card = ({firm, events}) => { const top = R.worth(firm.id), latest = events[0]; return `<a class="card" href="#/company/${firm.id}">${R.badge(firm.id, true)}<div><h3>${esc(say(firm.name))}</h3><small>${esc(R.place(firm.cc))}${top ? ` · ${t('估值', 'valued at', '評価額')} ${R.money(top.value.usd)}` : ''}</small><p>${latest ? esc(say(latest.text)) : ''}</p></div></a>`; };
-    const news = R.data.news.filter(story => story.topic === 'hands' && !story.dup).slice(0, 12), others = R.data.events.filter(event => event.part === 'hand' || ['joyson', 'zhaowei', 'samsung', 'lginnotek'].includes(event.cos[0]) && event.kind === 'launch');
+    const news = R.data.news.filter(story => story.topic === 'hands' && !story.dup).slice(0, 12), others = R.industry.filter(event => event.part === 'hand' || ['joyson', 'zhaowei', 'samsung', 'lginnotek'].includes(event.cos[0]) && event.kind === 'launch');
     $('#page').innerHTML = `${R.heading(R.label('hands'), t('灵巧手、夹爪和触觉：谁在做、做了多少、卖给谁', 'Hands, grippers and touch: who makes them, how many, and for whom', 'ハンド、グリッパー、触覚。誰が、どれだけ、誰に向けて作るか'))}
       ${block(t('已披露的交付数量', 'Disclosed deliveries', '公表された納入数'), `<ul class="bars">${size.map(event => `<li>${R.firmLink(event.cos[0])}${bar(event.count / size[0].count, 'hand')}<b>${R.count(event.count)}</b><small>${period(event)} · ${R.source(event.url, event.src)}</small></li>`).join('')}</ul>`, t('各家统计口径和截止时间不同，不宜直接排名。', 'Companies count differently and at different dates, so this is not a ranking.', '集計方法と時点が異なるため、順位ではありません。'))}
       ${block(t('厂商', 'Makers', 'メーカー'), `<div class="cards">${makers.filter(({events}) => events.length).map(card).join('')}</div>${makers.some(({events}) => !events.length) ? `<p class="also-list">${t('也在关注', 'Also followed', 'ほかに注目')} ${makers.filter(({events}) => !events.length).map(({firm}) => R.firmLink(firm.id)).join('')}</p>` : ''}`)}
@@ -23,7 +23,7 @@
     const fixed = {cumulative: t('累计', 'to date', '累計'), 'conditional orders': t('有条件订单', 'conditional orders', '条件付き受注')}[event.period];
     return esc(fixed || event.period || R.day(event.d));
   }
-  const UNIT = {humanoid: ['人形机器人', 'humanoids', 'ヒューマノイド'], robot: ['机器人', 'robots', 'ロボット'], 'full-size humanoid': ['全尺寸人形', 'full-size humanoids', 'フルサイズ機'], 'industrial humanoid': ['工业人形', 'industrial humanoids', '産業用ヒューマノイド'], hand: ['灵巧手', 'hands', 'ハンド'], 'service robot': ['服务机器人', 'service robots', 'サービスロボット'], 'personal robot': ['个人机器人', 'personal robots', '個人向けロボット'], 'M1 home humanoid': ['家用人形 M1', 'M1 home humanoids', '家庭向け M1'], 'robot joint module': ['机器人动力模组', 'robot power modules', 'ロボット駆動モジュール'], 'industrial robot': ['工业机器人', 'industrial robots', '産業用ロボット'], 'tactile sensor': ['触觉传感器', 'tactile sensors', '触覚センサー'], 'adaptive gripper': ['自适应夹爪', 'adaptive grippers', '適応グリッパー'], 'Journey chip': ['征程芯片', 'Journey chips', 'Journey チップ']};
+  const UNIT = {humanoid: ['人形机器人', 'humanoids', 'ヒューマノイド'], robot: ['机器人', 'robots', 'ロボット'], 'full-size humanoid': ['全尺寸人形', 'full-size humanoids', 'フルサイズ機'], 'industrial humanoid': ['工业人形', 'industrial humanoids', '産業用ヒューマノイド'], hand: ['灵巧手', 'hands', 'ハンド'], 'service robot': ['服务机器人', 'service robots', 'サービスロボット'], 'personal robot': ['个人机器人', 'personal robots', '個人向けロボット'], 'M1 home humanoid': ['家用人形 M1', 'M1 home humanoids', '家庭向け M1'], 'robot joint module': ['机器人动力模组', 'robot power modules', 'ロボット駆動モジュール'], 'industrial robot': ['工业机器人', 'industrial robots', '産業用ロボット'], 'tactile sensor': ['触觉传感器', 'tactile sensors', '触覚センサー'], 'adaptive gripper': ['自适应夹爪', 'adaptive grippers', '適応グリッパー'], vehicle: ['辆车', 'vehicles', '台（車）'], launch: ['次发射', 'launches', '回（打ち上げ）'], participant: ['名植入者', 'implant participants', '名（参加者）'], 'Journey chip': ['征程芯片', 'Journey chips', 'Journey チップ']};
   const unit = event => esc(UNIT[event.unit] ? t(...UNIT[event.unit]) : event.unit || '');
   R.pages.output = () => {
     const shares = R.data.shares, rows = only('volume').filter(event => event.count), rest = 100 - shares.rows.reduce((sum, [, share]) => sum + share, 0), max = shares.rows[0][1];
@@ -43,9 +43,9 @@
 
   let money = 'all';
   R.pages.funding = () => {
-    const rows = only('fund', 'list').filter(event => money === 'all' || R.firm.get(event.cos[0])?.group === money), sized = rows.filter(event => event.amount).sort((a, b) => b.amount.usd - a.amount.usd), year = R.data.asOf.slice(0, 4) - 1 + R.data.asOf.slice(4, 7);
+    const pool = money === 'venture' ? R.data.events : R.industry, rows = pool.filter(event => ['fund', 'list'].includes(event.kind)).filter(event => money === 'all' || R.firm.get(event.cos[0])?.group === money), sized = rows.filter(event => event.amount).sort((a, b) => b.amount.usd - a.amount.usd), year = R.data.asOf.slice(0, 4) - 1 + R.data.asOf.slice(4, 7);
     const recent = sized.filter(event => event.d.slice(0, 7) >= year), sum = recent.reduce((total, event) => total + event.amount.usd, 0), values = new Map();
-    for (const event of R.data.events) if (event.value && !values.has(event.cos[0]) && (money === 'all' || R.firm.get(event.cos[0])?.group === money)) values.set(event.cos[0], event);
+    for (const event of pool) if (event.value && !values.has(event.cos[0]) && (money === 'all' || R.firm.get(event.cos[0])?.group === money)) values.set(event.cos[0], event);
     const ranked = [...values.values()].sort((a, b) => b.value.usd - a.value.usd).slice(0, 15);
     const scale = (usd, top) => Math.sqrt(usd / top);
     $('#page').innerHTML = `${R.heading(R.label('funding'), t('只记有出处的融资、上市和估值', 'Only rounds, listings and valuations with a source', '出典のある資金調達、上場、評価額だけを記録'), R.pick('group', t('类别', 'Group', '分類'), [['all', t('所有类别', 'All groups', '全分類')], ...Object.entries(R.data.groups).filter(([key]) => !['user', 'capital'].includes(key)).map(([key, label]) => [key, say(label)])], money))}
@@ -66,7 +66,7 @@
 
   R.pages.plans = () => {
     const month = R.data.asOf.slice(0, 7), half = (() => { const date = new Date(R.data.asOf); date.setUTCMonth(date.getUTCMonth() + 6); return date.toISOString().slice(0, 7); })();
-    const rows = R.data.events.filter(event => event.due).sort((a, b) => a.due.localeCompare(b.due)), part = test => rows.filter(test);
+    const rows = R.industry.filter(event => event.due).sort((a, b) => a.due.localeCompare(b.due)), part = test => rows.filter(test);
     const shelf = (title, list, note) => list.length ? block(title, `<ul class="due wide">${list.map(event => `<li><b>${R.day(event.due)}</b><div>${event.cos.map(id => R.firmLink(id)).join('')}<p>${esc(say(event.text))}</p><small>${t('说于', 'stated', '発表')} ${R.day(event.d)} · ${R.source(event.url, event.src)}</small></div></li>`).join('')}</ul>`, note) : '';
     $('#page').innerHTML = `${R.heading(R.label('plans'), t('公司说过要做的事，到期后对照有没有做到', 'What companies said they would do, checked when the date arrives', '企業が掲げた計画を、期限が来たら照合'))}
       ${shelf(t('已过期，等待核对', 'Past due, to be checked', '期限超過・確認待ち'), part(event => event.due < month), t('到了日期不等于没有做到，只表示我们还没有记录到结果。', 'Past due does not mean missed. We have not yet recorded the outcome.', '期限超過は未達を意味しません。結果をまだ記録していない状態です。'))}${shelf(t('六个月内', 'Within six months', '6か月以内'), part(event => event.due >= month && event.due <= half))}${shelf(t('更晚', 'Later', 'それ以降'), part(event => event.due > half))}`;
@@ -153,7 +153,7 @@
       ${point(t('自动补充的事件', 'Automatic additions', '自動で追加されるイベント'), t(`每天的程序会从当天新闻里提取新事件。数字、日期或公司对不上原文的会被拒收，通过的标“自动”，表示还没有复核。目前有 ${auto} 条。`, `A daily run extracts new events. Any figure, date or company that does not match the article is rejected. Accepted ones are marked “Auto” until reviewed. There are ${auto} now.`, `毎日、当日のニュースから新しいイベントを抽出します。数字・日付・企業が原文と合わないものは除外し、残ったものには確認が済むまで「自動」と表示します。現在${auto}件です。`))}
       ${point(t('没有的就空着', 'Gaps stay empty', '不明な点は空欄'), t('账本从 2026 年 6 月以后的报道开始建，更早的历史不完整。没有出处的估值、供应关系和人数，我们不填也不估。', 'The ledger is built from reports since June 2026, so earlier history is incomplete. Valuations, suppliers and other facts without a source are left out.', '台帳は2026年6月以降の報道から作成しており、それ以前の履歴は不完全です。出典のない評価額や取引関係は記載も推定もしません。'))}
       ${point(t('基本资料与标志', 'Basic facts and logos', '基本情報とロゴ'), t('成立年份和总部部分取自 Wikidata（CC0），公司页附有链接。标志取自各公司官网，仅用于识别，权利归各公司。', 'Founding years and headquarters partly come from Wikidata (CC0), linked on each page. Logos come from the companies’ own sites, identify them only, and belong to them.', '設立年と本社の一部は Wikidata（CC0）に基づき、企業ページにリンクを付けています。ロゴは各社の公式サイトから取得した識別用のもので、権利は各社に帰属します。'))}
-      <section><h2>${t('更新情况', 'Update status', '更新状況')}</h2><div class="scroll"><table><tbody>${[['robot', 'AI Robot News', 36, '../latest.html'], ['hand', 'Dexterous Hand News', 36, '../dexterous-hand-news/latest.html'], ['market', 'Stock Market Daily', 30, 'https://roboticy.github.io/stock-market-daily/latest.html']].map(([key, name, hours, url]) => `<tr><th scope="row"><a href="${url}">${name}</a></th><td>${state(R.data.feeds[key], hours)}</td><td>${t('检查于', 'checked', '確認')} ${when(R.data.feeds[key]?.checked_at)}</td></tr>`).join('')}</tbody></table></div></section>
+      <section><h2>${t('更新情况', 'Update status', '更新状況')}</h2><div class="scroll"><table><tbody>${[['robot', 'AI Robot News', 36, '../latest.html'], ['hand', 'Dexterous Hand News', 36, '../dexterous-hand-news/latest.html'], ['musk', t('马斯克产业', 'Musk companies', 'マスク氏の事業'), 36, '#/musk'], ['market', 'Stock Market Daily', 30, 'https://roboticy.github.io/stock-market-daily/latest.html']].map(([key, name, hours, url]) => `<tr><th scope="row"><a href="${url}">${name}</a></th><td>${state(R.data.feeds[key], hours)}</td><td>${t('检查于', 'checked', '確認')} ${when(R.data.feeds[key]?.checked_at)}</td></tr>`).join('')}</tbody></table></div></section>
       <section><h2>${t('发现错误', 'Found a mistake', '誤りを見つけたら')}</h2><p><a href="https://github.com/Roboticy/ai-robot-news/issues" target="_blank" rel="noopener noreferrer">${t('在 GitHub 上告诉我们', 'Tell us on GitHub', 'GitHub でお知らせください')}</a></p></section></div><p class="copyright">© ${new Date().getFullYear()} Roboticy</p>`;
   };
 })();

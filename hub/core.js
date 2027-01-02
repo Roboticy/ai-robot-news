@@ -59,7 +59,7 @@ const R = window.R = {pages: {}, data: null, story: new Map(), firm: new Map(), 
   R.onPick = act => all('[data-pick]').forEach(select => select.onchange = () => act(select.dataset.pick, select.value));
 
   R.nav = () => [
-    [t('每天', 'Daily', '毎日'), [['today', 'sun', t('今日', 'Today', '今日')], ['news', 'newspaper', t('全部新闻', 'All news', 'すべてのニュース')], ['markets', 'candlestick-chart', t('股市与宏观', 'Markets', '市場・マクロ')]]],
+    [t('每天', 'Daily', '毎日'), [['today', 'sun', t('今日', 'Today', '今日')], ['musk', 'rocket', t('马斯克产业', 'Musk companies', 'マスク氏の事業')], ['news', 'newspaper', t('全部新闻', 'All news', 'すべてのニュース')], ['markets', 'candlestick-chart', t('股市与宏观', 'Markets', '市場・マクロ')]]],
     [t('产业', 'Industry', '産業'), [['hands', 'hand', t('灵巧手', 'Dexterous hands', 'ロボットハンド')], ['output', 'factory', t('产量与出货', 'Output', '生産・出荷')], ['adoption', 'map-pin-check', t('谁在用', 'Who uses them', '導入先')], ['funding', 'banknote', t('融资与上市', 'Funding', '資金調達')], ['sourcing', 'package', t('供应与零件', 'Supply', '部品供給')], ['plans', 'calendar-clock', t('计划跟踪', 'Plan tracker', '計画の追跡')]]],
     [t('资料', 'Reference', '資料'), [['companies', 'building-2', t('公司', 'Companies', '企業')], ['links', 'waypoints', t('公司往来', 'Connections', '企業のつながり')], ['compare', 'scale', t('并排看', 'Side by side', '並べて比較')], ['ledger', 'notebook-text', t('事件账本', 'Event ledger', 'イベント台帳')], ['method', 'badge-check', t('数据说明', 'How we work', 'データについて')]]]];
   R.label = key => R.nav().flatMap(([, rows]) => rows).find(([name]) => name === key)?.[2];
@@ -142,6 +142,7 @@ const R = window.R = {pages: {}, data: null, story: new Map(), firm: new Map(), 
       const reply = await fetch('data/catalog.json', {cache: 'no-cache'});
       if (!reply.ok) throw new Error(reply.status);
       R.data = await reply.json();
+      R.industry = R.data.events.filter(event => !event.side);
       R.data.companies.forEach(firm => R.firm.set(firm.id, firm));
       R.data.news.forEach(story => R.story.set(story.id, story));
       addEventListener('hashchange', () => R.show());

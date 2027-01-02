@@ -10,7 +10,7 @@ from tools import ledger
 STORY = {"id": "s1", "d": "2026-12-30", "kind": "robot", "cos": ["acme"], "url": "https://example.com/a", "src": "Outlet",
          "title": {"en": "Acme raises $50 million"}, "sum": {"en": "Acme raised $50 million on December 29 to build 200 robots.", "zh": "Acme 于 12 月 29 日融资 5000 万美元，将制造 200 台机器人。"}}
 GOOD = {"story": "s1", "d": "2026-12-29", "kind": "fund", "cos": ["acme"], "amount_cur": "USD", "amount_bn": 0.05,
-        "text_zh": "融资 5000 万美元", "text_en": "Raised $50 million", "text_ja": "5000万ドルを調達"}
+        "text_zh": "Acme 融资 5000 万美元", "text_en": "Acme Raised $50 million", "text_ja": "Acme 5000万ドルを調達"}
 
 
 class LedgerTests(unittest.TestCase):
@@ -53,7 +53,7 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(0, self.add({}, story=again))
 
     def test_unsupported_answers_are_rejected(self):
-        for change in ({"text_en": "Raised $80 million"}, {"text_zh": "融资 9000 万美元"}, {"cos": ["ghost"]}, {"cos": ["bolt"]}, {"kind": "rumour"},
+        for change in ({"text_en": "Acme raised $80 million"}, {"text_en": "Another firm raised $50 million", "text_zh": "另一家公司融资 5000 万美元", "text_ja": "別の会社が5000万ドルを調達"}, {"text_zh": "融资 9000 万美元"}, {"cos": ["ghost"]}, {"cos": ["bolt"]}, {"kind": "rumour"},
                        {"d": "2027-03-01"}, {"d": "2025-01-01"}, {"d": "yesterday"}, {"story": "zz"}, {"kind": "supply"}, {"text_ja": "raised money"},
                        {"amount_bn": 50}, {"amount_bn": 0.5}, {"kind": "deploy", "count": 900}, {"text_ja": "8000万ドルを調達"}):
             self.assertEqual(0, self.add(change), change)

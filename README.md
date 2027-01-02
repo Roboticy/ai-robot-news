@@ -7,7 +7,7 @@
 - [Dexterous Hand daily](https://roboticy.github.io/ai-robot-news/dexterous-hand-news/latest.html)
 - [Stock Market daily](https://roboticy.github.io/stock-market-daily/latest.html)
 
-The existing editions remain available. The hub, branded Roboticy, combines the three
+The existing editions remain available. The hub, branded Roboticy, combines these
 feeds with our own company ledger. Visiting a page does not call an AI API. The mark in
 `hub/assets/brand` is original.
 
@@ -27,6 +27,15 @@ Everything on the company, funding, supply, output and plan pages comes from `da
 
 No company data is imported from another tracker. Keep it that way: read the original
 article and cite it. Logos come from each company's own site and only identify it.
+
+## Musk companies
+
+`musk_news.py` runs with the AI Robot edition and covers Tesla, Optimus, SpaceX, xAI, Neuralink
+and the smaller ventures. It searches in English, Chinese and Japanese, reads the original
+articles, and drops share-price chatter, personal news, old reports and repeats. Each month is
+one file in `musk-news/`. `#/musk` adds every robot, hand or market story that names one of
+these companies, and their ledger events. Cars and rockets are marked `side` during the build,
+so the robot output, funding and plan pages leave them out.
 
 ## Languages
 
