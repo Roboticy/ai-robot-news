@@ -10,6 +10,7 @@ import sys
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -123,7 +124,8 @@ def main():
     for section, rule in SECTIONS.items():
         picked, replies = candidates(section, known)
         answered += replies
-        readable = enrich_articles(picked)[:rule["goal"]]
+        with ThreadPoolExecutor(6) as pool:  # some sites take half a minute to refuse
+            readable = [item for group in pool.map(lambda item: enrich_articles([item]), picked) for item in group][:rule["goal"]]
         print(f"   {section}: {len(picked)} candidates, {len(readable)} readable")
         items.extend(readable)
         known.extend(item["headline"] for item in readable)

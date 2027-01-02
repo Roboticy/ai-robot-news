@@ -53,10 +53,16 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(0, self.add({}, story=again))
 
     def test_unsupported_answers_are_rejected(self):
-        for change in ({"text_en": "Acme raised $80 million"}, {"text_en": "Another firm raised $50 million", "text_zh": "另一家公司融资 5000 万美元", "text_ja": "別の会社が5000万ドルを調達"}, {"text_zh": "融资 9000 万美元"}, {"cos": ["ghost"]}, {"cos": ["bolt"]}, {"kind": "rumour"},
+        for change in ({"text_en": "Acme raised $80 million"}, {"text_en": "Another firm raised $50 million", "text_zh": "另一家公司融资 5000 万美元", "text_ja": "別の会社が5000万ドルを調達"}, {"text_zh": "融资 9000 万美元"}, {"kind": "deal"}, {"cos": ["ghost"]}, {"cos": ["bolt"]}, {"kind": "rumour"},
                        {"d": "2027-03-01"}, {"d": "2025-01-01"}, {"d": "yesterday"}, {"story": "zz"}, {"kind": "supply"}, {"text_ja": "raised money"},
                        {"amount_bn": 50}, {"amount_bn": 0.5}, {"kind": "deploy", "count": 900}, {"text_ja": "8000万ドルを調達"}):
             self.assertEqual(0, self.add(change), change)
+
+    def test_roundups_are_not_new_events(self):
+        self.assertEqual(0, self.add({}, story=dict(STORY, title={"en": "Acme and others: year in review"})))
+        self.assertEqual(1, self.add({}))
+        later = dict(STORY, id="s1", url="https://example.com/later", d="2027-03-20")
+        self.assertEqual(0, self.add({"d": "2027-03-19"}, story=later))
 
     def test_outage_or_nonsense_never_raises(self):
         self.assertEqual(0, ledger.extend([STORY], ask=mock.Mock(side_effect=TimeoutError("down"))))
