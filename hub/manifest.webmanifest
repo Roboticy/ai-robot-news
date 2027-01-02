@@ -1,0 +1,13 @@
+{
+  "name": "Roboticy",
+  "short_name": "Roboticy",
+  "description": "Robotics industry intelligence in English, Chinese and Japanese",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#15181c",
+  "icons": [
+    {"src": "assets/brand/icon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any"},
+    {"src": "assets/brand/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable"}
+  ]
+}

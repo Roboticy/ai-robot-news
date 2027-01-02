@@ -1,0 +1,11 @@
+{
+  "name": "roboticy",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "lucide": "0.468.0"
+  },
+  "scripts": {
+    "check": "node --check core.js && node --check pages.js && node --check ledger.js"
+  }
+}

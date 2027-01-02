@@ -1,0 +1,185 @@
+{
+ "groups": {
+  "robot": {
+   "zh": "整机",
+   "en": "Robots",
+   "ja": "ロボット本体"
+  },
+  "hand": {
+   "zh": "灵巧手与末端",
+   "en": "Hands & end effectors",
+   "ja": "ハンド・末端"
+  },
+  "parts": {
+   "zh": "核心零部件",
+   "en": "Parts",
+   "ja": "部品"
+  },
+  "chip": {
+   "zh": "芯片与计算",
+   "en": "Chips & compute",
+   "ja": "半導体・計算"
+  },
+  "model": {
+   "zh": "模型与软件",
+   "en": "Models & software",
+   "ja": "モデル・ソフト"
+  },
+  "user": {
+   "zh": "应用方",
+   "en": "Adopters",
+   "ja": "導入企業"
+  },
+  "capital": {
+   "zh": "投资方",
+   "en": "Capital",
+   "ja": "投資家"
+  }
+ },
+ "parts": {
+  "compute": {
+   "zh": "车载计算",
+   "en": "Onboard compute",
+   "ja": "搭載計算機"
+  },
+  "joint": {
+   "zh": "电机与关节",
+   "en": "Motors & joints",
+   "ja": "モーター・関節"
+  },
+  "gear": {
+   "zh": "减速器",
+   "en": "Reducers",
+   "ja": "減速機"
+  },
+  "vision": {
+   "zh": "视觉传感",
+   "en": "Vision sensing",
+   "ja": "視覚センサー"
+  },
+  "hand": {
+   "zh": "灵巧手",
+   "en": "Hands",
+   "ja": "ハンド"
+  },
+  "power": {
+   "zh": "电源与充电",
+   "en": "Power & charging",
+   "ja": "電源・充電"
+  },
+  "build": {
+   "zh": "代工制造",
+   "en": "Contract manufacturing",
+   "ja": "受託製造"
+  }
+ },
+ "kinds": {
+  "fund": {
+   "zh": "融资",
+   "en": "Funding",
+   "ja": "資金調達"
+  },
+  "list": {
+   "zh": "上市",
+   "en": "Listing",
+   "ja": "上場"
+  },
+  "value": {
+   "zh": "估值",
+   "en": "Valuation",
+   "ja": "評価額"
+  },
+  "stake": {
+   "zh": "入股",
+   "en": "Stake",
+   "ja": "出資"
+  },
+  "deal": {
+   "zh": "并购",
+   "en": "Acquisition",
+   "ja": "買収"
+  },
+  "team": {
+   "zh": "合作",
+   "en": "Partnership",
+   "ja": "提携"
+  },
+  "supply": {
+   "zh": "供应",
+   "en": "Supply",
+   "ja": "供給"
+  },
+  "deploy": {
+   "zh": "落地",
+   "en": "Deployment",
+   "ja": "導入"
+  },
+  "volume": {
+   "zh": "产量与出货",
+   "en": "Output",
+   "ja": "生産・出荷"
+  },
+  "site": {
+   "zh": "工厂与设施",
+   "en": "Facility",
+   "ja": "工場・拠点"
+  },
+  "launch": {
+   "zh": "发布",
+   "en": "Launch",
+   "ja": "発表"
+  },
+  "plan": {
+   "zh": "计划",
+   "en": "Plan",
+   "ja": "計画"
+  },
+  "result": {
+   "zh": "业绩",
+   "en": "Results",
+   "ja": "業績"
+  },
+  "end": {
+   "zh": "终止",
+   "en": "Ended",
+   "ja": "終了"
+  }
+ },
+ "fx": {
+  "CNY": 6.67,
+  "JPY": 160,
+  "HKD": 7.8,
+  "EUR": 0.92,
+  "KRW": 1330,
+  "USD": 1
+ },
+ "shares": {
+  "period": "2026 Q3",
+  "by": "Counterpoint Research",
+  "total": 16000,
+  "rows": [
+   [
+    "agibot",
+    28.8
+   ],
+   [
+    "unitree",
+    26.1
+   ],
+   [
+    "ubtech",
+    19.8
+   ],
+   [
+    "booster",
+    5.3
+   ],
+   [
+    "galbot",
+    5.0
+   ]
+  ],
+  "url": "https://feng.ifeng.com/c/8yiDolRaThN",
+  "src": "凤凰网"
+ }
+}

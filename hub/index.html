@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Roboticy follows robots, dexterous hands and physical AI: daily news and a sourced company ledger in English, 中文 and 日本語.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Roboticy">
+  <meta property="og:description" content="Daily robotics news and a sourced company ledger in English, 中文 and 日本語">
+  <meta property="og:image" content="https://roboticy.github.io/ai-robot-news/hub/assets/brand/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#15181c">
+  <title>Roboticy</title>
+  <link rel="icon" type="image/svg+xml" href="assets/brand/icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/icon-32.png">
+  <link rel="apple-touch-icon" href="assets/brand/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <script>try{const m=localStorage.getItem('roboticy.mode');document.documentElement.dataset.mode=m==='light'||m==='dark'?m:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){}</script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/lucide.js"></script>
+  <script defer src="core.js"></script>
+  <script defer src="pages.js"></script>
+  <script defer src="ledger.js"></script>
+</head>
+<body>
+  <a class="skip" href="#page">Skip to content</a>
+  <aside id="side">
+    <a class="brand" href="#/today"><img src="assets/brand/icon.svg" alt="" width="34" height="34"><b>Roboticy</b></a>
+    <button id="find"></button>
+    <nav id="menu"></nav>
+    <div id="prefs"></div>
+  </aside>
+  <header id="bar">
+    <a class="brand" href="#/today"><img src="assets/brand/icon.svg" alt="" width="30" height="30"><b>Roboticy</b></a>
+    <button id="barFind" class="round"><i data-lucide="search"></i></button>
+    <button id="barMenu" class="round" aria-expanded="false" aria-controls="side"><i data-lucide="menu"></i></button>
+  </header>
+  <div id="shade" hidden></div>
+  <main id="page" tabindex="-1"><p class="blank">…</p></main>
+  <dialog id="finder"><input type="search" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="found"><div id="found" role="listbox"></div></dialog>
+</body>
+</html>

@@ -1,0 +1,50 @@
+name: Daily AI Robot News
+on:
+  schedule:
+    - cron: '10 23 * * *'
+    - cron: '10 11 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: daily-news-publish
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Test
+        run: python -m unittest discover -s . -v
+      - name: Setup git
+        run: |
+          git config user.name "AI Robot News Bot"
+          git config user.email "bot@example.com"
+      - name: Generate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u ai_robot_news_automation.py
+      - name: Refresh integrated portal
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/build_portal.py
+      - name: Push
+        run: |
+          git add latest.html AI_Robot_News_*.html AI_Robot_News_*.md history.json feed.json status.json
+          git add hub/data database
+          git diff --cached --quiet || git commit -m "update $(date -u +%Y.%m.%d)"
+          bash .github/scripts/push-generated.sh
+      - name: Deploy committed edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "${{ github.repository }}" --ref main

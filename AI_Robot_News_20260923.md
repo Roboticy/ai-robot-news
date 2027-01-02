@@ -1,0 +1,124 @@
+# 🤖 AI Robot News | 2026.09.23（水曜日 / Wednesday）
+
+
+
+> ⚠️ 本日报收录近3天 AI 机器人新闻；摘要仅压缩媒体原文中明确出现的事实，不添加商业判断或后续预测。
+
+
+
+---
+
+
+## 🇺🇸 美国 / United States
+
+
+- **[2026.09.23] TechTarget — Nvidia-backed Skild AI teaches robots new tasks from a single video**
+  English: General-purpose physical AI startup Skild AI is using Nvidia technology to develop a robot foundation model called S1 that learns new multistep tasks from a single video demonstration. Built on Nvidia AI infrastructure including Cosmos, Isaac Lab, Isaac Sim and Omniverse, the foundation model can adjust to moving objects, recover from errors and execute unprogrammed skill sequences. S1 is currently being deployed at an Nvidia factory in Houston with Foxconn on dual-arm robots to assemble Nvidia Blackwell GPU systems. Skild reached a $100 million annual revenue run rate 10 months after its first commercial deployment. Amit Goel, director of product management for autonomous machines at Nvidia, stated that S1 demonstrates how quickly operators can teach robots new work and helps make automation more adaptable. Goel also noted that data and evaluation remain the biggest scaling bottlenecks because collecting real-robot experience is slow and expensive, while simulation and synthetic data help developers expand experience more quickly.
+  中文：总结：通用物理人工智能初创公司Skild AI正利用英伟达技术开发名为S1的机器人基础模型，该模型能够通过单个视频演示学习新的多步骤任务。 该模型基于英伟达的Cosmos、Isaac Lab、Isaac Sim和Omniverse等AI基础设施构建，能够适应物体移动、从错误中恢复并执行未明确编程的技能序列。 目前，该技术已部署在英伟达位于休斯顿的工厂中，Skild、英伟达与合同电子制造巨头富士康开始在双臂机器人上使用该模型来组装英伟达Blackwell GPU系统。 Skild在首次商业部署后10个月内实现了$100 million的年化收入运行率。 英伟达自主机器产品管理总监阿米特·戈尔表示，S1展示了操作员向机器人传授新工作速度之快，并使自动化更具适应性。 戈尔还指出，数据和评估仍然是规模化的最大瓶颈，因为收集真实机器人的经验既缓慢又昂贵，而模拟和合成数据则有助于开发者更快地扩展经验。
+  📰 [TechTarget](https://www.techtarget.com/ai/news/366650697/Nvidia-backed-Skild-AI-teaches-robots-new-tasks-from-a-single-video)
+
+- **[2026.09.23] Manufacturing Dive — Boston Dynamics begins robotics testing at Hyundai, outlines expansion**
+  English: Boston Dynamics officially opened its robotics center on Monday at Hyundai's electric vehicle production site outside of Savannah, Georgia. Located at the Hyundai Motor Group Metaplant America, the Robotics Metaplant Application Center transitioned to full operations after beginning pilot operations in June, serving as a test bed and training center for integrating Atlas humanoids across Hyundai's automotive factories. Boston Dynamics, which became a wholly-owned subsidiary of Hyundai in July, is training the robots to take over repetitive parts sequencing and heavy-lifting tasks over the next few years, and component assembly by 2030, with plans to explore Atlas use cases in other industry sectors next year. The center is part of Hyundai's broader strategy to restructure manufacturing for humans to work safely alongside robots, with plans to deploy 25,000 Atlas units globally and establish a U. S. facility producing 30,000 robots annually. Additionally, the Toyota Group aims to deploy close to 400,000 robots, including 150,000 units across Toyota Motor Corp. and the Toyota Group and 250,000 units at suppliers starting in 2028, with factory automation efforts costing up to $6. 4 billion per year.
+  中文：总结：波士顿动力公司于周一在现代汽车位于佐治亚州萨凡纳郊外的电动汽车生产基地正式开设了机器人中心。 该机器人 metaplant 应用中心位于现代汽车集团美国 metaplant，在6月开始试点运营后已转为全面运营，成为在现代汽车工厂中集成Atlas人形机器人的试验台和培训中心。 波士顿动力于7月成为现代的全资子公司，该公司正在训练机器人在未来几年接管重复的零件排序和重物搬运任务，并在2030年前接管零件组装，同时计划明年探索Atlas在其他行业的用例。 该中心是现代更大规模战略的一部分，旨在重组制造环境，使人类能够与机器人安全共事，现代计划在全球部署25,000台Atlas单元，并建立一个美国设施以每年生产30,000台机器人。 此外，丰田集团计划从2028年开始部署近40万台机器人，其中包括在丰田汽车公司及集团部署15万台、在供应商处部署25万台，工厂自动化工作每年耗资高达$6. 4 billion。
+  📰 [Manufacturing Dive](https://www.manufacturingdive.com/news/boston-dynamics-begins-robotics-testing-hyundai-atlas-humanoid/831000/)
+
+- **[2026.09.22] Quantum Zeitgeist — NVIDIA Pushes Safety Checks Across All Layers Of Physical AI**
+  English: With projections estimating 49 million level 3-5 autonomous vehicles on roads by 2035 and 60 million industrial robots deployed between 2026 and 2035, NVIDIA has introduced Halos, a full-stack safety system designed to engineer safety across design, validation, and deployment layers. The system addresses the shift from isolated pre-deployment checks to a continuous, lifecycle-integrated model for hardware, software, AI behavior, and operating environments. NVIDIA's Halos AI Systems Inspection Lab transforms safety, cybersecurity, and AI requirements into repeatable inspections for independent certification. NVIDIA achieved ISO/IEC 17020 inspection body accreditation through the American National Standards Board for its Halos lab. Furthermore, TÜV Rheinland conducted independent assessments of NVIDIA DRIVE AV, alongside ongoing inspections of IGX Thor, Halos OS, and Holoscan Sensor Bridge for functional-safety certification readiness. The platform helps manage complex real-world settings and AI behavior risks, combining real-world testing with simulation and synthetic data generation.
+  中文：总结：据预测，到2035年道路上将有4900万辆3-5级自动驾驶汽车，2026年至2035年间将部署6000万台工业机器人，为此英伟达推出了Halos，这是一个全栈安全系统，旨在跨设计、验证和部署层工程化实现安全性。 该系统适应了从孤立的部署前检查向涵盖硬件、软件、AI行为和运营环境的持续生命周期集成模型的转变。 英伟达的Halos AI系统检查实验室将安全、网络安全和AI安全要求转化为可重复的检查，以进行独立认证。 英伟达通过美国国家标准局为其Halos实验室获得了ISO/IEC 17020检查机构认证。 此外，TÜV莱茵对英伟达DRIVE AV进行了独立评估，并对IGX Thor、Halos OS和Holoscan Sensor Bridge进行了功能安全认证准备就绪的持续检查。 该平台通过将真实世界测试与模拟和合成数据生成相结合，帮助管理复杂的现实环境和AI行为风险。
+  📰 [Quantum Zeitgeist](https://quantumzeitgeist.com/nvidia-pushes-safety-checks-across/)
+
+- **[2026.09.22] Tomorrow's World Today — Agility Unveils 5th Generation Warehouse Humanoid Robot**
+  English: Agility Robotics revealed Digit 5, its 5th-generation humanoid robot designed to operate safely in open factory and warehouse environments alongside human staff. CEO Peggy Johnson stated that Digit 5 removes a major barrier to scaling humanoid robots by using continuous tracking sensors and AI algorithms to avoid workers, stop, sit down, and communicate its next actions via visual and audio cues. Developed in partnership with NVIDIA using the IGX Thor platform and Halos framework, Digit 5 builds on over 65,000 hours of real-world operation from its predecessor, Digit 4. Measuring 5 feet 11 inches tall, weighing 284 pounds, and reaching up to 7. 2 feet high, Digit 5 features a new leg design allowing it to repeatedly lift 50-pound loads. Its updated battery charges in 9 minutes and provides 90 minutes of runtime, supporting over 20 hours of work daily. With over $300 million in customer orders, Digit 5 is moving into full-scale deployments following prior operational milestones at companies like Amazon, Toyota, and GXO.
+  中文：总结：敏捷机器人公司推出了其第五代人形机器人Digit 5，旨在与人类员工一起在开放的工厂和仓库环境中安全作业。 首席执行官佩吉·约翰逊表示，Digit 5通过使用连续追踪传感器和AI算法来避开工人、停止、坐下并通过视听提示传达其下一步行动，消除了人形机器人在工业环境中规模化的主要障碍。 Digit 5与英伟达合作开发，使用了IGX Thor平台和Halos框架，建立在其前身Digit 4超过65000小时的实际运行经验基础之上。 Digit 5身高5英尺11英寸，重284磅，触高可达7. 2英尺，其全新腿部设计使其能够重复举起50磅的负载。 其更新后的电池可在9分钟内充满并提供90分钟的运行时间，支持一天24小时内工作超过20小时。 凭借超过$300 million的客户订单，在亚马逊、丰田和GXO等公司先前的实际运行里程碑之后，Digit 5正迈向全面规模化部署。
+  📰 [Tomorrow's World Today](https://www.tomorrowsworldtoday.com/robotics/agility-unveils-5th-generation-warehouse-humanoid-robot/)
+
+- **[2026.09.21] БТА — PM Radev Calls for US Investment in AI, Robotics and Semiconductor Industries**
+  English: During a business meeting with the American Chamber of Commerce in Bulgaria on Monday in Sofia, Prime Minister Rosen Radev called for US investment in large-scale computing centers, AI factories, robotics, mechatronics, and semiconductor manufacturing. Radev highlighted Bulgaria's technological capacity, strategic partnership with the US, and political will as prerequisites for deeper economic cooperation, noting a 40% growth in bilateral trade last year. He emphasized traditional cooperation areas like security, defense modernization, education, and energy, expressing Bulgaria's readiness to transport larger quantities of US liquefied natural gas to Central and Eastern Europe ahead of the 2027 Russian hydrocarbon transit ban. Radev also mentioned potential energy network cooperation, regional gas needs pooling, and a prospective investment by Tesla. Deputy Prime Minister and Economy Minister Alexandar Poulev also stressed the importance of deepening trust and expanding US business presence in Bulgaria.
+  中文：总结：周一在索菲亚举行的保加利亚美国商会商务早餐会上，总理鲁门·拉德夫呼吁美国对大型计算中心、人工智能工厂、机器人技术、机电一体化和半导体制造进行投资。 拉德夫指出，保加利亚的技术能力、与美国的战略伙伴关系以及扩大双边关系的政治意愿是深化经济合作的前提，并提到去年双边贸易增长了40%。 他强调了安全、国防现代化、教育和能源等传统合作领域，并表示保加利亚已准备好在2027年禁止俄罗斯碳氢化合物过境之前，向中东欧地区输送更大数量的美国液化天然气。 拉德夫还提及了潜在的能源网络合作、区域天然气需求汇集以及特斯拉的潜在投资。 副总理兼经济、投资和工业部长亚历山大·普列夫也强调了深化信任并扩大美国企业在保加利亚存在的重要性。
+  📰 [БТА](https://www.bta.bg/en/news/economy/1208510-pm-radev-calls-for-us-investment-in-ai-robotics-and-semiconductor-industries)
+
+
+## 🇨🇳 中国 / China
+
+
+- **[2026.09.23] 中华网 — 特斯拉来中国找机器人供应链的背后 中美产业合作与矛盾**
+  中文：总结：中国领导人于9月23日至25日对美国进行国事访问，期间释放出的产业信号备受关注，特斯拉首席执行官马斯克也在白宫国宴受邀名单中。 马斯克代表了美国对人工智能和机器人等前沿产业的投入，同时也依赖中国的制造能力和供应链体系。 近期，特斯拉团队来到中国，审核了三花智控、均胜电子、拓普集团等浙江供应商，以寻求Optimus机器人的小批量生产解决方案。 尽管这些消息反映了元首访问前的合作姿态，但美国联邦通信委员会在7月底出台新规，提高了外国生产机器人进入美国市场的门槛，这展现了政治上的缓和与产业上的离不开。
+  📰 [中华网](https://news.china.com/socialgd/10000169/20260923/49761260.html)
+
+- **[2026.09.23] 手机新浪网 — 宇树1100元跌到494.85元，人形机器人IPO改问“谁复购”**
+  中文：总结：宇树科技于8月19日登陆科创板，发行价150. 80元，上市首日股价冲高后于9月21日回落至494. 85元，总市值降至约2001亿元。 在此股价波动期间，市场流传出监管放缓人形机器人IPO的传闻；然而权威渠道澄清，监管重点在于严把申报质量和商业化可行性，而非全面叫停。 财报显示，宇树的人形机器人收入很大一部分来自科研教育而非工业应用，且高昂的市场估值提前透支了多年的工厂渗透预期。 在整个行业中，2026年上半年的公开具身中标项目多偏向教育、政府和样机测试，而非工业常态复购。 目前排队IPO的企业面临更严格的监管把关，需要提供详细的客户收入、复购与续约、经常性收入及单工位投资回报率等表格。
+  📰 [手机新浪网](https://k.sina.com.cn/article_7879996653_1d5af34ed02001n2dy.html)
+
+- **[2026.09.23] 新华网客户端 — 中国经济面面观丨人形机器人叩响消费市场，离走进家庭还有多远？**
+  中文：总结：一系列售价在一两万元之间的个人和家庭人形机器人近日在上海亮相，推动该技术从实验室和工业场景走向个人消费市场。 在经济节目《中国经济面面观》的圆桌讨论中，新华社记者孙青、上纬新材首席执行官田华、影视飓风创始人潘天鸿和加州大学伯克利分校研究科学家艾伦·杨探讨了家庭机器人的现实路径。 讨论强调了机器人进入家庭的三个阶段：有趣、有用、有爱。 专家指出，安全（包括机械、电气和数据隐私安全）是进入有儿童和宠物家庭的首要前提。 专家们设想未来的家庭机器人可以作为智能家居设备的协调者，从单一工具转变为由用户参与、开源开发和协同迭代驱动的平台生态系统。
+  📰 [新华网客户端](https://app.xinhuanet.com/news/article.html?articleId=20260922d4911012db1c485aae1ae05571ecaa39)
+
+- **[2026.09.23] 中金在线 — 优必选发布《人形机器人科技伦理治理白皮书》_车市动态**
+  中文：总结：优必选正式发布了《人形机器人科技伦理治理白皮书》，建立了涵盖伦理风险识别、评估、控制、测试与审查的全流程治理框架，为在工业、商用及家庭陪伴等领域的规模化应用提供路线图。 该白皮书首次提出了三项伦理专项保护目标：行动可控、拟人适当、交互有度，并构建了将抽象原则转化为可执行要求的“七步风险管理框架”。 白皮书将伦理影响划分为物理行动安全、认知与自主、情感与关系等八个影响域，并提出了结合工程技术与组织治理要求的八项风险控制策略。 此外，白皮书还规划了从立项定义到停服退役等九个核心任务与交付基线的全生命周期动态治理模型。
+  📰 [中金在线](http://auto.cnfol.com/cheshidongtai/20260923/32378404.shtml)
+
+- **[2026.09.23] chinanews.com.cn — 全球首列搭载具身智能技术地铁列车在德国柏林发布**
+  中文：总结：中国中车于9月22日在德国柏林举行的第十五届柏林国际轨道交通技术博览会上，发布了全球首列搭载具身智能技术的绿智融合数字地铁列车。 该车型基于“VELLINK”城轨车辆平台研发，全车部署多源传感器构建自主感知系统，可实时识别路况、判断异常并预警故障。 相较传统车辆，轻量化材料和多系统集成使整车减重约18%，综合能耗降低超过10%。 此外，中车还发布了“VELFORCE”2000千瓦氢燃料电池混合动力机车和MAGIX智能平车。 德国莱茵TÜV的弗兰克·施珀尔表示，随着AI进入车辆感知和决策环节，安全性评估变得更加重要。 本届展会吸引了全球3100多家参展商，其中包括200多家中国企业。
+  📰 [chinanews.com.cn](https://www.chinanews.com.cn/cj/2026/09-23/10701918.shtml)
+
+
+## 🇯🇵 日本 / Japan
+
+
+- **[2026.09.23] tv-tokyo.co.jp — 日経NEXT【最後は日本が勝つ！最新ヒト型ロボットをスタジオ生披露！！/AI脅威論も】**
+  日本語：In the TV Tokyo program 'Nikkei NEXT,' hosted by Asako Sakamoto with commentator Tatehiko Koyanagi and caster Serino Suzuki, guests Shota Imai and Daisuke Ono discussed physical AI, which drives machines and robots autonomously. Amid intense large-scale investments by the US and China to secure market dominance, startup executives asserted that Japan will ultimately win the competition, demonstrating actual physical AI hardware live in the studio. The panel also examined the existential threat theory raised by AI development executives regarding AI potentially destroying humanity.
+  中文：总结：在东京电视台的节目《日経NEXT》中，由坂本麻子担任主要主持人，评论员小柳建彦和主播鈴木芹里乃参与，嘉宾今井翔太和小野泰助共同探讨了驱动机械和机器人自主运转的物理人工智能。 在美中两国为争夺市场主导地位而进行大规模投资的背景下，有创业公司高管断言日本最终将获胜，并在演播室现场展示了真实的物理AI硬件。 专家小组还就AI开发高管提出的“AI可能毁灭人类”的威胁论进行了验证。
+  📰 [tv-tokyo.co.jp](https://www.tv-tokyo.co.jp/broad_bstvtokyo4k/program/detail/202609/5175_202609222100.html)
+
+- **[2026.09.22] Yahoo!ニュース — トヨタ製フィジカルAIロボットの強みは、トヨタ生産方式、AIモデル「LBM」、ロボットにも拡張した「拡張Arene（アリーン）」と中嶋裕樹副社長（Car Watch）**
+  日本語：At a technical briefing for investors in Europe, Toyota Motor Corporation Executive Vice President and CTO Hiroki Nakajima outlined six key strengths of Toyota's physical AI robots as part of an initiative to invest 1 trillion yen annually starting in 2028 to renew 60 existing plants and deploy physical AI robots. The six strengths are the Toyota Production Model (TPS), the foundation model utilizing Large Behavior Models (LBM) developed by the Toyota Research Institute (TRI), trusted hardware, a factory control platform, the Arene software development platform, and the 'Genba' (gemba) shop-floor focus. Nakajima emphasized that robots will be introduced only after production engineering and lean streamlining are optimized, rather than simply replacing human labor with heavy equipment. LBM uses diffusion models to learn and replicate complex artisan manufacturing skills without requiring programming, while Arene is extended from vehicle software to govern robot perception, decision-making, and control.
+  中文：总结：在欧洲面向投资者的技术说明会上，丰田汽车公司代表取締役副社長兼CTO中嶋裕樹介绍了丰田物理AI机器人六大优势。 丰田计划从2028年起每年投资1兆円，用于更新60个现有工厂并部署搭载物理AI的机器人。 这六大优势包括：丰田生产方式（TPS）、采用丰田研究所（TRI）开发的大规模行动模型（LBM）的基础模型、高度可靠的硬件、工厂控制平台、Arene软件开发平台以及现场（Genba）导向。 中嶋强调，引入机器人是以生产工程和精益整流化优化为前提，而非盲目用重型设备取代人工。 LBM采用扩散模型来学习并复制复杂的匠人制造技能，无需编程；而Arene软件平台则从车辆操作系统扩展而来，支持机器人的认知、判断和控制。
+  📰 [Yahoo!ニュース](https://news.yahoo.co.jp/articles/0c06b127646cb88ec0081bb3d94aac922b6a23a6)
+
+- **[2026.09.22] Yahoo!ニュース — トヨタ、毎年1兆円を投資し工場とロボットを更新 40万台をフィジカルAIであるLarge Behavior Models搭載ロボなどに**
+  日本語：During an investor event held by Toyota Motor Europe, Toyota Executive Vice President and CTO Hiroki Nakajima announced that starting in 2028, the company will invest 1 trillion yen annually to update 60 global plants and 400,000 robots across Toyota, the Toyota Group, and suppliers. The initiative incorporates Large Behavior Models (LBM), a generative AI developed by the Toyota Research Institute, to create physical AI robots that realize Factory Automation 3. 0 by connecting production systems end-to-end. Nakajima explained that the investment encompasses connected factories equipped with digital production information systems. As a demonstration, Toyota showcased the ELEY (Embodied Learning robot for Enhanced Yield) robot, which utilizes LBM to learn and autonomously perform tasks like folding t-shirts based on human instruction.
+  中文：总结：在丰田汽车欧洲统括会社举办的投资者活动中，丰田汽车代表取締役副社長兼CTO中嶋裕樹宣布，自2028年起，公司将每年投资1兆円，用于更新丰田在全球的60个工厂以及丰田、丰田集团和供应商运营的40万台机器人。 该计划采用丰田研究所开发的生成式AI——大规模行动模型（LBM），通过端到端连接生产体系来实现工厂自动化3. 0。 中嶋解释说，投资范围涵盖配备数字工程信息系统的互联工厂。 作为展示，丰田演示了ELEY（Embodied Learning robot for Enhanced Yield）机器人，该机器人利用LBM学习并根据人类指令自主执行叠T恤等动作。
+  📰 [Yahoo!ニュース](https://news.yahoo.co.jp/articles/8e732657410ec83dc46e9090c43a128ebcf85d25)
+
+- **[2026.09.22] Car Watch — トヨタ、フィジカルAIロボット導入に向け新組織「トヨタ ロボティクス」立ち上げ 志賀武文 モノづくり技術本部長がリーダーに**
+  日本語：At an investor briefing held by Toyota Motor Europe, Toyota Executive Vice President and CTO Hiroki Nakajima announced that Toyota will invest 1 trillion yen annually starting in 2028 to refresh 60 existing plants and introduce physical AI robots. These robots will utilize Large Behavior Models (LBM) developed by the Toyota Research Institute (TRI) to achieve wide-ranging behaviors with minimal training. A total of 400,000 robots operated by the Toyota Group and suppliers will be updated to transform the production value chain. Nakajima also revealed the establishment of a new organization named 'Toyota Robotics' dedicated to deploying these robots. The new unit will be led by Executive Officer Takafumi Shiga, who serves as Chief Production Officer and head of the newly consolidated Manufacturing Technology Headquarters.
+  中文：总结：在丰田欧洲统括会社举办的投资者说明会上，丰田汽车代表取締役副社長兼CTO中嶋裕樹宣布，丰田将从2028年开始每年投资1兆円，用于刷新60个现有工厂并引入物理AI机器人。 这些机器人将采用丰田研究所（TRI）开发的大规模行动模型（LBM），以少量的学习次数实现广泛的应用行为。 丰田集团及供应商运营的总计40万台机器人将被更新，以改造生产价值链。 中嶋还透露，丰田已成立名为“トヨタ ロボティクス”（丰田机器人）的新组织以推进这些机器人的部署。 该新单位将由担任CPO（ものづくり最高责任者）及新整合的“モノづくり技術本部”本部長的执行役员志賀武文领导。
+  📰 [Car Watch](https://car.watch.impress.co.jp/docs/news/2142609.html)
+
+- **[2026.09.22] 朝日新聞 — RobotBank、追従型搬送ロボット「STARWALK」を国内市場向けに全面アップグレード**
+  日本語：RobotBank has comprehensively upgraded its following-type transport robot 'STARWALK' for the Japanese market, featuring a newly standard Japanese-made battery to enhance safety, durability, and long-term operational stability. Designed to address severe labor shortages and aging populations across manufacturing, logistics, healthcare, and hospitality, STARWALK automatically follows staff members to transport loads without requiring workers to push carts or carry heavy items. The upgrade focuses on optimizing product quality to meet Japanese standards for safety, quality, and maintenance. RobotBank provides an integrated solution combining foreign robot technology selection, Japanese specification optimization, AI software improvements, implementation support, and after-sales service to boost productivity and alleviate physical burdens in operational environments.
+  中文：总结：RobotBank株式会社针对日本市场对其追従型搬送机器人“STARWALK”进行了全面升级，标准搭载了日本製电池以增强安全性、耐久性和长期运行的稳定性。 为应对制造、物流、医疗和酒店等行业严重的人手不足和老龄化问题，STARWALK能够在工作人员行走时自动跟随并搬运货物，使员工免于推手推车或搬运重物。 此次升级重点在于优化产品品质，以满足日本市场对安全、品质和维护的要求。 RobotBank提供了一体化解决方案，结合了海外机器人技术选型、日本规格优化、AI软件改善、导入支援以及售后服务，旨在提高生产力并减轻现场作业人员的体力负担。
+  📰 [朝日新聞](https://www.asahi.com/and/pressrelease/16775060)
+
+
+## 🤖 Humanoid Robotics
+
+
+- **[2026.09.22] Vietnam.vn — 世界のヒューマノイドロボット出荷台数の97%以上を中国が占めている。**
+  English: According to data from research firm Smart Analytics Global, global shipments of humanoid robots reached approximately 19,100 units in the first half of 2026, more than triple the 5,100 units shipped in the same period last year, with China accounting for over 97% of the total. Total shipments are projected to reach around 60,000 units in 2026 and potentially rise to 500,000 units by 2030. Shanghai-based AgiBot ranked first globally with about 8,400 units shipped and a 44% market share, followed by Hangzhou-based Unitree Robotics with around 5,900 units. These Chinese figures vastly exceed US rivals like Tesla, Figure AI, and Agility Robotics, driven by government support, investment, and manufacturing ecosystems. Industrial and commercial sectors now account for over 70% of shipments. However, experts note the industry remains in its early development stages, while Washington implemented restrictions in late July banning the import of certain Chinese-made humanoid and quadruped robots due to national security concerns.
+  中文：总结：根据研究公司Smart Analytics Global的数据，2026年上半年全球人型机器人出货量约为19,100台，是去年同期5,100台的三倍多，其中中国占全球出货量的97%以上。 研究预测2026年总出货量将达约6万台，到2030年可能增加到50万台。 总部位于上海的智元机器人出货量约8,400台，占全球市场份额的44%，跃居全球第一位；杭州的宇树科技位居第二，拥有约5,900台。 这两家中国企业的出货量远超特斯拉、Figure AI和阿吉力机器人等美国竞争对手，这得益于强大的政府支持、投资资金和大规模生产生态系统。 工业和商业领域目前占机器人出货量的70%以上。 不过，专家指出该行业仍处于发展初期，而华盛顿在2026年7月下旬以国家安全和网络安全为由，禁止进口中国制造的特定人型和四足机器人及相关零部件。
+  📰 [Vietnam.vn](https://www.vietnam.vn/ja/trung-quoc-chiem-hon-97-luong-robot-hinh-nguoi-xuat-xuong-toan-cau)
+
+- **[2026.09.23] TradingView — Virtuals Protocol: Astra agent controls a full humanoid robot for the first time - 23 Sep 2026**
+  English: Virtuals Protocol's Astra agent successfully controlled a full humanoid robot for the first time on September 23, 2026, extending zero-shot robot-use capabilities to humanoid platforms for open-ended pick-and-place tasks. This demonstration transitioned the agent from simulated or fixed hardware environments to operating physical robot hardware directly. The milestone validates ecosystem agents as operators of real-world physical hardware rather than mere software services. For the VIRTUAL token, this serves as a narrative catalyst, potentially increasing its speculative utility in robotics, though the demonstration carried no stated changes to token economics.
+  中文：总结：2026年9月23日，Virtuals Protocol的Astra代理首次成功控制了完整的人形机器人，将零样本机器人使用扩展到人形平台，以执行开放式的抓取和放置任务。 此次演示使该代理超越了模拟或固定硬件设置，展示了其直接操作物理机器人主体的能力。 这一结果证明了Virtuals生态系统代理作为现实世界物理硬件操作员的价值，而不仅仅是软件服务。 对于VIRTUAL代币而言，这是一个叙事催化剂：代理在机器人技术中的投机效用得到扩展，投资者可能会重新评估代币的感知价值，尽管该演示未说明任何代币经济学的改变。
+  📰 [TradingView](https://www.tradingview.com/news/coinmarketcal:10e15608d094b:0-virtuals-protocol-astra-agent-controls-a-full-humanoid-robot-for-the-first-time-23-sep-2026/)
+
+- **[2026.09.22] techeblog.com — UBTECH’s Liuzhou Super Smart Factory Builds a Humanoid Robot Every Ten Minutes**
+  English: UBTECH Robotics commissioned its Industrial Humanoid Robot Super Smart Factory in Liuzhou, Guangxi Zhuang Autonomous Region, on September 12, 2026, with a planned annual output exceeding 10,000 machines and a rate of one humanoid every ten minutes. Spanning 14,000 square meters, the 13. 8-meter-high facility features a mixed assembly layout with rotating workbenches, collaborative arms, power assist manipulators, and self-docking carts that build Walker S bipedal units and Cruzr wheeled models on the same line. Automated guided vehicles and unmanned logistics trolleys handle material transport, while automated torque stations drive over 2,000 screws per Walker S chassis with strict angle and depth controls linked to RFID-tagged dollies. Completed units undergo a four-hour whole-unit test and an automotive-grade lighting tunnel inspection. Siemens Digital Industries Software assisted in digital twin planning for the high-bay warehouse. The Walker S2 stands 176cm tall, weighs 70kg, has 52 degrees of freedom, walks at 2 meters per second, and lifts 15kg per arm, backed by a domestic supply chain exceeding 90% local parts.
+  中文：总结：优必选科技于2026年9月12日在广西壮族自治区柳州市正式投产其工业人形机器人超级智慧工厂，规划年产量超过10000台，生产线节奏为每十分钟制造一台工业人形机器人。 该厂房面积14000平方米、高13. 8米，采用混合装配布局，取消了固定的高架输送链，将旋转工作台、协作机械臂、助力机械手和自动对接小车混合在同一空间内，无需拆除产线即可在同一空间内制造Walker S双足单位和Cruzr轮式模型。 自动化导引车和无人物流小车负责物料运输，自动拧紧工位为每个Walker S底盘拧入2000多颗螺丝，并进行严格的角度和深度控制，并通过RFID标签与底盘序列号关联。 成品需经过四小时以上的整机测试和汽车级灯光通道检测。 西门子数字化工业软件协助进行了高-bay仓库的数字孪生规划。 Walker S2身高176厘米、重约70公斤、拥有52个自由度，行走速度达每秒2米，每只手臂可举起15公斤，依托超过90%的本土零部件供应链。
+  📰 [techeblog.com](https://www.techeblog.com/ubtech-liuzhou-super-smart-factory-humanoid-robots/)
+
+- **[2026.09.21] techradar.com — Quote of the day by Figure AI founder and CEO Brett Adcock: 'We're building a new species here' — an audacious vision to replace manual labor with humanoid AI**
+  English: During the annual Dreamforce event, Figure AI founder and CEO Brett Adcock spoke with Salesforce CEO Marc Benioff about the company's vision for humanoid robotics. Prompted by Benioff regarding the building of a new species, Adcock agreed that the end goal is to bring into existence a new order of intelligence to replace manual labor. While advanced humanoid robots still experience occasional failures in tasks like household chores or complex feats, scientists remain confident that embedded AI and physical world understanding will continue to improve. Figure AI has showcased its prototype robots performing tasks such as bedroom tidying, dishwasher loading, and sorting over 100,000 packages without human assistance during a live stream. Numerous manufacturers are signaling plans to initiate mass production of humanoid robots for industrial and domestic use cases through 2026 and 2027.
+  中文：总结：在年度Dreamforce活动中，Figure AI创始人兼首席执行官布雷特·阿德考克与Salesforce首席执行官马克·贝尼奥夫在台上探讨了该公司关于人形机器人的愿景。 在贝尼奥夫提出“我们不是在建造机器人，而是在建造一个新物种”这一说法时，阿德考克表示赞同，并指出最终目标是创造出一种能够取代体力劳动的新秩序智能。 尽管先进的人形机器人偶尔在家务等任务中遭遇失败，但科学家坚信嵌入式AI和对物理世界的理解将不断提高。 Figure AI展示了其原型机器人完成整理卧室、装洗碗机等任务，并在直播中无人工辅助地分拣了超过10万个包裹。 众多制造商已表示计划在2026年和2027年启动人形机器人的量产，最初应用于工业环境并最终目标锁定家庭应用。
+  📰 [techradar.com](https://www.techradar.com/pro/quote-of-the-day-by-figure-ai-founder-and-ceo-brett-adcock-were-building-a-new-species-here-an-audacious-vision-to-replace-manual-labor-with-humanoid-ai)
+
+- **[2026.09.23] NBC News — Man versus Robot: Influencer takes on humanoid robot in cage match**
+  English: NBC Nightly News featured a segment titled 'Man versus Robot: Influencer takes on humanoid robot in cage match,' exploring an encounter between an influencer and a humanoid robot. The broadcast segment was part of a lineup including various news reports such as lawsuits alleging brain damage from roller coasters, FBI data breach claims by hackers, developments in criminal cases, student deaths in Mississippi, and updates on airline flight reductions due to jet fuel price spikes. The program also covered international topics such as U. S. negotiations with Iranian officials at the U. N. and retaliation threats against American military bases.
+  中文：总结：NBC晚间新闻播出了题为《人机对决：网红在铁笼赛中挑战人形机器人》的节目，探讨了一位网络红人与人形机器人之间的对决。 该广播节目是新闻矩阵的一部分，其中还包括关于过山车脑损伤诉讼、黑客声称窃取联邦调查局数据的指控、刑事案件进展、密西西比州学生死亡事件以及因喷气燃料价格飙升导致航空公司削减航班的更新。 该节目还报道了联合国美伊官员谈判以及针对美军基地的报复威胁等国际议题。
+  📰 [NBC News](https://www.nbcnews.com/nightly-news/video/man-versus-robot-influencer-takes-on-humanoid-robot-in-cage-match-270338629508)
+
+
+---
+※AI Robot News Digest | 2026.09.23 | full-text items: 20
