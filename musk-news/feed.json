@@ -1,0 +1,252 @@
+{
+ "kind": "musk",
+ "updated_at": "2027-01-02T12:51:09.038581+09:00",
+ "status": {
+  "state": "ok",
+  "checked_at": "2027-01-02T12:51:09.038581+09:00",
+  "articles": 21,
+  "added": 21,
+  "sections": {
+   "optimus": 4,
+   "tesla": 5,
+   "spacex": 5,
+   "xai": 3,
+   "neuralink": 2,
+   "other": 2
+  },
+  "translations_missing": 0
+ },
+ "articles": [
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T12:37:29+09:00",
+   "headline": "テスラ、「オプティマス」の最新動画を公開。サッカーをプレイし、ソファを運ぶスムーズな動き",
+   "source": "EVcafe",
+   "url": "https://evcafe.jp/article20270102/",
+   "language": "Japanese",
+   "section": "optimus",
+   "summary": "Tesla released a new video on January 1, 2027, featuring the third-generation Optimus Gen 3 humanoid robot performing autonomous tasks at the Palo Alto engineering headquarters. The footage shows two Optimus robots playing a one-on-one soccer match, carrying a sofa, sorting items, and turning a large bolt with five-fingered hands. Tesla emphasized that the operations are fully autonomous using onboard cameras and AI. AI lead Ashok Elluswamy noted the increased degrees of freedom in the torso and hands, and stated the robot is designed for mass production, initially targeting heavy labor in manufacturing, construction, and mining before entering homes. Production has begun at the Fremont factory, with CEO Elon Musk estimating external deliveries around the end of 2027.",
+   "summary_zh": "特斯拉于2027年1月1日发布了第三代人形机器人Optimus Gen 3在帕Palo Alto工程总部进行自主作业的视频。 画面显示两台机器人进行了一对一足球对战、合力搬运沙发、分类物品以及用五指手转动大螺栓。 特斯拉强调所有操作均通过机载摄像头和AI实现完全自主。 AI负责人阿肖克·埃拉斯瓦米指出该机型增加了躯干和手部的自由度，并为大规模量产而设计，初期计划应用于制造、建筑和矿业等重体力工作，随后进入家庭。 目前生产已在弗里蒙特工厂启动，马斯克预计外部交付时间在2027年底左右。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T11:50:05+09:00",
+   "headline": "スペースX、月の通信網「ルナリンク」をFCCに申請。605基の衛星で地球と月を結ぶ",
+   "source": "EVcafe",
+   "url": "https://evcafe.jp/article20270101/",
+   "language": "Japanese",
+   "section": "spacex",
+   "summary": "スペースXは2026年12月28日付で、月面と宇宙空間をカバーする衛星通信網「ルナリンク」の打ち上げと運用の許可を米連邦通信委員会に申請した。 合計605基の衛星で構成され、288基が月を周回して通信を提供し、317基が宇宙船の乗員に通信を提供する。 月を回る衛星の高度は300〜1800kmであり、通信の大半はレーザーリンクでスターリンク衛星を経由する。 さらに測位、航法、時刻情報の提供や月面のリアルタイム撮影を行い、最大10基の高解像度撮影専用衛星も配置される。 スペースXは規則の適用免除も求めており、政府や民間の月ミッションを支える基盤と説明しているが、具体的な打ち上げ時期や費用は申請書に記されていない。",
+   "summary_zh": "太空探索技术公司于2026年12月28日向美国联邦通信委员会申请发射和运营名为“Lunarlink”的卫星通信网，以覆盖月球表面及地月空间。 该系统共包含605颗卫星，其中288颗环绕月球为月面提供通信，317颗为宇宙船乘员提供通信。 环月卫星轨道高度在300至1800公里之间，大部分通信将通过星链卫星的激光链路中继。 此外，该系统还将提供定位、导航、授时信息以及月面实时拍摄，并配备最多10颗高分辨率专用拍摄卫星。 太空探索技术公司还请求豁免相关规则，并将其描述为支持政府及民间月球任务的基础，但申请书中并未记录具体的发射时间或费用。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T11:15:00+09:00",
+   "headline": "Tesla set to end two-year sales slump as Model Y drives deliveries",
+   "source": "Los Angeles Times",
+   "url": "https://www.latimes.com/business/story/2027-01-01/tesla-set-to-end-two-year-sales-slump-as-model-y-drives-deliveries",
+   "language": "English",
+   "section": "tesla",
+   "summary": "Tesla's vehicle sales largely depend on the Model Y crossover SUV, with Wall Street analysts expecting the Austin-based company to sell 481,925 vehicles globally in the fourth quarter to end a two-year sales slump and exceed 1.8 million deliveries for the year. Europe has emerged as a key market, where the Model Y was the best-selling car in November across all powertrains, and recent EU approval for assisted driving FSD could boost December sales. Chief Executive Elon Musk has shifted focus toward robotics, artificial intelligence, and autonomous vehicles, ending Model S and X production while winding down Cybertruck manufacturing at the Austin factory to make room for the Cybercab. Meanwhile, Chief Financial Officer Vaibhav Taneja reported record Model Y deliveries in Australia, Japan, and Taiwan, and energy storage deployments are projected between 16.0 and 16.8 gigawatt-hours.",
+   "summary_zh": "特斯拉的汽车销量主要依赖Model Y跨界SUV，华尔街分析师预计这家总部位于奥斯汀的公司第四季度全球销量将达到481,925辆，从而结束两年的销售低迷期，全年交付量超过180万辆。 欧洲已成为关键市场，Model Y在11月成为全动力总成销量第一的汽车，欧盟最近对辅助驾驶FSD的批准可能会推动12月的销量。 首席执行官埃隆·马斯克已将重心转向机器人、人工智能和自动驾驶汽车，停止了Model S和X的生产，并逐步减少奥斯汀工厂的Cybertruck制造，以为Cybercab腾出空间。 同时，首席财务官瓦伊巴夫·塔内加报告称Model Y在澳大利亚、日本和台湾创下交付纪录，储能部署预计在16.0至16.8吉瓦时之间。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T11:14:44+09:00",
+   "headline": "テスラの第3世代ヒューマノイド「Optimus」が大きく進化 サッカー、自律動作、多指ハンド、失敗からのリカバリーを披露",
+   "source": "ロボスタ",
+   "url": "https://robotstart.info/article/2027/01/02/382792.html",
+   "language": "Japanese",
+   "section": "optimus",
+   "summary": "Tesla released new footage on December 31, 2026, showcasing the third-generation Optimus Gen 3 humanoid robot. The videos demonstrate two Optimus robots playing a three-minute soccer match, carrying a sofa together, using multi-fingered hands to turn screws, and recovering from a failed attempt to pick up an object from the floor. Tesla stated that all actions are fully autonomous, powered by onboard cameras and AI computing without teleoperation. CEO Elon Musk and AI leaders Ashok Elluswamy and Julian Ibarz highlighted the robot's increased physical degrees of freedom, agility, and ability to handle unexpected situations. Initial production has started at the Fremont factory, with CEO Elon Musk planning for external availability around the end of 2027.",
+   "summary_zh": "特斯拉于2026年12月31日发布了第三代人形机器人Optimus Gen 3的最新视频，展示了两台机器人进行三分钟足球对战、合力搬运沙发、利用多指手操作螺丝以及在抓取物体失败后自行修正动作的能力。 特斯拉表示，视频中的所有动作均为基于机载摄像头和AI计算的完全自主运行，并未使用远程操作。 特斯拉CEO埃隆·马斯克及AI负责人阿肖克·埃拉斯瓦米等人强调了该代机器人在躯干和手部自由度、敏捷性及自我恢复能力上的提升。 目前，该机器人的初期生产已在弗里蒙特工厂启动，马斯克预计将于2027年底左右向外部企业提供。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T10:15:00+09:00",
+   "headline": "DJ Seo Says Neuralink Has 30+ Participants, New Labs for 2027",
+   "source": "Tesla North",
+   "url": "https://teslanorth.com/2027/01/01/dj-seo-neuralink-30-participants-labs-2027/",
+   "language": "English",
+   "section": "neuralink",
+   "summary": "Neuralink co-founder DJ Seo announced in a New Year letter that the brain implant program has grown to over 30 participants, accelerating into 2027. Participants can control computers and robotic arms with thought, and some ALS patients have regained speech. Neuralink established in-house pathology and chemical characterization labs to reduce turnaround times. The company previously announced a $10 million US prize competition in December and raised $650 million US in a Series E round in June 2025.",
+   "summary_zh": "Neuralink共同创始人DJ Seo在新年信中宣布，该脑机接口植入计划的参与者已增至30多名，并将在2027年大幅加速。 参与者能够通过思考控制计算机和机械臂，部分渐冻症患者通过植入物恢复了说话能力。 Neuralink设立了内部病理学和化学表征实验室，缩短了检测时间。 该公司此前于12月宣布了一项1000万美元US的奖金竞赛，并在2025年6月的E轮融资中筹集了65000万美元US。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T10:12:00+09:00",
+   "headline": "Homeowner left paying double energy bills as Tesla battery replacement drags on for 2 months",
+   "source": "The Cool Down",
+   "url": "https://www.thecooldown.com/green-home/missouri-powerwall-replacement-delay-solar-system/",
+   "language": "English",
+   "section": "tesla",
+   "summary": "A Missouri homeowner reported paying for a solar installation and regular electricity bills while waiting nearly two months for a replacement after one of their two Powerwall 3 batteries failed within a week of purchase. The homeowner shared on Reddit that the system cannot operate without both batteries, leaving them burdened with a loan for a non-working system. Other Powerwall owners in the forum discussed similar delivery delays, noting tight supplies, ongoing recalls for older units, and a rush for installations ahead of regulatory changes. Despite these challenges, whole-home batteries and solar combinations remain an option for grid instability, with alternatives like EasyHome and Pila offering alternative pricing and smaller backup options.",
+   "summary_zh": "一名密苏里州业主表示，其购买的太阳能发电系统中的两个Powerwall 3电池之一在购买一周内发生故障，在等待近两个月更换期间，他不得不同时支付太阳能贷款和日常电费。 该业主在Reddit上发帖称，系统缺少任何一个电池都无法运行，导致其背负着非工作系统的贷款压力。 论坛中的其他Powerwall业主讨论了类似的交付延迟情况，指出供应紧张、旧型号召回以及监管变化前的安装热潮是原因所在。 尽管面临这些挑战，全屋电池和太阳能组合仍是应对电网不稳的选择，而EasyHome和Pila等替代方案则提供了不同的价格和小型备用选项。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T09:17:55+09:00",
+   "headline": "特斯拉宣布：第500万辆",
+   "source": "搜狐网",
+   "url": "https://timeline.sohu.com/news/GClrxYg4GS",
+   "language": "Chinese",
+   "section": "tesla",
+   "summary": "On December 7, Tesla announced that the 5 millionth vehicle rolled off the production line at its Shanghai Gigafactory, marked by a starlight gold Model Y L. Located in Lingang, the Shanghai plant contributes nearly half of Tesla's global electric vehicle deliveries and serves as its largest export center. According to Tesla representatives, the facility achieved this milestone in under seven years from its first batch delivery, reaching an efficiency of producing a car in over 30 seconds. In November 2026, the factory's component localization rate rose to 98 percent, supported by more than 400 Chinese tier-1 suppliers, with over 60 entering Tesla's global supply chain. Additionally, Tesla China officials stated that recent rumors regarding the sale of the Shanghai factory are untrue.",
+   "summary_zh": "12月7日，特斯拉宣布其上海超级工厂第500万辆整车下线，标志性车辆为一辆星光金Model Y L。 位于临港的上海超级工厂贡献了特斯拉全球近一半的电动车交付量，并作为其最大出口中心。 据特斯拉代表介绍，该工厂从首批交付到达成此里程碑不到7年，实现了30多秒下线一台车的效率。 2026年11月，该工厂零部件本土化率提升至98%，拥有400余家中国一级供应商，其中60余家进入特斯拉全球供应链体系。 此外，特斯拉中国有关人士表示，近期有关出售上海工厂的传闻不实。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T08:07:00+09:00",
+   "headline": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel",
+   "source": "Fortune",
+   "url": "https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/",
+   "language": "English",
+   "section": "other",
+   "summary": "The Pentagon's AI office signed a no-bid agreement with SpaceX worth up to $2.84 billion on September 22, before Defense Secretary Pete Hegseth appointed Elon Musk to co-lead Project Meridian on September 30. The Pentagon has committed $20 million so far under a statute covering experimental purchases, while taxpayers could face the remaining balance through 2031. The agreement emerged from federal records, and the Pentagon stated that a formal public competition was not statutorily required for the experimental phase.",
+   "summary_zh": "五角大楼的人工智能办公室在9月22日与SpaceX签署了一项价值高达28.4亿美元的无竞标协议，随后国防部长皮特·海格塞斯于9月30日任命埃隆·马斯克共同领导Meridian项目。 截至目前，五角大楼根据一项涵盖实验性采购的法律已投入2000万美元，而纳税人可能需要承担截至2031年的剩余款项。 该协议从联邦记录中被发现，五角大楼表示该实验阶段在法律上不强制要求进行正式的公开竞争。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T07:30:06+09:00",
+   "headline": "Elon Musk's Brain Implant Is ‘Leaps and Bounds Above Everything Else,’ Says Neuralink's First Human Patient",
+   "source": "Yahoo Tech",
+   "url": "https://tech.yahoo.com/general/articles/elon-musks-brain-implant-leaps-223006979.html",
+   "language": "English",
+   "section": "neuralink",
+   "summary": "Noland Arbaugh, the first recipient of a Neuralink brain-computer interface implant, detailed his experiences using the wireless device following a 2016 spinal cord injury. Arbaugh stated that he can control a computer cursor with his thoughts for over 10 hours a day without physical discomfort, representing a major improvement over traditional mouth and quad sticks. Meanwhile, Elon Musk touted the upcoming Blindsight implant for restoring vision pending FDA approval, following Neuralink's recent FDA clearance for its ALS clinical trial.",
+   "summary_zh": "Noland Arbaugh作为Neuralink脑机接口植入物的首位接受者，详细讲述了他自2016年脊髓损伤后使用该无线设备的体验。 Arbaugh表示，他可以用思想控制电脑光标，每天使用超过10小时且没有身体不适，这比传统的吹吸棒和口棒有了巨大改进。 与此同时，在Neuralink最近获得FDA对其渐冻症临床试验的批准后，埃隆·马斯克宣传了旨在恢复视力的Blindsight植入物，目前正等待美国食品药品监督管理局的批准。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T07:30:00+09:00",
+   "headline": "スペースXとアンソロピックの確執──マスクが報復できない理由 年約6兆円の契約が重し",
+   "source": "Forbes JAPAN",
+   "url": "https://forbesjapan.com/articles/detail/110268",
+   "language": "Japanese",
+   "section": "spacex",
+   "summary": "米紙ニューヨーク・タイムズの報道によると、スペースXのAI事業部門はアンソロピックの生成AI「Claude」を蒸留に利用し、自社の「Grok」を改良していた。 しかしアンソロピックはスペースXにとって最大の顧客であり、計算能力提供の完了後に月額約31億ドル（約5053億円）を支払う予定であるため、スペースXは大きな代償を払う立場にある。 2026年11月の米国におけるGrokの市場シェアは3.3％で、Claudeの11.9％を下回っている。 エンジニアは1年以上にわたりClaudeの出力を使用していたが、アンソロピックは2026年1月に利用を遮断した。 その後スペースX従業員による利用停止やマスクの主張を経て、アンソロピックは監査権を獲得し、Grok学習エンジニアは引き続き利用が禁止されている。",
+   "summary_zh": "根据《纽约时报》的调查报道，太空探索技术公司的AI业务部门曾利用Anthropic的生成式AI“Claude”进行“蒸馏”，以改进自身的“Grok”模型。 然而，Anthropic也是太空探索技术公司的最大客户，在计算能力提供完成后将向其支付每月约31亿美元（约5053亿日元）的费用，这使得太空探索技术公司处于不利地位。 2026年11月，Grok在美市场份额为3.3%，低于Claude的11.9%。 工程师利用Claude输出进行训练的行为持续了一年多，Anthropic于2026年1月进行了屏蔽。 在员工停用及埃隆·马斯克发表言论后，Anthropic获得了审计权，训练Grok的工程师仍被禁止使用该服务。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T05:21:40+09:00",
+   "headline": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+   "source": "Payload Space",
+   "url": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
+   "language": "English",
+   "section": "spacex",
+   "summary": "SpaceX successfully recovered the upper stage of its Starship rocket on Tuesday during its 16th test flight, achieving the first-ever double catch of both the upper stage and the Super Heavy booster in a single mission and marking a milestone in full reusability. The mission launched 24 Starlink satellites into orbit from Starbase, Texas, following the booster catch approximately six minutes after liftoff. COO Gwynne Shotwell stated during the Q3 earnings call that SpaceX will attempt to refly a recovered Starship upper stage in early 2027, while CEO Elon Musk projected weekly flights during the first half of 2027. SpaceX currently holds FAA approval for 25 launches annually and has requested to increase its cadence to 100 annual launches with up to 200 landings, alongside plans to demonstrate in-orbit refueling in early 2027 to support NASA's Artemis lunar goals.",
+   "summary_zh": "SpaceX在周二的第16次试飞中成功回收了星舰火箭的上级，实现了单次任务中首次同时回收上级和超级重型助推器，标志着完全可重复使用性的重要里程碑。 此次任务从得州星际基地发射，将24颗星链卫星送入轨道，助推器在升空约六分钟后被成功捕获。 首席运营官格温·肖特威尔在第三季度财报电话会议上表示，SpaceX将于2027年初尝试重新飞行回收的星舰上级，而首席执行官埃隆·马斯克预计2027年上半年将实现每周飞行。 SpaceX目前拥有美国联邦航空管理局每年25次发射的批准，并已申请将发射频率增加到每年100次并进行最多200次着陆，同时计划在2027年上半年演示在轨加注，以支持美国宇航局的阿耳忒弥斯登月目标。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T04:05:46+09:00",
+   "headline": "SpaceX Will Give Amazon’s Starlink Rival Another Lift in January",
+   "source": "Tesla North",
+   "url": "https://teslanorth.com/2027/01/01/spacex-amazon-leo-january-launch/",
+   "language": "English",
+   "section": "spacex",
+   "summary": "Amazon’s Leo satellite internet network is scheduled for its fifth Falcon 9 mission on January 7, with 24 satellites launching from Cape Canaveral Space Force Station in Florida. Amazon confirmed on December 31 that the LF-05 mission targets a launch window opening at 6:59 p. m. EST. SpaceX previously launched 24 Leo satellites on December 19, and each of the four previous Falcon 9 missions also carried 24 satellites. Since April 2025, 16 successful production launches have placed 456 satellites into orbit, which will reach 480 if the January 7 launch succeeds. These satellites require health checks and orbit raises before providing service. In November, Amazon lost 40 satellites during United Launch Alliance’s first Vulcan mission for Leo. Additionally, Amazon made a December agreement for 120 more Blue Origin launches using New Glenn, bringing its total Blue Origin agreements to 147 missions for over 5,000 next-generation satellites, while Starlink operates over 11,000 satellites.",
+   "summary_zh": "亚马逊的Leo卫星互联网网络计划于1月7日进行第五次猎鹰9号发射任务，将有24颗卫星从佛罗里达州卡纳维拉尔角太空军基地升空。 亚马逊于12月31日确认LF-05任务的目标发射窗口于美东时间晚上6点59分开启。 此前，太空探索技术公司已于12月19日发射了另外24颗Leo卫星，且此前四次猎鹰9号任务均搭载了24颗卫星。 自2025年4月以来，16次成功的生产发射已将456颗卫星送入轨道，若1月7日发射成功，该数字将增至480颗。 这些卫星在提供服务前需进行健康检查并提升运行轨道。 11月时，联合发射联盟为Leo执行的首次火神任务曾损失全部40颗卫星。 此外，亚马逊在12月达成了一项使用新格伦火箭增加120次蓝色起源发射的协议，使其蓝色起源发射协议总数达到147项以支持5000多颗下一代卫星，而星链则拥有超过11,000颗卫星。"
+  },
+  {
+   "date": "2027.01.02",
+   "published_at": "2027-01-02T01:40:33+09:00",
+   "headline": "Two Tesla Optimus Gen 3 robots play a three-minute football match",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video",
+   "language": "English",
+   "section": "optimus",
+   "summary": "Tesla posted videos on X on Thursday showcasing the new Optimus Gen 3 humanoid robots, including two robots playing a three-minute, one-on-one football match at its Palo Alto headquarters. Additional clips showed robots carrying a sofa, sorting groceries, unscrewing a nut, and recovering after missing an object on the floor. Tesla stated the robots operated entirely autonomously using onboard cameras and AI computing without teleoperation. AI leader Ashok Elluswamy and CEO Elon Musk defended the authenticity of the demo against public skepticism. Musk noted that mass production and real-world reliability remain a difficult challenge, with external availability expected around the end of 2027.",
+   "summary_zh": "特斯拉于周四在X平台上发布了展示全新Optimus Gen 3人形机器人的视频，其中包括两台机器人在帕Palo Alto总部进行三分钟一对一足球比赛的画面。 其他片段展示了机器人搬运沙发、分拣杂货、拧下螺母以及在地面抓取物体失误后恢复的场景。 特斯拉表示，机器人完全依靠机载摄像头和AI计算自主运行，未使用远程操作。 AI负责人阿肖克·埃拉斯瓦米和CEO埃隆·马斯克对公众质疑进行了回应。 马斯克指出，实现量产和现实世界的可靠性依然是一个极难的挑战，预计外部交付将在2027年底前后展开。"
+  },
+  {
+   "date": "2027.01.01",
+   "published_at": "2027-01-01T20:11:00+09:00",
+   "headline": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+   "language": "English",
+   "section": "other",
+   "summary": "Elon Musk announced on Thursday that SpaceX has not limited the use of Grok 5, its most powerful AI model launched in a limited beta, for rival AI research. Musk stated on X that Grok 5 is not nerfed for helping with AI or SI work and ranks number one globally at doing so, comparing the open approach to Tesla's open-source patents and SpaceX launching directly competitive satellite constellations. This contrasts with Anthropic's policy announced last month to block requests for help researching how to train large language models from scratch, which Anthropic defended as a measure to slow potentially dangerous AI models and prevent China from closing the gap with Western labs, though critics called it anticompetitive. Musk had previously criticized Anthropic's rules as overly restrictive. Additionally, The New York Times reported that Tesla and SpaceX's access to Anthropic's models was briefly disabled internally after Anthropic complained that SpaceX engineers used its models to train Grok. Musk stated he briefly halted Anthropic model use over \"tainted data\" concerns, but access is now restored after Tesla signed a long-term usage agreement with Anthropic.",
+   "summary_zh": "埃隆·马斯克于周四表示，SpaceX并未限制人们在竞争对手的AI研究中使用其功能最强大的Grok 5模型。 马斯克在X平台上发文称，Grok 5在协助AI或SI工作时并未被削弱，且在这方面全球排名第一，并将其比作特斯拉开源专利以及SpaceX发射直接竞争的卫星星座。 此前，Anthropic上个月宣布将从下一代Claude Opus模型开始，阻止关于如何从头开始训练大型语言模型的求助请求，Anthropic称此举有助于减缓潜在危险AI模型的发展并防止中国缩小与西方AI实验室的差距，但部分高管批评该政策具有反竞争性。 马斯克曾批评Anthropic的新规则过于限制。 此外，《纽约时报》本周早些时候报道称，在Anthropic投诉SpaceX工程师曾使用其模型训练Grok后，特斯拉和SpaceX访问Anthropic模型的权限在内部被禁用。 马斯克随后在X上表示，他曾因对“受污染数据”的担忧而短暂暂停了其公司对Anthropic模型的使用，并补充称访问权限现已恢复，特斯拉已与Anthropic签署了长期使用协议。"
+  },
+  {
+   "date": "2027.01.01",
+   "published_at": "2027-01-01T19:00:00+09:00",
+   "headline": "I tried Tesla's Cybercab. It was pretty impressive — with a few hiccups.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/tesla-cybercab-dallas-experience-2027-1",
+   "language": "English",
+   "section": "tesla",
+   "summary": "A Business Insider reviewer tested Tesla's Cybercab in Dallas, one of three launch cities along with Austin and Miami. The ride was smooth, quiet, and handled speed bumps well, costing $7.24 for the trip. The vehicle featured a sparse interior without a steering wheel, speedometer, or pedals. The test involved a sudden stop due to a squirrel darting into the road. Minor complications included an initial 18-minute wait time, confusing app directions for a second pickup, and a remote support agent intervening because minors under 13 are prohibited from riding. The Cybercab currently operates only in geofenced areas and does not access highways.",
+   "summary_zh": "一名《商业内幕》评论员在达拉斯（与奥斯汀和迈阿密同为首发城市的三座城市之一）体验了特斯拉的Cybercab。 行程平稳、安静且能很好地处理减速带，车费为$7.24。 车辆内饰简洁，未配备方向盘、速度计或踏板。 测试过程中因松鼠冲入路中而发生了一次急刹车。 遇到的轻微问题包括最初18分钟的等待时间、第二次接驾时混乱的应用导航，以及因禁止13岁以下未成年人乘车而介入的远程客服人员。 Cybercab目前仅在地理围栏区域内运营，且不上高速公路。"
+  },
+  {
+   "date": "2027.01.01",
+   "published_at": "2027-01-01T18:39:13+09:00",
+   "headline": "Tesla posts first videos of new Optimus humanoids playing a soccer match",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+   "language": "English",
+   "section": "optimus",
+   "summary": "Tesla released two videos on X showing its latest Gen 3 Optimus humanoids performing various tasks, including carrying a couch, entering a Cybercab, and playing a three-minute one-on-one soccer match with a final score of 4-1. Tesla stated that the robots operated completely autonomously using internal cameras and AI compute without human teleoperation. Engineers highlighted the robots' improving skills and introduced the Optimus Academy training facility. A notable clip also showed an Optimus using its five-fingered hand to screw in a large bolt. AI chief Ashok Elluswamy and CEO Elon Musk emphasized the increased degrees of freedom in the torso and hands, noting that fine motor skills remain an incredible challenge.",
+   "summary_zh": "特斯拉在X平台上发布了两段视频，展示其最新的Gen 3 Optimus人形机器人执行搬运沙发、进入Cybercab以及进行三分钟一对一足球比赛（比分4-1）等任务。 特斯拉表示，机器人在没有人类远程干预的情况下，完全依靠内部摄像头和AI计算自主运行。 工程师们强调了机器人不断提升的技能，并介绍了Optimus Academy训练设施。 视频中一个引人注目的片段还展示了Optimus使用五指手拧入大螺栓。 AI主管阿肖克·埃拉斯瓦米和CEO埃隆·马斯克强调了躯干和手部自由度的增加，并指出精细运动技能仍然是一个巨大的挑战。"
+  },
+  {
+   "date": "2027.01.01",
+   "published_at": "2027-01-01T16:28:00+09:00",
+   "headline": "2026年最后一天，泽连斯基再批“星链”限速",
+   "source": "观察者网",
+   "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914877.shtml",
+   "language": "Chinese",
+   "section": "spacex",
+   "summary": "乌克兰总统泽连斯基在12月31日的新年讲话中，再次批评美国太空探索技术公司对“星链”和“星盾”系统实施限速，称这对乌克兰人不公平。 作为军用版本的“星盾”是乌克兰防空抵御俄罗斯无人机及操控无人机的重要支撑。 自去年10月起，乌方多次指出高速移动设备上的接收终端无法正常工作。 泽连斯基将矛头指向美国总统特朗普与马斯克，但遭到两人否认。 SpaceX在去年12月承认实施限速，但强调乌方违约在先。 马斯克随后在社交平台X上称呼要求调查此事的民主党众议员吉米·帕内塔为“叛徒”，并质疑其资金来源。",
+   "summary_zh": "乌克兰总统泽连斯基在12月31日的新年讲话中，再次批评美国太空探索技术公司对“星链”和“星盾”系统实施限速，称这对乌克兰人不公平。 作为军用版本的“星盾”是乌克兰防空抵御俄罗斯无人机及操控无人机的重要支撑。 自去年10月起，乌方多次指出高速移动设备上的接收终端无法正常工作。 泽连斯基将矛头指向美国总统特朗普与马斯克，但遭到两人否认。 SpaceX在去年12月承认实施限速，但强调乌方违约在先。 马斯克随后在社交平台X上称呼要求调查此事的民主党众议员吉米·帕内塔为“叛徒”，并质疑其资金来源。"
+  },
+  {
+   "date": "2027.01.01",
+   "published_at": "2027-01-01T08:27:50+09:00",
+   "headline": "【2027年1月1日】最新生成AIニュース5選：Grok 5ベータ公開、2.66兆パラメータの「River-1-Base」、ChatGPTとClaudeのアプリに相次ぐ疑惑｜リサ",
+   "source": "Howl.Link",
+   "url": "https://t.co/g350LaKNN0",
+   "language": "Japanese",
+   "section": "xai",
+   "summary": "2027年1月1日，多项生成式AI进展与争议公布。 SpaceXSI发布了Grok 5ベータ版，采用1.8兆参数及ループ型设计，在多项内部及第三方测试中表现亮眼，且费用较低。 同时，前xAI共同创业者Igor Babuschkin率领River AI发布了2.66兆参数的开源模型River-1-Base。 此外，ChatGPT桌面版因隐私设置漏洞导致未启用分析时仍向OpenAI发送本地代码而引发质疑，Anthropic的Claude也因端末检查机制遭到集体诉讼。",
+   "summary_zh": "2027年1月1日，多项生成式AI进展与争议公布。 SpaceXSI发布了Grok 5ベータ版，采用1.8兆参数及ループ型设计，在多项内部及第三方测试中表现亮眼，且费用较低。 同时，前xAI共同创业者Igor Babuschkin率领River AI发布了2.66兆参数的开源模型River-1-Base。 此外，ChatGPT桌面版因隐私设置漏洞导致未启用分析时仍向OpenAI发送本地代码而引发质疑，Anthropic的Claude也因端末检查机制遭到集体诉讼。"
+  },
+  {
+   "date": "2027.01.01",
+   "published_at": "2027-01-01T06:38:20+09:00",
+   "headline": "SpaceXAI Grok 5 Ends 2026 Fourth AI Model",
+   "source": "NextBigFuture.com",
+   "url": "https://www.nextbigfuture.com/2026/12/spacexai-grok-5-ends-2026-fourth-ai-model.html",
+   "language": "English",
+   "section": "xai",
+   "summary": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, matching Gemini 4 Neon and ranking behind only Anthropic and OpenAI models, while improving 25 points from Grok 4.7 with strong performance in agentic knowledge work, coding, and scientific reasoning. Grok 5 (max) ranks #1 on AA-Briefcase with an 1822 Elo score, slightly ahead of Claude Sonnet 5.5 (max). Grok 5 also achieves 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task compared to Grok 4.7. Major gains appear in terminal use, with Grok 5 (max) scoring 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1. The model features a 500K token context window, a 90% cache discount, effort levels from low to max, and is currently available upon request on the @SpaceXSI platform.",
+   "summary_zh": "Grok 5在人工智能分析智能指数上得分为60分，与Gemini 4 Neon持平，仅次于Anthropic和OpenAI的模型。 相比Grok 4.7，其在智能指数上提升了25分，在智能知识工作、编程和科学推理方面表现强劲。 Grok 5（max）在AA-Briefcase基准测试中以1822的Elo评分排名第一，略微领先于Claude Sonnet 5.5（max）。 与Grok 4.7相比，Grok 5在智能指数高出20至26点的同时，每任务成本降低了52%至89%。 其最大提升出现在终端使用方面，Grok 5（max）在Terminal-Bench-Science上得分79%，在Terminal-Bench 4.1上得分68%。 该模型拥有50K（原文500K）token上下文窗口、90%的缓存折扣以及从低到最高Effort级别，目前可在@SpaceXSI平台上按需获取。"
+  },
+  {
+   "date": "2027.01.01",
+   "published_at": "2027-01-01T06:02:21+09:00",
+   "headline": "Tesla 2026 Year in Review: Cybercab, FSD, Optimus and More",
+   "source": "Tesla North",
+   "url": "https://teslanorth.com/2026/12/31/tesla-2026-year-in-review/",
+   "language": "English",
+   "section": "tesla",
+   "summary": "Tesla shared its month-by-month review of 2026, highlighting the launch of unsupervised Robotaxis in Austin, Dallas, Houston, Miami, Orlando, and Tampa, alongside the production of the first steering-wheel-less Cybercab at Giga Texas. Major milestones included FSD approvals in Europe, Model Y surpassing 4 million total sales, the final Model S and Model X being built in Fremont to clear space for Optimus, the production of the 10 millionth Tesla vehicle, Megapack 3 production in Texas, a next-gen flying Roadster in October, FSD v15 in November, and the unveiling of Optimus Gen 3 in December. Tesla noted over 1.7 million paying FSD users and 20 million unsupervised Robotaxi miles across eight cities, while fourth-quarter delivery numbers remained pending.",
+   "summary_zh": "特斯拉分享了2026年逐月回顾，重点介绍了在奥斯汀、达拉斯、休斯顿、迈阿密、奥兰多和坦帕推出无人监管的Robotaxi，以及得州超级工厂生产首款无方向盘的Cybercab。 重要里程碑包括FSD在欧洲获得批准、Model Y总销量突破400万辆、弗里蒙特工厂生产最后一批Model S和Model X以腾出空间给Optimus、特斯拉第1000万辆汽车下线、得州启动Megapack 3生产、10月推出下一代飞行Roadster、11月推出FSD v15以及12月展示Optimus Gen 3。 特斯拉指出，FSD付费用户超过170万，8个城市的Robotaxi无监督行驶里程达到2000万英里，第四季度交付量数据尚未公布。"
+  },
+  {
+   "date": "2026.12.31",
+   "published_at": "2026-12-31T13:41:33+09:00",
+   "headline": "昨天纽约时报爆料Grok 偷拿Claude 训练模型（让 grok 学习 claude 的思维链，也就是蒸馏）…｜长桥证券",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/zh-CN/dolphin/post/46086320",
+   "language": "Chinese",
+   "section": "xai",
+   "summary": "纽约时报爆料称Grok使用Claude进行训练蒸馏，Anthropic上月曾短暂切断xAI访问权限。 马斯克未否认蒸馏，但称该数据占比极小，且是因数据污染问题主动切断后又恢复。 目前特斯拉和SpaceX与Anthropic的合作及合同状态存在差异，Grok 5正在小范围内测。 同时，Anthropic与SpaceX之间的算力租赁合同和潜在续租变数，受到算力成本与扩产规划的多重影响。",
+   "summary_zh": "纽约时报爆料称Grok使用Claude进行训练蒸馏，Anthropic上月曾短暂切断xAI访问权限。 马斯克未否认蒸馏，但称该数据占比极小，且是因数据污染问题主动切断后又恢复。 目前特斯拉和SpaceX与Anthropic的合作及合同状态存在差异，Grok 5正在小范围内测。 同时，Anthropic与SpaceX之间的算力租赁合同和潜在续租变数，受到算力成本与扩产规划的多重影响。"
+  }
+ ]
+}

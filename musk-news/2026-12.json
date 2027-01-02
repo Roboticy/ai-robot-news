@@ -1,0 +1,13 @@
+[
+ {
+  "date": "2026.12.31",
+  "published_at": "2026-12-31T13:41:33+09:00",
+  "headline": "昨天纽约时报爆料Grok 偷拿Claude 训练模型（让 grok 学习 claude 的思维链，也就是蒸馏）…｜长桥证券",
+  "source": "Longbridge",
+  "url": "https://longbridge.com/zh-CN/dolphin/post/46086320",
+  "language": "Chinese",
+  "section": "xai",
+  "summary": "纽约时报爆料称Grok使用Claude进行训练蒸馏，Anthropic上月曾短暂切断xAI访问权限。 马斯克未否认蒸馏，但称该数据占比极小，且是因数据污染问题主动切断后又恢复。 目前特斯拉和SpaceX与Anthropic的合作及合同状态存在差异，Grok 5正在小范围内测。 同时，Anthropic与SpaceX之间的算力租赁合同和潜在续租变数，受到算力成本与扩产规划的多重影响。",
+  "summary_zh": "纽约时报爆料称Grok使用Claude进行训练蒸馏，Anthropic上月曾短暂切断xAI访问权限。 马斯克未否认蒸馏，但称该数据占比极小，且是因数据污染问题主动切断后又恢复。 目前特斯拉和SpaceX与Anthropic的合作及合同状态存在差异，Grok 5正在小范围内测。 同时，Anthropic与SpaceX之间的算力租赁合同和潜在续租变数，受到算力成本与扩产规划的多重影响。"
+ }
+]
